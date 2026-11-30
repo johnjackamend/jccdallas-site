@@ -1,8 +1,8 @@
 {
- "month": "2026-11",
- "title": "November 2026 Seniors Calendar",
- "pdf": "/assets/seniors/calendar-2026-11.pdf",
- "note": "Events on this calendar are open to Total J and Senior Social members. Health insurance memberships (Silver Sneakers, etc.) do not include senior programming. Membership of any kind is not required for the lunch program. Programs marked with a fee incur an additional charge. Save the dates: Games Day, Sunday, November 15, and the Art Exhibition and Brunch, Thursday, December 3.",
+ "month": "2026-12",
+ "title": "December 2026 Seniors Calendar",
+ "pdf": "/assets/seniors/calendar-2026-12.pdf",
+ "note": "Events on this calendar are open to Total J and Senior Social members. Health insurance memberships (Silver Sneakers, etc.) do not include senior programming. Membership of any kind is not required for the lunch program. Programs marked with a fee incur an additional charge. Save the date: Spectacular Senior Follies Holiday Show Outing, Sunday, December 13 at 12:45 PM, $50 includes ticket and transportation.",
  "contacts": [
   {
    "name": "Sharon Cane",
@@ -21,13 +21,13 @@
   }
  ],
  "descriptions": {
+  "Art Exhibition and Brunch": "Senior Art Exhibition and Brunch, sponsored by Dallas Jewish Funerals. Thursday, December 3 at 10 AM. This exhibition celebrates art through the centuries, featuring works by emerging artists inspired by historical and contemporary masters. Many are first-time artists, showcasing their creativity through still lifes, portraits, figures, abstract, and non-representational works.",
+  "Fraud and Scam Prevention with Officer Michael Welsh": "Thursday, December 10 at 1 PM. Don't become another victim! Learn about the dangers you may face today. Hosted by Dallas Police Officer Michael Welsh, with the Office of Media Relations and Community Affairs.",
+  "Spectacular Senior Follies Holiday Show Outing": "Sunday, December 13. Arrive at The J by 12:45 PM; the bus leaves at 1 PM and returns from the show about 6 PM. $50 includes transportation and ticket.",
+  "Coffee & Conversation with author Glenna Hecht (BookFest)": "Thursday, December 17 at 9:30 AM. Coffee and conversation at the Dallas Jewish BookFest with Glenna Hecht, author of How Old Are You Today? Dementia, A Mother, A Daughter, and the Game That Transformed Their Lives. Discover how a simple game transformed her experience caring for her mother with dementia.",
+  "Grandfriends Orientation": "Friday, December 18 at 10 AM. Grandfriends brings seniors and preschool children together through friendship, laughter, play, and shared experiences. Beginning in January through early May, Grandfriends meets about every other Friday at 10 AM.",
   "J Players": "J Players is back and creating a new show. Rehearsals are every Tuesday at 1 PM; the show takes place on Sunday, May 2.",
-  "Jewish Dallas Tour with DJHS": "A historical bus tour of the five Jewish neighborhoods of Dallas with staff of the Dallas Jewish Historical Society. Monday, November 9 at 10 AM. Bring a packed picnic lunch. Free.",
-  "Jews in the South with Beri Schwitzer": "Southern Jewish history: origin stories and immigration, the impact of the Civil War and influential Jewish Southerners, assimilation, and civil rights. Thursdays at 1 PM.",
-  "Healing Power of Positivity with The Legacy": "A courageous conversation for health, joy, and longevity with The Legacy. Friday, November 13 at 1 PM.",
-  "Special Book Club & Breakfast: The Linen Queen": "The JCC Tycher Library hosts author Patricia Falvey for a breakfast brunch and discussion of her novels, sponsored by Renee Elsner with Renee Cares. Friday, November 20 at 9:30 AM. RSVP by November 13 to Sharon Cane at scane@jccdallas.org.",
-  "Games Day": "Sponsored by Dallas Jewish Funerals and The Legacy. Sunday, November 15, 10 AM to 1:30 PM. Food, fun, laughter, and friendly competition for seniors 60+. Entry is free; RSVP by November 10.",
-  "Thanksgiving Lunch": "Hot kosher Thanksgiving lunch: turkey and stuffing, mashed potatoes and gravy, green beans, roll, and sweet potato pie. Wednesday, November 25 at noon.",
+  "Storytelling with the Dallas Jewish Historical Society": "Thursdays at 1 PM. Explore Jewish history through fascinating stories of people, places, and events that have shaped our past and present, presented by the Dallas Jewish Historical Society.",
   "Lunch": "Hot kosher meals for all ages 60+, JCC membership not required. Weekdays at noon. Suggested donation of $4.",
   "Silver Fit": "Strength training using light hand weights.",
   "Line Dancing": "Learn new and classic line dances. All levels welcome.",
@@ -35,777 +35,854 @@
   "Strength and Stretch": "Strength and cardio using light hand weights and resistance bands.",
   "Balance Fitness": "Improve strength and balance, and prevent falls. Now in the dance studio.",
   "Chair Yoga": "Increase flexibility and body awareness.",
-  "Closed for Thanksgiving": "The J is closed Thursday, November 26 and Friday, November 27 for Thanksgiving. No senior programs or lunch."
+  "Closed for Christmas": "The J is closed Friday, December 25."
  },
  "events": [
   {
-   "date": "2026-11-02",
-   "time": "9:30 AM",
-   "title": "Sewing/Knitting",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-02",
-   "time": "10:00 AM",
-   "title": "Art Technique",
-   "cat": "education",
-   "fee": true
-  },
-  {
-   "date": "2026-11-02",
-   "time": "11:00 AM",
-   "title": "Silver Fit",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-02",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-02",
-   "time": "1:00 PM",
-   "title": "Kaluki/Mahjong",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "time": "10:00 AM",
    "title": "Yiddish",
    "cat": "education",
    "fee": false
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "time": "11:00 AM",
    "title": "Line Dancing",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "time": "11:00 AM",
    "title": "Exercise with Ernesto",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "time": "12:00 PM",
    "title": "Lunch",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "time": "1:00 PM",
    "title": "Canasta",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "time": "1:00 PM",
    "title": "J Players",
    "cat": "education",
    "fee": false
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-12-01",
    "time": "2:00 PM",
    "title": "Chair Volleyball",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-12-02",
    "time": "9:30 AM",
    "title": "Rummikub",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-12-02",
    "time": "10:30 AM",
    "title": "Therapy Dogs",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-04",
-   "time": "11:00 AM",
-   "title": "Exercise with Ernesto",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-04",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-04",
-   "time": "1:00 PM",
-   "title": "Canasta",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-04",
-   "time": "1:00 PM",
-   "title": "Torah with Laura",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-05",
-   "time": "10:00 AM",
-   "title": "Art Technique",
-   "cat": "education",
-   "fee": true
-  },
-  {
-   "date": "2026-11-05",
-   "time": "11:00 AM",
-   "title": "Balance Fitness",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-05",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-05",
-   "time": "1:00 PM",
-   "title": "Jews in the South with Beri Schwitzer",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-06",
-   "time": "9:00 AM",
-   "title": "Bridge",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-06",
-   "time": "9:30 AM",
-   "title": "Rummikub",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-06",
-   "time": "11:00 AM",
-   "title": "Chair Yoga",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-06",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-06",
-   "time": "1:00 PM",
-   "title": "Sing-a-long with Sherri",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-09",
-   "time": "9:30 AM",
-   "title": "Sewing/Knitting",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-09",
-   "time": "10:00 AM",
-   "title": "Jewish Dallas Tour with DJHS",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-09",
-   "time": "10:00 AM",
-   "title": "Art Technique",
-   "cat": "education",
-   "fee": true
-  },
-  {
-   "date": "2026-11-09",
-   "time": "11:00 AM",
-   "title": "Silver Fit",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-09",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-09",
-   "time": "1:00 PM",
-   "title": "Kaluki/Mahjong",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "9:30 AM",
-   "title": "Senior Board Meeting",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "10:00 AM",
-   "title": "Spanish",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "11:00 AM",
-   "title": "Line Dancing",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "11:00 AM",
-   "title": "Exercise with Ernesto",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "1:00 PM",
-   "title": "Canasta",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "1:00 PM",
-   "title": "J Players",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "1:00 PM",
-   "title": "Rabbi Wolk",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-10",
-   "time": "2:00 PM",
-   "title": "Chair Volleyball",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-11",
-   "time": "9:30 AM",
-   "title": "Rummikub",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-11",
-   "time": "10:30 AM",
-   "title": "Therapy Dogs",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-11",
-   "time": "11:00 AM",
-   "title": "Exercise with Ernesto",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-11",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-11",
-   "time": "1:00 PM",
-   "title": "Canasta",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-11",
-   "time": "1:00 PM",
-   "title": "Torah with Laura",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-12",
-   "time": "10:00 AM",
-   "title": "Art Technique",
-   "cat": "education",
-   "fee": true
-  },
-  {
-   "date": "2026-11-12",
-   "time": "11:00 AM",
-   "title": "Balance Fitness",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-12",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-12",
-   "time": "1:00 PM",
-   "title": "Jews in the South with Beri Schwitzer",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-13",
-   "time": "9:00 AM",
-   "title": "Bridge",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-13",
-   "time": "9:30 AM",
-   "title": "Rummikub",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-13",
-   "time": "11:00 AM",
-   "title": "Chair Yoga",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-13",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-13",
-   "time": "1:00 PM",
-   "title": "Healing Power of Positivity with The Legacy",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-16",
-   "time": "9:30 AM",
-   "title": "Sewing/Knitting",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-16",
-   "time": "10:00 AM",
-   "title": "Art Technique",
-   "cat": "education",
-   "fee": true
-  },
-  {
-   "date": "2026-11-16",
-   "time": "11:00 AM",
-   "title": "Silver Fit",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-16",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-16",
-   "time": "1:00 PM",
-   "title": "Kaluki/Mahjong",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-17",
-   "time": "10:00 AM",
-   "title": "Yiddish",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-17",
-   "time": "11:00 AM",
-   "title": "Line Dancing",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-17",
-   "time": "11:00 AM",
-   "title": "Exercise with Ernesto",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-17",
-   "time": "12:00 PM",
-   "title": "Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-17",
-   "time": "1:00 PM",
-   "title": "Canasta",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-17",
-   "time": "1:00 PM",
-   "title": "J Players",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-17",
-   "time": "2:00 PM",
-   "title": "Chair Volleyball",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-18",
-   "time": "9:30 AM",
-   "title": "Rummikub",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-18",
-   "time": "10:30 AM",
-   "title": "Therapy Dogs",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "time": "11:00 AM",
    "title": "Strength and Stretch",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "time": "12:00 PM",
    "title": "Lunch",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "time": "1:00 PM",
    "title": "Canasta",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "time": "1:00 PM",
    "title": "Torah with Laura",
    "cat": "education",
    "fee": false
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "time": "10:00 AM",
-   "title": "Art Technique",
+   "title": "Art Exhibition and Brunch",
    "cat": "education",
    "fee": true
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "time": "11:00 AM",
    "title": "Balance Fitness",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "time": "12:00 PM",
    "title": "Lunch",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "time": "1:00 PM",
-   "title": "Jews in the South with Beri Schwitzer",
+   "title": "Storytelling with the Dallas Jewish Historical Society",
    "cat": "education",
    "fee": false
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-04",
    "time": "9:00 AM",
    "title": "Bridge",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-20",
-   "time": "9:30 AM",
-   "title": "Special Book Club & Breakfast: The Linen Queen",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-20",
+   "date": "2026-12-04",
    "time": "9:30 AM",
    "title": "Rummikub",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-04",
    "time": "11:00 AM",
    "title": "Chair Yoga",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-12-04",
    "time": "12:00 PM",
-   "title": "Kabbalat Shabbat in honor of Richard Aston's 90th Birthday",
+   "title": "Lunch with The Legacy",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-07",
    "time": "9:30 AM",
    "title": "Sewing/Knitting",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-07",
    "time": "10:00 AM",
    "title": "Art Technique",
    "cat": "education",
    "fee": true
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-07",
    "time": "11:00 AM",
    "title": "Silver Fit",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-07",
    "time": "12:00 PM",
    "title": "Lunch",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-07",
    "time": "1:00 PM",
    "title": "Kaluki/Mahjong",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-07",
    "time": "1:00 PM",
    "title": "Bingo with Renee",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-24",
-   "time": "10:00 AM",
-   "title": "Spanish",
-   "cat": "education",
+   "date": "2026-12-08",
+   "time": "9:30 AM",
+   "title": "Senior Board Meeting",
+   "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "time": "11:00 AM",
    "title": "Line Dancing",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "time": "11:00 AM",
    "title": "Exercise with Ernesto",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "time": "12:00 PM",
    "title": "Lunch",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-24",
-   "time": "1:00 PM",
-   "title": "Canasta",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "time": "1:00 PM",
    "title": "J Players",
    "cat": "education",
    "fee": false
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "time": "2:00 PM",
    "title": "Chair Volleyball",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-12-08",
+   "time": "1:00 PM",
+   "title": "Rabbi Wolk",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-09",
    "time": "9:30 AM",
    "title": "Rummikub",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-12-09",
    "time": "10:30 AM",
    "title": "Therapy Dogs",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-12-09",
    "time": "11:00 AM",
    "title": "Strength and Stretch",
    "cat": "wellness",
    "fee": false
   },
   {
-   "date": "2026-11-25",
-   "time": "12:00 PM",
-   "title": "Thanksgiving Lunch",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "1:00 PM",
-   "title": "Canasta",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-25",
-   "time": "1:00 PM",
-   "title": "Torah with Laura",
-   "cat": "education",
-   "fee": false
-  },
-  {
-   "date": "2026-11-26",
-   "time": "",
-   "title": "Closed for Thanksgiving",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Closed for Thanksgiving",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-30",
-   "time": "9:30 AM",
-   "title": "Sewing/Knitting",
-   "cat": "social",
-   "fee": false
-  },
-  {
-   "date": "2026-11-30",
-   "time": "10:00 AM",
-   "title": "Art Technique",
-   "cat": "education",
-   "fee": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "11:00 AM",
-   "title": "Silver Fit",
-   "cat": "wellness",
-   "fee": false
-  },
-  {
-   "date": "2026-11-30",
+   "date": "2026-12-09",
    "time": "12:00 PM",
    "title": "Lunch",
    "cat": "social",
    "fee": false
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-09",
+   "time": "1:00 PM",
+   "title": "Canasta",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-09",
+   "time": "1:00 PM",
+   "title": "Torah with Laura",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:00 AM",
+   "title": "Art Technique",
+   "cat": "education",
+   "fee": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:00 AM",
+   "title": "Balance Fitness",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "1:00 PM",
+   "title": "Fraud and Scam Prevention with Officer Michael Welsh",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-11",
+   "time": "9:00 AM",
+   "title": "Bridge",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-11",
+   "time": "9:30 AM",
+   "title": "Rummikub",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-11",
+   "time": "11:00 AM",
+   "title": "Chair Yoga",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-11",
+   "time": "12:00 PM",
+   "title": "Police Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:45 PM",
+   "title": "Spectacular Senior Follies Holiday Show Outing",
+   "cat": "social",
+   "fee": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "9:30 AM",
+   "title": "Sewing/Knitting",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:00 AM",
+   "title": "Art Technique",
+   "cat": "education",
+   "fee": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:00 AM",
+   "title": "Silver Fit",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-14",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-14",
    "time": "1:00 PM",
    "title": "Kaluki/Mahjong",
    "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "10:00 AM",
+   "title": "Yiddish",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:00 AM",
+   "title": "Line Dancing",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:00 AM",
+   "title": "Exercise with Ernesto",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "1:00 PM",
+   "title": "Canasta",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "1:00 PM",
+   "title": "J Players",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "2:00 PM",
+   "title": "Chair Volleyball",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "9:30 AM",
+   "title": "Rummikub",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:30 AM",
+   "title": "Therapy Dogs",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "11:00 AM",
+   "title": "Strength and Stretch",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "1:00 PM",
+   "title": "Canasta",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "1:00 PM",
+   "title": "Torah with Laura",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "9:30 AM",
+   "title": "Coffee & Conversation with author Glenna Hecht (BookFest)",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00 AM",
+   "title": "Art Technique",
+   "cat": "education",
+   "fee": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "11:00 AM",
+   "title": "Balance Fitness",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "1:00 PM",
+   "title": "Storytelling with the Dallas Jewish Historical Society",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "9:00 AM",
+   "title": "Bridge",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "9:30 AM",
+   "title": "Rummikub",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:00 AM",
+   "title": "Grandfriends Orientation",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "11:00 AM",
+   "title": "Chair Yoga",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-21",
+   "time": "9:30 AM",
+   "title": "Sewing/Knitting",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-21",
+   "time": "10:00 AM",
+   "title": "Art Technique",
+   "cat": "education",
+   "fee": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "11:00 AM",
+   "title": "Silver Fit",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-21",
+   "time": "1:00 PM",
+   "title": "Kaluki/Mahjong",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:00 AM",
+   "title": "Line Dancing",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:00 AM",
+   "title": "Exercise with Ernesto",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "1:00 PM",
+   "title": "Canasta",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "1:00 PM",
+   "title": "J Players",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-22",
+   "time": "2:00 PM",
+   "title": "Chair Volleyball",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "9:30 AM",
+   "title": "Rummikub",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:30 AM",
+   "title": "Therapy Dogs",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:00 AM",
+   "title": "Strength and Stretch",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "1:00 PM",
+   "title": "Canasta",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "1:00 PM",
+   "title": "Torah with Laura",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:00 AM",
+   "title": "Art Technique",
+   "cat": "education",
+   "fee": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:00 AM",
+   "title": "Balance Fitness",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-24",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-24",
+   "time": "1:00 PM",
+   "title": "Storytelling with the Dallas Jewish Historical Society",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-25",
+   "time": "",
+   "title": "Closed for Christmas",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-28",
+   "time": "9:30 AM",
+   "title": "Sewing/Knitting",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:00 AM",
+   "title": "Art Technique",
+   "cat": "education",
+   "fee": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:00 AM",
+   "title": "Silver Fit",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-28",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-28",
+   "time": "1:00 PM",
+   "title": "Kaluki/Mahjong",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:00 AM",
+   "title": "Yiddish",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "11:00 AM",
+   "title": "Line Dancing",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "11:00 AM",
+   "title": "Exercise with Ernesto",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "1:00 PM",
+   "title": "Canasta",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "1:00 PM",
+   "title": "J Players",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2:00 PM",
+   "title": "Chair Volleyball",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "9:30 AM",
+   "title": "Rummikub",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:30 AM",
+   "title": "Therapy Dogs",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:00 AM",
+   "title": "Strength and Stretch",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "1:00 PM",
+   "title": "Canasta",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "1:00 PM",
+   "title": "Torah with Laura",
+   "cat": "education",
+   "fee": false
+  },
+  {
+   "date": "2026-12-31",
+   "time": "10:00 AM",
+   "title": "Art Technique",
+   "cat": "education",
+   "fee": true
+  },
+  {
+   "date": "2026-12-31",
+   "time": "11:00 AM",
+   "title": "Balance Fitness",
+   "cat": "wellness",
+   "fee": false
+  },
+  {
+   "date": "2026-12-31",
+   "time": "12:00 PM",
+   "title": "Lunch",
+   "cat": "social",
+   "fee": false
+  },
+  {
+   "date": "2026-12-31",
+   "time": "1:00 PM",
+   "title": "Storytelling with the Dallas Jewish Historical Society",
+   "cat": "education",
    "fee": false
   }
  ]
