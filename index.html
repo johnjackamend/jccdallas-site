@@ -1231,7 +1231,7 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
       </div></div>
     </div>
 
-    <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4">
+    <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4" data-until="2026-12-01T00:00:00-06:00">
       <div class="bg"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6aea20b4459b79e034d60ccb_83d38d2b-a408-4f9d-932d-5a88c0f9104d.jpeg" alt="" loading="lazy"></div>
       <div class="copy"><div class="wrap">
         <p class="kicker">Members only</p>
@@ -1679,6 +1679,7 @@ var LIVE=P.filter(isLive);
 
 /* ---------- hero slider ---------- */
 (function slider(){
+  Array.prototype.forEach.call(document.querySelectorAll(".slide[data-until]"),function(el){ var t=Date.parse(el.getAttribute("data-until")); if(t&&Date.now()>=t) el.parentNode.removeChild(el); });
   var slides=Array.prototype.slice.call(document.querySelectorAll(".slide"));
   var dots=document.getElementById("dots"), i=0, timer=null;
   var reduce=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);
