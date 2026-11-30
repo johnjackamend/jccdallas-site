@@ -3729,59 +3729,6 @@
    "tags": []
   },
   {
-   "id": 60,
-   "t": "J Dallas Social Mahj League (Thursdays)",
-   "cat": "mahj",
-   "type": "Program",
-   "aud": [
-    "adults",
-    "seniors"
-   ],
-   "ages": "18+",
-   "dates": "September 3 – December 3",
-   "days": "Thursday afternoons",
-   "img": "/assets/winter/j-mahj-social-league-competitive-league-and-theme-nights.jpg",
-   "desc": "Gather with fellow mahjong enthusiasts for relaxed play, great conversation, and plenty of fun. Enjoy social games, light bites, refreshing drinks, and the opportunity to build new friendships while playing the game you love.",
-   "reg": null,
-   "sessions": [
-    {
-     "label": "Fall session",
-     "sub": "Sept 3, 10, 17, 24 · Oct 1, 8",
-     "reg": "https://jmahj.eventive.org/schedule/6a3d93bd7bd11c02812077d3",
-     "sch": {
-      "k": "dates",
-      "list": [
-       "2026-09-03",
-       "2026-09-10",
-       "2026-09-17",
-       "2026-09-24",
-       "2026-10-01",
-       "2026-10-08"
-      ]
-     }
-    },
-    {
-     "label": "Late fall session",
-     "sub": "Oct 22, 29 · Nov 5, 12, 19 · Dec 3",
-     "reg": null,
-     "sch": {
-      "k": "dates",
-      "list": [
-       "2026-10-22",
-       "2026-10-29",
-       "2026-11-05",
-       "2026-11-12",
-       "2026-11-19",
-       "2026-12-03"
-      ]
-     }
-    }
-   ],
-   "sub": [
-    "mahj"
-   ]
-  },
-  {
    "id": 61,
    "t": "J Dallas Competitive Mahj League (Mondays)",
    "cat": "mahj",
@@ -7916,24 +7863,76 @@
   },
   {
    "id": 196,
-   "t": "J Dallas Social Mahj League: Winter Session",
+   "t": "J Dallas Social League: Thursday Afternoons",
    "cat": "mahj",
    "type": "Program",
    "aud": [
     "adults"
    ],
    "ages": "Adults",
-   "dates": "Winter dates to be announced",
-   "days": "Tuesday evenings 6:30–8:30 PM; Thursday afternoons 1:00–3:00 PM",
+   "dates": "Six-week sessions starting February 4 and April 1",
+   "days": "Thursday afternoons 1:00–3:00 PM",
    "img": "/assets/winter/j-mahj-social-league-competitive-league-and-theme-nights.jpg",
    "desc": "Good tiles, good friends, good times! The Social League brings together players who love the game for six relaxed sessions with light bites, great drinks, and new friendships. Spots go fast!",
-   "reg": "https://www.jccdallas.org/j-mahj/leagues",
-   "sch": [],
+   "reg": null,
+   "sch": [
+    {
+     "k": "dates",
+     "list": [
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-04-01",
+      "2027-04-08",
+      "2027-04-15",
+      "2027-05-06",
+      "2027-05-13",
+      "2027-05-20"
+     ]
+    }
+   ],
    "sub": [],
    "tags": [
     "winter"
    ],
-   "loc": "J Mahj Room"
+   "loc": "J Mahj Room",
+   "sessions": [
+    {
+     "label": "Session 1: February 4 – March 18",
+     "sub": "Feb 4, 11, 18 · Mar 4, 11, 18",
+     "reg": "https://jmahj.eventive.org/schedule/6b00b11c65d70746941e463c",
+     "sch": {
+      "k": "dates",
+      "list": [
+       "2027-02-04",
+       "2027-02-11",
+       "2027-02-18",
+       "2027-03-04",
+       "2027-03-11",
+       "2027-03-18"
+      ]
+     }
+    },
+    {
+     "label": "Session 2: April 1 – May 20",
+     "sub": "Apr 1, 8, 15 · May 6, 13, 20",
+     "reg": "https://jmahj.eventive.org/schedule/6b00b17bd363c3cf40ca3d99",
+     "sch": {
+      "k": "dates",
+      "list": [
+       "2027-04-01",
+       "2027-04-08",
+       "2027-04-15",
+       "2027-05-06",
+       "2027-05-13",
+       "2027-05-20"
+      ]
+     }
+    }
+   ]
   },
   {
    "id": 153,
@@ -7945,34 +7944,135 @@
     "seniors"
    ],
    "ages": "18+",
-   "dates": "November 16 and December 2",
-   "days": "Three-hour sessions in the Jmahj Room",
+   "dates": "Mondays, December 14 – May 17 (every other week)",
+   "days": "Jmahj Room",
    "img": "/assets/winter/j-mahj-supervised-play-beginner-classes-and-tournament-strategies-play.jpg",
-   "desc": "No group? No problem! Come solo, bring a friend, or arrive with your group of four. Solo players are matched with others of similar skill level. Registration required in advance.",
+   "desc": "No group? No problem! Just POP in! Whether you're coming solo, bringing a few friends, or arriving with your own group of four, there's a seat at the table for you. We'll help match individual players with others of similar skill levels so everyone can enjoy a comfortable, fun, and engaging game.",
    "reg": "https://www.jccdallas.org/j-mahj/pop-in",
    "sessions": [
     {
-     "label": "Monday, November 16",
+     "label": "Monday, December 14",
      "sub": "Jmahj Room, Aaron Family JCC",
-     "reg": "https://jmahj.eventive.org/schedule/6ae10c0218182b0bb19ca5df",
+     "reg": "https://jmahj.eventive.org/schedule/6b009b252852493a61fc546c",
      "sch": {
       "k": "once",
-      "s": "2026-11-16"
+      "s": "2026-12-14"
      }
     },
     {
-     "label": "Wednesday, December 2",
+     "label": "Monday, January 11",
      "sub": "Jmahj Room, Aaron Family JCC",
-     "reg": "https://jmahj.eventive.org/schedule/6ae10d7a18182b0bb19d0313",
+     "reg": "https://jmahj.eventive.org/schedule/6b009eaf31b01e89a41cc449",
      "sch": {
       "k": "once",
-      "s": "2026-12-02"
+      "s": "2027-01-11"
+     }
+    },
+    {
+     "label": "Monday, January 25",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b009eef97d18c3f3f12164d",
+     "sch": {
+      "k": "once",
+      "s": "2027-01-25"
+     }
+    },
+    {
+     "label": "Monday, February 8",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b009f7612adfa75e85e6363",
+     "sch": {
+      "k": "once",
+      "s": "2027-02-08"
+     }
+    },
+    {
+     "label": "Monday, February 22",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b009fa197d18c3f3f127208",
+     "sch": {
+      "k": "once",
+      "s": "2027-02-22"
+     }
+    },
+    {
+     "label": "Monday, March 15",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b00a05597d18c3f3f129baa",
+     "sch": {
+      "k": "once",
+      "s": "2027-03-15"
+     }
+    },
+    {
+     "label": "Monday, March 29",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b00a086ad406ad72988b4a7",
+     "sch": {
+      "k": "once",
+      "s": "2027-03-29"
+     }
+    },
+    {
+     "label": "Monday, April 5",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b00a15459c81fe8eb4a8c8c",
+     "sch": {
+      "k": "once",
+      "s": "2027-04-05"
+     }
+    },
+    {
+     "label": "Monday, April 19",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b00a19ad85662288f447fa9",
+     "sch": {
+      "k": "once",
+      "s": "2027-04-19"
+     }
+    },
+    {
+     "label": "Monday, May 3",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b00a1c9cccb0bebf5f6a4c2",
+     "sch": {
+      "k": "once",
+      "s": "2027-05-03"
+     }
+    },
+    {
+     "label": "Monday, May 17",
+     "sub": "Jmahj Room, Aaron Family JCC",
+     "reg": "https://jmahj.eventive.org/schedule/6b00a1e68823e9ac8c7ef19d",
+     "sch": {
+      "k": "once",
+      "s": "2027-05-17"
      }
     }
    ],
-   "sch": [],
+   "sch": [
+    {
+     "k": "dates",
+     "list": [
+      "2026-12-14",
+      "2027-01-11",
+      "2027-01-25",
+      "2027-02-08",
+      "2027-02-22",
+      "2027-03-15",
+      "2027-03-29",
+      "2027-04-05",
+      "2027-04-19",
+      "2027-05-03",
+      "2027-05-17"
+     ]
+    }
+   ],
    "sub": [
     "mahj"
+   ],
+   "tags": [
+    "winter"
    ]
   },
   {
