@@ -339,7 +339,7 @@ var JD_NAV = {
     {label:"Annual Campaign", href:"/annual-campaign"},
     {label:"Member Login", href:"https://jewishcommunitycenterofdallas2.my.site.com/#/app/dashboard", icon:"user"}
   ],
-  now:{label:"Bookfest + Film Fest are on now", href:"/bookfest"},
+  now:{label:"BookFest + Film Festival are on now", href:"/bookfest"},
 
   menus:[
     { label:"Fitness", href:"/fitness",
@@ -352,10 +352,10 @@ var JD_NAV = {
           {label:"Wellness", href:"/wellness"}
         ]},
         {title:"Pools & sports", items:[
+          {label:"Adult Sports", href:"/adult-sports"},
           {label:"Aquatics", href:"/aquatics"},
           {label:"Swim Lessons", href:"/aquatics/lksa"},
           {label:"Swim Team", href:"/aquatics/swim-teams"},
-          {label:"Adult Sports", href:"/adult-sports"},
           {label:"Youth Sports", href:"/youth-sports"}
         ]}
       ],
@@ -373,21 +373,21 @@ var JD_NAV = {
     { label:"Kids & Family", href:"/youth-sports",
       groups:[
         {title:"Learn & grow", items:[
-          {label:"J Nurture", href:"https://gecc.jccdallas.org"},
-          {label:"Early Childhood (GECC)", href:"https://gecc.jccdallas.org"},
-          {label:"Club J After School", href:"/club-j"},
           {label:"Camps", href:"https://www.jdallascamps.org"},
+          {label:"Club J After School", href:"/club-j"},
+          {label:"Early Childhood (GECC)", href:"https://gecc.jccdallas.org"},
+          {label:"J Nurture", href:"https://gecc.jccdallas.org"},
           {label:"J Performing Arts", href:"/arts/performing-arts"}
         ]},
         {title:"Play & connect", items:[
-          {label:"Youth Sports", href:"/youth-sports"},
+          {label:"Birthday Parties", href:"/special-events/birthday-parties"},
+          {label:"Family Programs", href:"/events?aud=family"},
           {label:"Gymnastics Sensory Sessions", href:"/youth-sports/sensory-sessions", badge:"New"},
+          {label:"Jborhood Families", href:"https://www.jborhood.org", ext:true},
           {label:"Swim Lessons", href:"/aquatics/lksa"},
           {label:"Swim Team", href:"/aquatics/swim-teams"},
           {label:"Teens & Maccabi", href:"/jcc-maccabi-games"},
-          {label:"Birthday Parties", href:"/special-events/birthday-parties"},
-          {label:"Family Programs", href:"/events?aud=family"},
-          {label:"Jborhood Families", href:"https://www.jborhood.org", ext:true}
+          {label:"Youth Sports", href:"/youth-sports"}
         ]}
       ],
       quick:[
@@ -404,21 +404,21 @@ var JD_NAV = {
     { label:"Arts & Culture", href:"/arts/performing-arts",
       groups:[
         {title:"On stage", items:[
+          {label:"Aladdin JR.", href:"/arts/aladdin", badge:"New"},
           {label:"J Performing Arts", href:"/arts/performing-arts"},
           {label:"Productions", href:"/arts/productions"},
-          {label:"Aladdin JR.", href:"/arts/aladdin", badge:"New"},
           {label:"Theater Classes", href:"/arts/classes-workshops"}
         ]},
         {title:"See & make", items:[
-          {label:"J Visual Arts", href:"/arts/visual-arts"},
-          {label:"J Creative Arts", href:"/arts/classes-workshops"},
+          {label:"Adult Art Classes", href:"/events?cat=active"},
           {label:"Culinary Arts", href:"/jgourmet"},
           {label:"Gallery & Exhibits", href:"/arts/visual-arts"},
-          {label:"Adult Art Classes", href:"/events?cat=active"}
+          {label:"J Creative Arts", href:"/arts/classes-workshops"},
+          {label:"J Visual Arts", href:"/arts/visual-arts"}
         ]},
         {title:"Festivals", items:[
-          {label:"Bookfest", href:"/bookfest", badge:"Now"},
-          {label:"Film Fest", href:"/film-festival", badge:"Now"}
+          {label:"BookFest", href:"/bookfest", badge:"Now"},
+          {label:"Film Festival", href:"/film-festival", badge:"Now"}
         ]}
       ],
       quick:[
@@ -437,14 +437,14 @@ var JD_NAV = {
     { label:"Jewish Life", href:"/jewish-life",
       groups:[
         {title:"Jewish living", items:[
-          {label:"Jewish Living", href:"/jewish-life"},
           {label:"Holidays at The J", href:"/jewish-holidays"},
-          {label:"Israel & Community", href:"/israel-independence-day-at-the-j"}
+          {label:"Israel & Community", href:"/israel-independence-day-at-the-j"},
+          {label:"Jewish Living", href:"/jewish-life"}
         ]},
         {title:"Community", items:[
           {label:"Adults & Seniors", href:"/seniors"},
-          {label:"Jborhood", href:"https://www.jborhood.org", ext:true},
           {label:"Interfaith", href:"https://www.jborhood.org", ext:true},
+          {label:"Jborhood", href:"https://www.jborhood.org", ext:true},
           {label:"LGBTQ", href:"https://www.jborhood.org", ext:true}
         ]}
       ],
@@ -461,16 +461,16 @@ var JD_NAV = {
     { label:"Racquet Sports", href:"/racquet-sports/",
       groups:[
         {title:"Play", items:[
-          {label:"Tennis", href:"/racquet-sports/tennis/"},
-          {label:"Pickleball", href:"/racquet-sports/pickleball/"},
+          {label:"Court Reservations", href:"/racquet-sports/court-reservations/"},
           {label:"Junior Tennis", href:"/racquet-sports/junior-tennis/"},
-          {label:"Court Reservations", href:"/racquet-sports/court-reservations/"}
+          {label:"Pickleball", href:"/racquet-sports/pickleball/"},
+          {label:"Tennis", href:"/racquet-sports/tennis/"}
         ]},
         {title:"Improve & compete", items:[
-          {label:"Open Drills Calendar", href:"/racquet-sports/tennis/#drills"},
-          {label:"Private Lessons & Groups", href:"/racquet-sports/private-lessons/"},
           {label:"Leagues & Events", href:"/racquet-sports/leagues-events/"},
-          {label:"Meet Our Pros", href:"/racquet-sports/pros/"}
+          {label:"Meet Our Pros", href:"/racquet-sports/pros/"},
+          {label:"Open Drills Calendar", href:"/racquet-sports/tennis/#drills"},
+          {label:"Private Lessons & Groups", href:"/racquet-sports/private-lessons/"}
         ]}
       ],
       quick:[
@@ -486,30 +486,30 @@ var JD_NAV = {
     { label:"Events", href:"/events",
       groups:[
         {title:"At The J", items:[
-          {label:"Winter at The J", href:"/winter-at-the-j/", badge:"New"},
+          {label:"BookFest", href:"/bookfest", badge:"Now"},
+          {label:"Comedy at The J", href:"/comedy-at-the-j/", badge:"Mar 11"},
           {label:"Holidays at The J", href:"/holidays-at-the-j/", badge:"Dec"},
           {label:"Members-Only Cyber Sale", href:"/cyber", badge:"Nov 30"},
-          {label:"Comedy at The J", href:"/comedy-at-the-j/", badge:"Mar 11"},
-          {label:"Bookfest", href:"/bookfest", badge:"Now"}
+          {label:"Winter at The J", href:"/winter-at-the-j/", badge:"New"}
         ]},
         {title:"Signature events", items:[
           {label:"All Events Calendar", href:"/events?view=cal"},
-          {label:"Golf Tournament", href:"/special-events/golf-tournament"},
           {label:"Annual Meeting", href:"/annual-meeting"},
-          {label:"Mah Jongg Tournament", href:"/special-events/j-mahj"},
           {label:"Bagel Run", href:"/special-events/bagel-run"},
-          {label:"Holidays at The J", href:"/holidays-at-the-j"}
+          {label:"Golf Tournament", href:"/special-events/golf-tournament"},
+          {label:"Holidays at The J", href:"/holidays-at-the-j"},
+          {label:"Mah Jongg Tournament", href:"/special-events/j-mahj"}
         ]},
         {title:"J Mahj", items:[
-          {label:"Open & Supervised Play", href:"/j-mahj/play"},
           {label:"Lessons & MahjON! Series", href:"/j-mahj/lessons"},
+          {label:"Open & Supervised Play", href:"/j-mahj/play"},
           {label:"Theme Nights & Private Parties", href:"/j-mahj/theme-nights"}
         ]},
         {title:"Host with us", items:[
-          {label:"Room Rentals", href:"/special-events/room-rentals"},
           {label:"Birthday Parties", href:"/special-events/birthday-parties"},
           {label:"Corporate & Community", href:"/training-services/group-training"},
-          {label:"J Gourmet Catering", href:"/jgourmet"}
+          {label:"J Gourmet Catering", href:"/jgourmet"},
+          {label:"Room Rentals", href:"/special-events/room-rentals"}
         ]}
       ],
       quick:[
@@ -768,17 +768,17 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
 </div>
 <section class="sec" id="sports">
   <div class="wrap">
-<div class="sec-head"><div><h2>Find Your Sport</h2><p class="lede">Each sport has its own page with this season's classes, league dates, and registration.</p></div></div><div class="areas"><a class="area" href="/youth-sports/preschool-sports"><div class="pic"><img src="https://jdallas-assets.netlify.app/FIRSt.png" alt="" loading="lazy"></div><div class="in"><h3>Preschool Sports</h3><p>J Athletics Academy Jr.: basketball, flag football, soccer, and t-ball fundamentals for the littlest athletes.</p><span class="go">Preschool programs</span></div></a><a class="area" href="/youth-sports/soccer"><div class="pic"><img src="https://jdallas-assets.netlify.app/SOC.jpg" alt="" loading="lazy"></div><div class="in"><h3>Soccer</h3><p>Developmental fall league for all skill levels. Learn the game, make friends, no travel.</p><span class="go">Soccer league</span></div></a><a class="area" href="/youth-sports/basketball"><div class="pic"><img src="https://jdallas-assets.netlify.app/basketball_pic4Lg.jpg" alt="" loading="lazy"></div><div class="in"><h3>Basketball</h3><p>The J way: fundamentals first, sportsmanship always, every athlete plays.</p><span class="go">Basketball leagues</span></div></a><a class="area" href="/racquet-sports/junior-tennis/"><div class="pic"><img src="https://jdallas-assets.netlify.app/Youth-Racquet-Sports---Red-Ball-Tennis.png" alt="" loading="lazy"></div><div class="in"><h3>Tennis</h3><p>Red, Orange, and Green Ball development plus the Tennis Academy, ages 3 to 13, at the Zahler Funk Tennis Facility.</p><span class="go">Junior tennis programs</span></div></a><a class="area" href="/youth-sports/gymnastics"><div class="pic"><img src="https://jdallas-assets.netlify.app/large-JCC_day1-160.jpg" alt="" loading="lazy"></div><div class="in"><h3>Gymnastics</h3><p>Thirty years of confidence, strength, and friendship. Parent &amp; Tot through competitive team.</p><span class="go">Gymnastics classes</span></div></a><a class="area" href="/youth-sports/jiu-jitsu"><div class="pic"><img src="https://jdallas-assets.netlify.app/6940557455af447ae5b1637c_talented-hardworking-african-boy-training-indoors-gym_343059-3638.avif" alt="" loading="lazy"></div><div class="in"><h3>Jiu-Jitsu</h3><p>Grappling, self-defense, and the discipline of "human chess."</p><span class="go">Jiu-jitsu classes</span></div></a><a class="area" href="/racquet-sports/pickleball/#juniors"><div class="pic"><img src="https://jdallas-assets.netlify.app/pickleball-2121x1414.webp" alt="" loading="lazy"></div><div class="in"><h3>Junior Pickleball</h3><p>Group lessons and clinics, indoors and out.</p><span class="go">Junior pickleball</span></div></a></div>
+<div class="sec-head"><div><h2>Find Your Sport</h2><p class="lede">Each sport has its own page with this season's classes, league dates, and registration.</p></div></div><div class="areas"><a class="area" href="/youth-sports/preschool-sports"><div class="pic"><img src="https://jdallas-assets.netlify.app/FIRSt.png" alt="" loading="lazy"></div><div class="in"><h3>Preschool Sports</h3><p>J Athletics Academy Jr.: basketball, flag football, soccer, and t-ball fundamentals for the littlest athletes.</p><span class="go">Preschool programs</span></div></a><a class="area" href="/youth-sports/soccer"><div class="pic"><img src="https://jdallas-assets.netlify.app/SOC.jpg" alt="" loading="lazy"></div><div class="in"><h3>Soccer</h3><p>Developmental fall league for all skill levels. Learn the game, make friends, no travel.</p><span class="go">Soccer league</span></div></a><a class="area" href="/youth-sports/basketball"><div class="pic"><img src="https://jdallas-assets.netlify.app/basketball_pic4Lg.jpg" alt="" loading="lazy"></div><div class="in"><h3>Basketball</h3><p>The J way: fundamentals first, sportsmanship always, every athlete plays.</p><span class="go">Basketball leagues</span></div></a><a class="area" href="/racquet-sports/junior-tennis/"><div class="pic"><img src="https://jdallas-assets.netlify.app/Youth-Racquet-Sports---Red-Ball-Tennis.png" alt="" loading="lazy"></div><div class="in"><h3>Tennis</h3><p>Red, Orange, and Green Ball development plus the Tennis Academy, ages 3 to 13, at the Zahler Funk Tennis Facility.</p><span class="go">Junior tennis programs</span></div></a><a class="area" href="/youth-sports/gymnastics"><div class="pic"><img src="https://jdallas-assets.netlify.app/large-JCC_day1-160.jpg" alt="" loading="lazy"></div><div class="in"><h3>Gymnastics</h3><p>Thirty years of confidence, strength, and friendship. Parent &amp; Tot through competitive team.</p><span class="go">Gymnastics classes</span></div></a><a class="area" href="/youth-sports/ninja"><div class="pic"><img src="/assets/winter/youth-sports-rec-high-five-ninja.jpg" alt="" loading="lazy"></div><div class="in"><h3>Ninja Class</h3><p>Run, jump, climb, balance, and conquer the course. Strength, agility, and confidence, Ninja Warrior style.</p><span class="go">Ninja classes</span></div></a><a class="area" href="/racquet-sports/pickleball/#juniors"><div class="pic"><img src="https://jdallas-assets.netlify.app/pickleball-2121x1414.webp" alt="" loading="lazy"></div><div class="in"><h3>Junior Pickleball</h3><p>Group lessons and clinics, indoors and out.</p><span class="go">Junior pickleball</span></div></a></div>
   </div>
 </section>
 <section class="sec soft" id="happening">
   <div class="wrap">
-<div class="sec-head"><div><h2>Happening in Youth Sports</h2><p class="lede">Registration open now across sports, gymnastics, and junior racquet programs.</p></div><a class="btn ghost" href="/events?aud=kids">All Youth Programs</a></div><div data-programs="cat:sport-y,racq-y,gym-y" data-limit="6" data-more="/events?aud=kids" data-empty="Fall youth leagues open on a rolling schedule."></div>
+<div class="sec-head"><div><h2>Happening in Youth Sports</h2><p class="lede">Registration open now across sports, gymnastics, and junior racquet programs.</p></div><a class="btn ghost" href="/events?aud=kids">All Youth Programs</a></div><div data-programs="tag:winter;cat:sport-y,racq-y,gym-y" data-limit="6" data-more="expand" data-empty="Winter youth programs open on a rolling schedule."></div>
   </div>
 </section>
 <section class="sec" id="contact">
   <div class="wrap">
-<div class="split"><div><h2>Questions? Talk to a Coach.</h2><p class="lede" style="margin-top:14px">Each sport has a director who runs it day to day.</p><div style="margin-top:28px"><div class="related"><a href="/adult-sports">Adult Sports</a><a href="/club-j">Club J After School</a><a href="/jcc-maccabi-games">JCC Maccabi Games</a><a href="https://www.jdallascamps.org">Camp</a></div></div></div><div><div class="aside"><h4>Program contacts</h4><div class="person"><span class="av" aria-hidden="true">NH</span><div><b>Nathan Hayes</b>Youth Sports<br><a href="mailto:nhayes@jccdallas.org">nhayes@jccdallas.org</a></div></div><div class="person"><span class="av" aria-hidden="true">NK</span><div><b>Neil Kenner</b>Racquet Sports Director<br><a href="mailto:nkenner@jccdallas.org">nkenner@jccdallas.org</a></div></div><div class="person"><span class="av" aria-hidden="true">CR</span><div><b>Curtis Reese</b>Pickleball Program Manager<br><a href="mailto:creese@jccdallas.org">creese@jccdallas.org</a></div></div><div class="person"><span class="av" aria-hidden="true">GO</span><div><b>Gymnastics Office</b>Donsky Gymnasium<br><a href="mailto:gymnastics@jccdallas.org">gymnastics@jccdallas.org</a> · <a href="tel:2142397190">(214) 239-7190</a></div></div></div></div></div>
+<div class="split"><div><h2>Questions? Talk to a Coach.</h2><p class="lede" style="margin-top:14px">Each sport has a director who runs it day to day.</p><div style="margin-top:28px"><div class="related"><a href="/adult-sports">Adult Sports</a><a href="/club-j">Club J After School</a><a href="/jcc-maccabi-games">JCC Maccabi Games</a><a href="https://www.jdallascamps.org">Camp</a></div></div></div><div><div class="aside"><h4>Program contacts</h4><div class="person"><span class="av" aria-hidden="true">JB</span><div><b>Joshua Bloomfield</b>Recreational Sports Director<br><a href="mailto:jbloomfield@jccdallas.org">jbloomfield@jccdallas.org</a></div></div><div class="person"><span class="av" aria-hidden="true">NH</span><div><b>Nathan Hayes</b>Adult Basketball<br><a href="mailto:nhayes@jccdallas.org">nhayes@jccdallas.org</a></div></div><div class="person"><span class="av" aria-hidden="true">NK</span><div><b>Neil Kenner</b>Racquet Sports Director<br><a href="mailto:nkenner@jccdallas.org">nkenner@jccdallas.org</a></div></div><div class="person"><span class="av" aria-hidden="true">CR</span><div><b>Curtis Reese</b>Pickleball Program Manager<br><a href="mailto:creese@jccdallas.org">creese@jccdallas.org</a></div></div><div class="person"><span class="av" aria-hidden="true">GO</span><div><b>Gymnastics Office</b>Donsky Gymnasium<br><a href="mailto:gymnastics@jccdallas.org">gymnastics@jccdallas.org</a> · <a href="tel:2142397190">(214) 239-7190</a></div></div></div></div></div>
   </div>
 </section>
 <section class="ctaband">

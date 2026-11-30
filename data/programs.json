@@ -1763,81 +1763,6 @@
    "btn": "View Schedule/Standings"
   },
   {
-   "id": 32,
-   "t": "High Five Sports at the J 3s Soccer",
-   "cat": "sport-y",
-   "type": "Program",
-   "aud": [
-    "ec"
-   ],
-   "ages": "Ages 3–4",
-   "dates": "Sundays · Fall session",
-   "days": "10:00 AM and 11:00 AM options",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b5b78977fb1857787027e_Youth%20Sports%20%26%20Rec%20-%20PreK%20Soccer%20Scrimmage%20Program.png",
-   "desc": "The High Five Sports Soccer Scrimmage Program introduces young players to game play in a fun, supportive environment. Each session combines skill-building with small-sided scrimmages to develop ball control, teamwork, confidence, listening skills, and game awareness.",
-   "reg": null,
-   "sessions": [
-    {
-     "label": "Sundays · 10:00 AM",
-     "sub": "Fall session",
-     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002741",
-     "sch": {
-      "k": "weekly",
-      "s": "2026-08-23",
-      "e": "2026-11-01",
-      "d": [
-       0
-      ]
-     }
-    },
-    {
-     "label": "Sundays · 11:00 AM",
-     "sub": "Fall session",
-     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002741",
-     "sch": {
-      "k": "weekly",
-      "s": "2026-08-23",
-      "e": "2026-11-01",
-      "d": [
-       0
-      ]
-     }
-    }
-   ],
-   "sub": [
-    "soccer"
-   ]
-  },
-  {
-   "id": 35,
-   "t": "High Five Sports at the J PreK Soccer",
-   "cat": "sport-y",
-   "type": "Program",
-   "aud": [
-    "ec",
-    "kids"
-   ],
-   "ages": "Ages 4–6",
-   "dates": "August 23 – November 1",
-   "days": "Sundays",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fa428d7814ac767165_Youth%20Sports%20%26%20Rec%20-%20High%20Five%20Soccer.png",
-   "desc": "High Five Sports Pre-K Sunday Soccer builds fundamental skills while introducing players to game play. Each session combines age-appropriate instruction with coach-led scrimmages focused on dribbling, passing, teamwork, confidence, and game awareness.",
-   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/13623",
-   "sch": [
-    {
-     "k": "weekly",
-     "s": "2026-08-23",
-     "e": "2026-11-01",
-     "d": [
-      0
-     ]
-    }
-   ],
-   "sub": [
-    "soccer"
-   ]
-  },
-  {
    "id": 36,
    "t": "High Five Sports at the J K & 1st Basketball",
    "cat": "sport-y",
@@ -1925,7 +1850,9 @@
   {
    "id": 235,
    "type": "Program",
-   "sub": [],
+   "sub": [
+    "basketball"
+   ],
    "tags": [
     "winter"
    ],
@@ -1933,6 +1860,7 @@
    "t": "High Five Sports 4's Basketball Scrimmage Program",
    "cat": "sport-y",
    "aud": [
+    "ec",
     "kids"
    ],
    "ages": "Age 4",
@@ -1962,6 +1890,7 @@
    "t": "High Five Sports MVP & Me Parent Tot Class",
    "cat": "sport-y",
    "aud": [
+    "ec",
     "kids",
     "families"
    ],
@@ -1980,6 +1909,27 @@
      ]
     }
    ]
+  },
+  {
+   "id": 239,
+   "t": "High Five Sports Soccer Skills",
+   "cat": "sport-y",
+   "type": "Program",
+   "aud": [
+    "ec",
+    "kids"
+   ],
+   "ages": "Preschool",
+   "dates": "Winter session",
+   "days": "",
+   "img": "/assets/winter/youth-sports-rec-high-five-soccer-skills.jpg",
+   "desc": "Dribbling, passing, shooting, and footwork for our youngest players. Coach-led games keep every kid moving, learning, and smiling.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//14456",
+   "sch": [],
+   "sub": [
+    "soccer"
+   ],
+   "tags": []
   },
   {
    "id": 172,
@@ -2047,29 +1997,32 @@
   },
   {
    "id": 173,
-   "t": "High Five J Ninja",
+   "t": "High Five Sports J Ninja",
    "cat": "sport-y",
    "type": "Program",
    "aud": [
+    "ec",
     "kids"
    ],
    "ages": "Kids",
-   "dates": "Wednesdays, January 13 – March 10",
-   "days": "",
+   "dates": "Wednesdays, November 18 – December 30",
+   "days": "Wednesdays",
    "img": "/assets/winter/youth-sports-rec-high-five-ninja.jpg",
-   "desc": "Run, jump, climb, and conquer the course! Our Kids Ninja Warrior classes are packed with obstacles that build strength, balance, agility, and confidence. Come ready to move and unleash your inner Ninja!",
-   "reg": "https://www.jccdallas.org/youth-sports/preschool-sports",
+   "desc": "Get ready to run, jump, climb, balance, and conquer the course! Our Kids Ninja Warrior class is an exciting, high-energy program designed to help children build strength, coordination, balance, agility, and confidence while having tons of fun. Kids take on age-appropriate obstacles and challenges inspired by Ninja Warrior, including climbing, crawling, jumping, balancing, swinging, and navigating obstacle courses. Each class encourages teamwork, perseverance, and trying new challenges in a fun and supportive environment. Come ready to move, have fun, and unleash your inner Ninja!",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//14455",
    "sch": [
     {
      "k": "weekly",
-     "s": "2027-01-13",
-     "e": "2027-03-10",
+     "s": "2026-11-18",
+     "e": "2026-12-30",
      "d": [
       3
      ]
     }
    ],
-   "sub": [],
+   "sub": [
+    "ninja"
+   ],
    "tags": [],
    "loc": "Donsky Gym"
   },
@@ -3187,7 +3140,7 @@
    "dates": "Thursday, February 25, 2027",
    "days": "",
    "img": "/assets/winter/big-energy-challah-bake.jpg",
-   "desc": "Knead, braid, and bake! Roll up your sleeves for a hands-on challah bake and take home a fresh, golden loaf (and the know-how to make it again).",
+   "desc": "Knead, braid, and bake! Roll up your sleeves for a hands-on challah bake and take home a freshly braided challah that is ready for you to bake at home (and the know-how to make it again).",
    "reg": "https://atasteofsweetness.eventive.org/schedule/6aea5f76b99b92a41d67c690",
    "sch": [
     {
@@ -7255,7 +7208,7 @@
    "dates": "January 27, 2027",
    "days": "7:30 PM",
    "img": "/assets/bookfest/shai-davidai.jpg",
-   "desc": "In American Intellectual Antisemitism: The Anti-Jewish Movement Tearing Through Our Universities, Shai Davidai tells the remarkable story of how one Columbia Business School professor helped sound the alarm on the rise of antisemitism and support for terrorism on America's most elite campuses, emerging as one of the world's most outspoken voices against anti-Jewish, anti-Israeli, and anti-American extremism.",
+   "desc": "In American Intellectual Antisemitism: The Anti-Jewish Movement Tearing Through Our Universities, Shai Davidai tells the remarkable story of how one Columbia Business School professor helped sound the alarm on the rise of antisemitism and support for terrorism on America's most elite campuses, emerging as one of the world's most outspoken voices against anti-Jewish, anti-Israeli, and anti-American extremism. Presented with MACA. Community partners: ADL, AJC, SWJC, and StandWithUs.",
    "reg": "https://2627bookfest.eventive.org/schedule/6aa1c018230d0457942d08d9",
    "sch": [
     {
@@ -7267,10 +7220,7 @@
    "tags": [
     "winter"
    ],
-   "src": "cms",
-   "sponsors": [
-    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg"
-   ]
+   "src": "cms"
   },
   {
    "id": 160,
@@ -7299,6 +7249,81 @@
    "src": "cms",
    "sponsors": [
     "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg"
+   ]
+  },
+  {
+   "id": 240,
+   "t": "My New Heart Says",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "February 18, 2027",
+   "days": "",
+   "img": "",
+   "desc": "Every heartbeat is a reminder to count every day. What if you didn't have to nearly lose your life to finally start living it? In April 2023, Scott Bennett woke up in a hospital bed and heard five words that changed everything: \"You have a new heart.\" Join us for an engaging and meaningful conversation about My New Heart Says with author Scott Bennett; Rabbi Michael Kushnick, Senior Rabbi of Congregation Anshai Torah; and Dr. Justin Grodin, M.D., M.P.H., Medical Director of the Internal Medicine Clinical Trials Unit and Associate Professor.",
+   "reg": "https://2627bookfest.eventive.org/schedule/6af64aea83d611f182a69645",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2027-02-18"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ]
+  },
+  {
+   "id": 241,
+   "t": "Escape!",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "April 5, 2027",
+   "days": "",
+   "img": "",
+   "desc": "Known for his sharp strategic mind, quick wit, and memorable run on Survivor, Stephen Fishbach is coming to Dallas. Stephen will share behind-the-scenes stories, insider Survivor insights, and his perspective on the strategy, psychology, and unforgettable moments that make the game so fascinating. We'll also dive into his novel, Escape!",
+   "reg": "https://2627bookfest.eventive.org/schedule/6af67e6c39d79aacce8a7a6b",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2027-04-05"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ]
+  },
+  {
+   "id": 242,
+   "t": "Peak Later",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "June 1, 2027",
+   "days": "",
+   "img": "",
+   "desc": "Peak Later is Talia Solomon's personal memoir, chronicling her \"bizarre, bully-filled childhood\" and how those experiences, which she once wished away, became some of her greatest advantages.",
+   "reg": "https://2627bookfest.eventive.org/schedule/6b05b6a4610c5781ba37bbd0",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2027-06-01"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
    ]
   },
   {

@@ -106,7 +106,7 @@ n_total = len(W)
 main = f"""<section class="dhero no-img wx-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Winter at The J</span></nav>
-    <span class="eyebrow">December 2026 through June 2027</span>
+    <span class="eyebrow">December 2026 through March 2027</span>
     <h1>Winter at The J 2026–27</h1>
     <p class="lede">Every program, class, and event at The J this season, in one place. Pick who it is for, open the calendar, or scroll the whole season and register in one click.</p>
     <div class="acts"><a class="btn pink" href="#season">Explore the Season</a><a class="btn on-dark" href="#calendar">Winter Calendar</a><a class="btn on-dark" href="/holidays-at-the-j">Holidays at The J</a></div>
