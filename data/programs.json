@@ -1792,7 +1792,7 @@
    "days": "7 weekly options",
    "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dac0203bacfc4d55092_Gymnastics-Preschool.png",
    "desc": "Balance, rolls, and first bar hangs in a class built for short attention spans. Young gymnasts develop strength, coordination, and body awareness through progressive, play-based skill building.",
-   "reg": null,
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Gymnastics",
    "sessions": [
     {
      "label": "Sundays · 10:15 AM – 11:00 AM",
@@ -1967,7 +1967,7 @@
    "days": "8 weekly options",
    "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dacd557662d0b887110_Youth%20Gymnastics%20-%20Ages%205%E2%80%936.png",
    "desc": "Skill progressions across floor, beam, bars, and vault as gymnasts work toward their first cartwheel and handstand. Classes build strength, flexibility, and confidence in a supportive environment.",
-   "reg": null,
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Gymnastics",
    "sessions": [
     {
      "label": "Sundays · 11:15 AM – 12:15 PM",
@@ -2141,7 +2141,7 @@
    "days": "10 weekly options",
    "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847daca30ff42998c51555_Youth%20Gymnastics%20-%20Ages%207%E2%80%939.png",
    "desc": "Round-offs, back walkovers, and beam series for gymnasts ready for real progressions. Athletes refine technique across all four events while building strength and self-assurance.",
-   "reg": null,
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Gymnastics",
    "sessions": [
     {
      "label": "Sundays · 11:15 AM – 12:15 PM",
@@ -2425,7 +2425,7 @@
    "days": "Sunday, Wednesday",
    "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dacbb03f6522f4eb1cd_Youth%20Gymnastics%20-%20Boys%20Gymnastics.png",
    "desc": "Rings, parallel bars, and vault in a boys-only class built around upper-body strength, power, and coordination.",
-   "reg": null,
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Gymnastics",
    "sessions": [
     {
      "label": "Sundays · 3:00 PM – 4:00 PM",
@@ -2538,8 +2538,9 @@
     }
    ],
    "sub": [
-    "gymnastics"
-   ]
+    "team"
+   ],
+   "ord": 9
   },
   {
    "id": 45,
@@ -4904,7 +4905,7 @@
    ],
    "ages": "Adults",
    "dates": "Ongoing — see the class schedule",
-   "days": "Monday and Wednesday evenings",
+   "days": "Monday and Wednesday evenings, 7:00–8:30 PM",
    "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a901b307e4ca88803c6bf54_custom_thumbnail_big-4.png",
    "ongoing": true,
    "desc": "Flip, stretch, strengthen, and have some fun. Adult Gymnastics offers a welcoming way to build strength, flexibility, balance, and coordination while learning gymnastics skills at your own pace. Whether you’re returning to the sport or trying it for the first time, come move, challenge yourself, and enjoy a workout that’s anything but routine.",
@@ -5607,7 +5608,8 @@
    ],
    "sub": [
     "gymnastics"
-   ]
+   ],
+   "ord": -5
   },
   {
    "id": 177,

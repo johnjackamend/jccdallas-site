@@ -73,6 +73,7 @@
     });
   }
   function sortByNext(a, b) {
+    var oa = a.ord || 0, ob = b.ord || 0; if (oa !== ob) return oa - ob;
     var na = nextDate(a), nb = nextDate(b);
     if (na && nb) return na - nb; if (na) return -1; if (nb) return 1; return 0;
   }
