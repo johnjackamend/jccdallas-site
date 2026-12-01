@@ -8,6 +8,8 @@ http://seasons.jccdallas.org/*   https://www.jccdallas.org/winter-at-the-j/  301
 
 /youth-sports/jiu-jitsu  /youth-sports/ninja  301
 
+/cyber  /  301
+/cyber/*  /  301
 # --- Temporary: /donate goes to the Annual Campaign page (page file kept; drop the ! to restore /donate) ---
 /donate  /annual-campaign  301!
 
