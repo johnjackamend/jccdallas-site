@@ -496,25 +496,6 @@
    "sub": []
   },
   {
-   "id": 10,
-   "t": "Exclusive Cyber Sale for J Members",
-   "cat": "social",
-   "type": "Event",
-   "aud": [
-    "family"
-   ],
-   "btn": "Exclusive Deals Coming Soon!",
-   "ages": "Members only",
-   "dates": "Dates to be announced",
-   "days": "",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b5b784490d276d6b76037_Big%20Energy%20-%20Exclusive%20Cyber%20Sale%20for%20J%20Members.png",
-   "ongoing": true,
-   "desc": "Unlock limited-time savings on select J programs and activities. From fitness and sports to camps and enrichment, enjoy special member-only pricing while these deals last.",
-   "reg": null,
-   "sch": [],
-   "sub": []
-  },
-  {
    "id": 222,
    "t": "Holiday Market at The J",
    "cat": "social",
