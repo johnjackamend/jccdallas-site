@@ -1,0 +1,1947 @@
+{
+ "note": "Entries moved out of programs.json by tools/expire.py after their last date. Copy one back and give it new dates to reuse it.",
+ "P": [
+  {
+   "id": 3,
+   "t": "North Texas Giving Day",
+   "cat": "social",
+   "type": "Event",
+   "aud": [
+    "family"
+   ],
+   "ages": "All ages",
+   "dates": "September 17, 2026",
+   "days": "Thursday",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b5b78e402000ded7a06e6_Big%20Energy%20-%20North%20Texas%20Giving%20Day.png",
+   "desc": "North Texas Giving Day is an annual online fundraising event bringing donors and nonprofits across the region together for a single day of giving. Hosted by Communities Foundation of Texas, it encourages support for the causes you care about through one centralized giving platform.",
+   "reg": "https://www.northtexasgivingday.org/organization/Jewish-Community-Center-Of-Dallas",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-17"
+    }
+   ],
+   "sub": [],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 4,
+   "t": "38th Annual Aaron Family JCC Golf Tournament",
+   "cat": "social",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "Tuesday, September 29, 2026",
+   "days": "Presented by Clay & Tracy Aaron",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b5b781cdf63aefdf4d6f6_Big%20Energy%20-%20Golf%20Tournament.png",
+   "desc": "Tee off for a great cause. Your sponsorship has a lasting impact, helping fund scholarships for children to attend summer camp and preschool, wellness and fitness programs for seniors, and lifesaving swimming lessons for individuals of all ages.",
+   "reg": "https://www.jccdallas.org/special-events/golf-tournament",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-29"
+    }
+   ],
+   "feat": true,
+   "featWhen": "September 29",
+   "featDesc": "Tee off for a great cause. Sponsorships and foursomes support programs across The J.",
+   "sub": [
+    "swim"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 5,
+   "t": "Sukkah Village",
+   "cat": "social",
+   "type": "Event",
+   "aud": [
+    "family"
+   ],
+   "ages": "All ages",
+   "dates": "September 30, 2026",
+   "days": "Wednesday",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f9479a70f08ad75467_Big%20Energy%20-%20Sukkah%20Village.png",
+   "desc": "Step inside Dallas' most creative sukkot for an unforgettable Sukkot celebration. Explore interactive booths, festive activities, and meaningful traditions while connecting with organizations from across our community.",
+   "reg": "https://sukkahvillage2026.eventive.org/schedule/6a5017365baf6c97720adcb9",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-30"
+    }
+   ],
+   "sub": [],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 6,
+   "t": "Jewish Film Festival of Dallas",
+   "cat": "film",
+   "also": [
+    "social"
+   ],
+   "type": "Event",
+   "aud": [
+    "adults",
+    "family"
+   ],
+   "ages": "All ages",
+   "dates": "September – October 2026",
+   "days": "Screening schedule on the festival page",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f420e647d1dc066c8b_Big%20Energy%20-%20Film%20Fest.png",
+   "desc": "For 30 seasons, the Jewish Film Festival of Dallas has brought powerful stories to the screen — a window into Jewish life, culture, history, and identity from around the world. Documentaries, dramas, and true stories that invite conversation and connection.",
+   "reg": "https://www.jccdallas.org/film-festival",
+   "regLabel": "View All Film Festival Events",
+   "sch": [
+    {
+     "k": "span",
+     "s": "2026-09-01",
+     "e": "2026-10-31"
+    }
+   ],
+   "feat": true,
+   "featWhen": "September – October",
+   "featDesc": "Thirty seasons of Jewish cinema, with documentaries, dramas, and filmmaker conversations.",
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 9,
+   "t": "J After Dark",
+   "cat": "social",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "family"
+   ],
+   "ages": "All ages",
+   "dates": "November 14, 2026",
+   "days": "Saturday evening",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ada3169e8f6ca339c158770_Big%20Social%20-%20J%20After%20Dark.png",
+   "desc": "J After Dark is your new destination for unforgettable nights at The J. Gather with friends and family for unique evening experiences featuring social sports, curated tastings, and family-friendly entertainment — all designed to bring our community together after hours.",
+   "reg": "https://jafterdark27.eventive.org/schedule",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-14"
+    }
+   ],
+   "sub": [],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 15,
+   "t": "Lenny Krayzelburg Visit",
+   "cat": "aqua-y",
+   "type": "Event",
+   "aud": [
+    "ec",
+    "kids",
+    "teens",
+    "family"
+   ],
+   "ages": "All ages",
+   "dates": "Sunday, October 18",
+   "days": "3 Meet & Greet opportunities",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f7a6c79aef3edbcdb5_Youth%20Aquatics%20-%20Lenny%20Krayzelburg%20Visit.png",
+   "desc": "Join Olympic gold medalist Lenny Krayzelburg for a special day dedicated to swim safety, skill development, and confidence in the water. Meet and greet times are 10:00–11:45 AM, 1:00–1:45 PM, and 2:00–3:00 PM. Make-up class options can be booked through IClassPro or by emailing lksa@jccdallas.org.",
+   "reg": null,
+   "noBtn": true,
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-18"
+    }
+   ],
+   "sub": [
+    "swim"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 22,
+   "t": "TCD Fall League Kickoff Clinic",
+   "cat": "racq-a",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "August 27, 2026",
+   "days": "Thursday evening",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f4572c69976c855f5c_Adult%20Racquet%20Sports%20-%20TCD%20Fall%20League%20Kickoff%20Clinic.png",
+   "desc": "Get ready for the Fall TCD season with this fast-paced preseason clinic. Players sharpen doubles strategy, positioning, communication, and match-play skills through live-ball drills, competitive games, and coaching from multiple pros. Wrap up the evening with time to connect on the patio.",
+   "reg": null,
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-08-27"
+    }
+   ],
+   "sub": [
+    "tennis"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 26,
+   "t": "Fall Sunday Morning Tennis Mixer",
+   "cat": "racq-a",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "October 11, 2026",
+   "days": "Sunday morning",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f4f31942aee0948c7a_Adult%20Racquet%20Sports%20-%20Fall%20Sunday%20Morning%20Tennis%20Mixer.png",
+   "desc": "Serve up a great time with social doubles tennis, upbeat music, mimosas, light refreshments, and plenty of opportunities to connect with friends.",
+   "reg": null,
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-11"
+    }
+   ],
+   "sub": [
+    "tennis"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 27,
+   "t": "TGI Thursday Pickleball: Throughout the Decades Mixer",
+   "cat": "racq-a",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "18+",
+   "dates": "October 29, 2026",
+   "days": "Thursday, 6:30 to 8:30 PM",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f44c1b00465f41a3f2_Adult%20Racquet%20Sports%20-%20Fall%20Pickleball%20Social.png",
+   "desc": "All levels welcome! Enjoy rotating courts, music, friendly competition, and the chance to dress in your favorite decade.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Racquet%20Sports&cat2=Pickleball%20Misc",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-29"
+    }
+   ],
+   "sub": [
+    "pickleball"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 36,
+   "t": "High Five Sports at the J K & 1st Basketball",
+   "cat": "sport-y",
+   "type": "Program",
+   "aud": [
+    "kids"
+   ],
+   "ages": "Ages 5–7",
+   "dates": "August 31 – October 19",
+   "days": "Mondays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fc5e9b524f222af296_Youth%20Sports%20%26%20Rec%20-%20High%20Five%20Preschool%20Basketball.png",
+   "desc": "High Five Sports Basketball helps young athletes build fundamental skills in a fun, energetic environment. Through age-appropriate drills and games, players improve dribbling, passing, shooting, defense, footwork, teamwork, confidence, and overall game awareness.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/13622",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-08-31",
+     "e": "2026-10-19",
+     "d": [
+      1
+     ]
+    }
+   ],
+   "sub": [
+    "basketball"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 39,
+   "t": "Gymnastics Team Late Night",
+   "cat": "gym-y",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "JCC Gems athletes",
+   "dates": "November 14, 2026",
+   "days": "Saturday evening",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fa428d7814ac7671de_Youth%20Gymnastics%20-%20Gymnastics%20Team%20Late%20Night.png",
+   "desc": "Give your JCC Gems athlete an unforgettable evening of fun, friendship, and team spirit. Participants enjoy exciting games, gymnastics activities, and team-building experiences designed to strengthen skills, build confidence, and create lasting memories.",
+   "reg": "mailto:gymnastics@jccdallas.org",
+   "regLabel": "Want to Join the Team?",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-14"
+    }
+   ],
+   "sub": [
+    "gymnastics"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 40,
+   "t": "Thanksgiving Break Program",
+   "cat": "gym-y",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Kindergarten – 8th grade",
+   "dates": "November 23, 2026",
+   "days": "Full day",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fa4c1b00465f41b88a_Youth%20Gymnastics%20-%20Thanksgiving%20Break%20Program.png",
+   "desc": "Keep the fun going during Thanksgiving Break. This full-day program combines morning gymnastics with afternoon games, creative activities, and indoor swimming in a safe, active, and engaging environment.",
+   "reg": null,
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-23"
+    }
+   ],
+   "sub": [
+    "gymnastics",
+    "swim",
+    "school-days-off"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 43,
+   "t": "Jewish History on the Rocks: Gangsters",
+   "cat": "learning",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adult",
+   "dates": "August 27, 2026",
+   "days": "Thursdays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f75e9b524f222ae8cc_Jewish%20Learning%20-%20Sacred%20Intimacy_%20Exploring%20Sex%20and%20Relationships%20in%20Jewish%20Tradition.png",
+   "desc": "Grab a drink and uncover the surprising story of Jewish gangsters in early 20th-century America. Explore the rise of organized crime, the unexpected role mob figures played in protecting Jewish communities, and their lasting impact on cities like Las Vegas. Each class pairs Jewish history with a themed craft cocktail.",
+   "reg": "https://djhs.givevirtuous.org/Event/history-on-the-rocks---jewish-gangsters",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-08-27"
+    }
+   ],
+   "sub": [
+    "jewish-learning"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 107,
+   "t": "Heroes and Villains of the Torah: Timeless Characters, Timeless Lessons",
+   "cat": "learning",
+   "type": "Program",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adult",
+   "dates": "September 2 – 23",
+   "days": "Wednesdays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a8df8bd2dc0120eb6f4469d_Jewish%20Learning.png",
+   "desc": "Who are the heroes and villains of the Torah — and is it really that simple? Explore unforgettable figures like Abraham, Sarah, Moses, Miriam, Pharaoh, and Jezebel through biblical texts and Jewish interpretation. Discover their strengths, flaws, and complex choices while uncovering timeless lessons about leadership, morality, faith, family, and the human experience.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13614",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-09-02",
+     "e": "2026-09-23",
+     "d": [
+      3
+     ]
+    }
+   ],
+   "sub": [
+    "jewish-learning"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 44,
+   "t": "Sacred Intimacy: Exploring Sex and Relationships in Jewish Tradition",
+   "cat": "learning",
+   "type": "Program",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adult",
+   "dates": "October 7 – 28",
+   "days": "Wednesdays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f78b1a671684e225ee_Jewish%20Learning%20-%20Jewish%20History%20on%20the%20Rocks_%20Gangsters.png",
+   "desc": "Explore what Jewish tradition teaches about love, relationships, intimacy, and ethics through engaging Talmudic texts and thoughtful discussion. Discover timeless wisdom on one of Judaism's most fascinating and relevant topics.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13615",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-10-07",
+     "e": "2026-10-28",
+     "d": [
+      3
+     ]
+    }
+   ],
+   "sub": [
+    "jewish-learning"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 46,
+   "t": "Jewish History on the Rocks: Ahoy",
+   "cat": "learning",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adult",
+   "dates": "November 12, 2026",
+   "days": "Thursdays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f7a507d02bf4bce51e_Jewish%20Learning%20-%20Jewish%20History%20on%20the%20Rocks_%20Ahoy.png",
+   "desc": "Set sail for a spirited evening uncovering the remarkable true stories of Jewish pirates who sailed the Caribbean, challenged empires, and fought for survival and freedom. Discover how Sephardic seafarers left their mark on history while enjoying a themed craft cocktail inspired by their adventures.",
+   "reg": "https://djhs.givevirtuous.org/Event/history-on-the-rocks---jewish-pirates-",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-12"
+    }
+   ],
+   "sub": [
+    "jewish-learning"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 47,
+   "t": "The J Spa Reset",
+   "cat": "fitness",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "18+",
+   "dates": "Sunday, November 8",
+   "days": "Wellness stations throughout",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7c5c5148da17982259efd3_Fitness%20-%20The%20J%20Spa%20Reset.png",
+   "desc": "Slow down with purpose and embrace the season with a restorative spa-style wellness experience. Rotate through thoughtfully curated wellness stations designed to relax the body, calm the mind, and leave you feeling refreshed and recharged.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//12130",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-08"
+    }
+   ],
+   "sub": [],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 48,
+   "t": "Pink Out",
+   "cat": "fitness",
+   "type": "Event",
+   "aud": [
+    "family"
+   ],
+   "ages": "All ages",
+   "dates": "October 22, 2026",
+   "days": "Thursday",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a9864877383f19816370ee8_Group%20Fitness%20-%20Pink%20Out.png",
+   "desc": "Wear pink. Stand together. Make an impact. Join The J community as we honor Breast Cancer Awareness Month, celebrate survivors, remember loved ones, and raise awareness through a day of unity, hope, and support.",
+   "reg": null,
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-22"
+    }
+   ],
+   "sub": [],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 49,
+   "t": "The J Reset: Glow & Flow",
+   "cat": "fitness",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "18+",
+   "dates": "November 8, 2026",
+   "days": "Sunday",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f61f6ae80f653af993_Fitness%20-%20The%20J%20Reset_%20Glow%20%26%20Flow.png",
+   "desc": "Exhale into fall with Sunday Reset, a spa-inspired wellness experience featuring Mini CRYO Facials, guided skincare, candlelight Reformer Pilates, essential oil exploration, and gratitude journaling. Designed to reduce stress, promote balance, and encourage connection, this immersive event offers the perfect opportunity to reset your body, mind, and spirit.",
+   "reg": null,
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-08"
+    }
+   ],
+   "sub": [
+    "pilates",
+    "yoga"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 50,
+   "t": "Bros on Reformers",
+   "cat": "fitness",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "November 15, 2026",
+   "days": "Sunday",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f620e647d1dc067cf0_Fitness%20-%20Bros%20on%20Reformers.png",
+   "desc": "This Men's Health Awareness Month, discover the power of Pilates in a Reformer class designed just for men. Whether you're new to Pilates or ready to try something different, you'll build strength, improve mobility, and leave feeling stronger, more balanced, and energized.",
+   "reg": null,
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-15"
+    }
+   ],
+   "sub": [
+    "pilates"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 55,
+   "t": "Theme Night: Mah Jongg & Martinis",
+   "cat": "mahj",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "August 12, 2026",
+   "days": "6–9 PM",
+   "img": "/assets/winter/j-mahj-theme-nights.jpg",
+   "desc": "Theme Nights in the J Mahj Room, open to members and non-members.",
+   "reg": "https://www.jccdallas.org/events/theme-night-mah-jongg-martinis",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-08-12"
+    }
+   ],
+   "sub": [
+    "mahj"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 56,
+   "t": "Theme Night: Oh Hot BAM!",
+   "cat": "mahj",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "September 2, 2026",
+   "days": "6–9 PM",
+   "img": "/assets/winter/j-mahj-theme-nights.jpg",
+   "desc": "Theme Nights in the J Mahj Room, open to members and non-members.",
+   "reg": "https://jmahj.eventive.org/schedule/6a3d8b9f185ecdbd30900a1d",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-02"
+    }
+   ],
+   "sub": [
+    "mahj"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 57,
+   "t": "Theme Night: PUNG-kin Mahj Night",
+   "cat": "mahj",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "October 22, 2026",
+   "days": "6–9 PM",
+   "img": "/assets/winter/j-mahj-theme-nights.jpg",
+   "desc": "Theme Nights in the J Mahj Room, open to members and non-members.",
+   "reg": "https://jmahj.eventive.org/schedule/6a3d86c4f97bf622c954cad3",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-22"
+    }
+   ],
+   "sub": [
+    "mahj"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 58,
+   "t": "Theme Night: Tacos, Turkey & Tiles",
+   "cat": "mahj",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "November 19, 2026",
+   "days": "6–9 PM",
+   "img": "/assets/winter/j-mahj-theme-nights.jpg",
+   "desc": "Theme Nights in the J Mahj Room, open to members and non-members.",
+   "reg": "https://jmahj.eventive.org/schedule/6a3d8ce641409cb6233d074b",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-19"
+    }
+   ],
+   "sub": [
+    "mahj"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 61,
+   "t": "J Dallas Competitive Mahj League (Mondays)",
+   "cat": "mahj",
+   "type": "Program",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "October 12 – November 23",
+   "days": "Monday evenings",
+   "img": "/assets/winter/j-mahj-competitive-league.jpg",
+   "desc": "Challenge your skills and enjoy spirited competition in the J Dallas Competitive Mahj League. Connect with fellow enthusiasts, sharpen your strategy, and experience the excitement of league play. Championship night is November 23.",
+   "reg": "https://jmahj.eventive.org/schedule/6a3d92f075df250b8b0d0985",
+   "sch": [
+    {
+     "k": "dates",
+     "list": [
+      "2026-10-12",
+      "2026-10-19",
+      "2026-10-26",
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-16",
+      "2026-11-23"
+     ]
+    }
+   ],
+   "sub": [
+    "mahj"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 66,
+   "t": "Improv/Acting & Theater Games (Ages 8–12)",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "kids"
+   ],
+   "ages": "Ages 8–12",
+   "dates": "September 17 – November 19",
+   "days": "Thursdays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f77e9b274f32e85117_Youth%20Arts%20%26%20Culture%20-%20Improv_Acting%20%26%20Theater%20Games.png",
+   "desc": "Build confidence, creativity, and quick-thinking skills through improvisation, acting exercises, and interactive theater games. Students strengthen communication, teamwork, and imagination while having fun in a supportive, high-energy environment.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13691",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-09-17",
+     "e": "2026-11-19",
+     "d": [
+      4
+     ]
+    }
+   ],
+   "sub": [
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 68,
+   "t": "JPAS Social Crew: Karaoke & Ice Cream Sundae Bar",
+   "cat": "arts-y",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Youth",
+   "dates": "September 17, 2026",
+   "days": "Thursday evening",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f92b94b9abf1ae8b07_Youth%20Arts%20%26%20Culture%20-%20JPAS%20Social%20Crew_%20Karaoke%20%26%20Ice%20Cream%20Sundae%20Bar.png",
+   "desc": "Grab the mic, sing your favorite songs, and enjoy an evening filled with laughter, music, and sweet treats. The perfect opportunity to make new friends and create unforgettable memories together.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13696",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-17"
+    }
+   ],
+   "sub": [
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 70,
+   "t": "Create & Write Your Own Play",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Youth",
+   "dates": "September 22 – November 17",
+   "days": "Tuesdays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f9b881b329477fbf22_Youth%20Arts%20%26%20Culture%20-%20Create%20%26%20Write%20Your%20Own%20Play.png",
+   "desc": "Bring your imagination to life by transforming a story into an original stage production. Students collaborate on writing, choreography, rehearsals, and performance while developing creativity, confidence, and teamwork.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13688",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-09-22",
+     "e": "2026-11-17",
+     "d": [
+      2
+     ]
+    }
+   ],
+   "sub": [
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 72,
+   "t": "Film & Commercials",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Youth",
+   "dates": "September 28 – November 16",
+   "days": "Mondays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a96e130f758c41a0965283e_Youth%20Arts%20%26%20Culture%20-%20Film%20%26%20Commercials.png",
+   "desc": "Lights, camera, action. Explore on-camera acting, scriptwriting, and filmmaking while creating scenes and commercials. Students work behind and in front of the camera before premiering their creative projects for family and friends.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13695",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-09-28",
+     "e": "2026-11-16",
+     "d": [
+      1
+     ]
+    }
+   ],
+   "sub": [
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 73,
+   "t": "Theatrical Make-Up Workshop",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Youth",
+   "dates": "October 8 & October 15",
+   "days": "Two sessions",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fb6daa9e7c51b44a55_Youth%20Arts%20%26%20Culture%20-%20Theatrical%20Make-Up%20Workshop.png",
+   "desc": "Discover the art of stage makeup in this hands-on workshop led by a professional artist. Students learn techniques that transform performers into unforgettable characters while exploring creativity and theatrical storytelling.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13689",
+   "sch": [
+    {
+     "k": "dates",
+     "list": [
+      "2026-10-08",
+      "2026-10-15"
+     ]
+    }
+   ],
+   "sub": [
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 75,
+   "t": "Musical Theater for Teens",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Teens",
+   "dates": "October 11 – November 15",
+   "days": "Sundays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f961367753546d4dac_Youth%20Arts%20%26%20Culture%20-%20Musical%20Theater%20for%20Teens.png",
+   "desc": "Take your performance skills to the next level through focused training in acting, singing, and dance. Guided by experienced professionals, teens build confidence, versatility, and stage presence in this immersive six-week experience.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13687",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-10-11",
+     "e": "2026-11-15",
+     "d": [
+      0
+     ]
+    }
+   ],
+   "sub": [
+    "dance",
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 76,
+   "t": "JPAS Social Crew: Movie & Popcorn",
+   "cat": "arts-y",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Youth",
+   "dates": "October 22, 2026",
+   "days": "Thursday evening",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fab7759edcc9fc27c6_Youth%20Arts%20%26%20Culture%20-%20JPAS%20Social%20Crew_%20Movie%20%26%20Popcorn.png",
+   "desc": "Sit back, relax, and enjoy a movie night with your JPAS friends. Complete with popcorn and plenty of laughs, it's the perfect evening to connect, unwind, and make lasting memories together.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13697",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-22"
+    }
+   ],
+   "sub": [
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 77,
+   "t": "JPAS Social Crew: Bowling & Pizza",
+   "cat": "arts-y",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Youth",
+   "dates": "November 12, 2026",
+   "days": "Thursday evening",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f93f8092cc2900261a_Youth%20Arts%20%26%20Culture%20-%20JPAS%20Social%20Crew_%20Bowling%20%26%20Pizza.png",
+   "desc": "Strike up some fun with an exciting evening of bowling, pizza, and friendship. Enjoy a night out with fellow JPAS friends while parents enjoy an evening of their own.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13698",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-12"
+    }
+   ],
+   "sub": [
+    "theater"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 78,
+   "t": "Club J: Sukkot Break",
+   "cat": "clubj",
+   "type": "Program",
+   "aud": [
+    "kids"
+   ],
+   "ages": "Grades K–6",
+   "dates": "Sept 28 – Oct 2",
+   "days": "6 registration options",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f6ed7e6f40e383f10f_Club%20J%20-%20School%20Days%20Off.png",
+   "desc": "While school is out, Club J is in. Join us for games, crafts, swimming, sports, and more — a full day of fun and friendship in a safe, welcoming environment. For students in grades K–6.",
+   "reg": null,
+   "sessions": [
+    {
+     "label": "Full Week",
+     "sub": "Sept 28 – Oct 2",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13648",
+     "sch": {
+      "k": "span",
+      "s": "2026-09-28",
+      "e": "2026-10-02"
+     }
+    },
+    {
+     "label": "Monday",
+     "sub": "Monday, Sept 28",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13636",
+     "sch": {
+      "k": "once",
+      "s": "2026-09-28"
+     }
+    },
+    {
+     "label": "Tuesday",
+     "sub": "Tuesday, Sept 29",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13637",
+     "sch": {
+      "k": "once",
+      "s": "2026-09-29"
+     }
+    },
+    {
+     "label": "Wednesday",
+     "sub": "Wednesday, Sept 30",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13641",
+     "sch": {
+      "k": "once",
+      "s": "2026-09-30"
+     }
+    },
+    {
+     "label": "Thursday",
+     "sub": "Thursday, Oct 1",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13639",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-01"
+     }
+    },
+    {
+     "label": "Friday",
+     "sub": "Friday, Oct 2",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13642",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-02"
+     }
+    },
+    {
+     "label": "Club J: Sukkot (Friday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13642",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-02"
+     }
+    },
+    {
+     "label": "Club J: Sukkot (Thursday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13639",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-01"
+     }
+    },
+    {
+     "label": "Club J: Sukkot (Wednesday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13641",
+     "sch": {
+      "k": "once",
+      "s": "2026-09-30"
+     }
+    },
+    {
+     "label": "Club J: Sukkot (Full Week)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13648",
+     "sch": {
+      "k": "once",
+      "s": "2026-09-28"
+     }
+    },
+    {
+     "label": "Club J: Sukkot (Tuesday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13637",
+     "sch": {
+      "k": "once",
+      "s": "2026-09-29"
+     }
+    },
+    {
+     "label": "Club J: Sukkot (Monday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13636",
+     "sch": {
+      "k": "once",
+      "s": "2026-09-28"
+     }
+    }
+   ],
+   "sub": [
+    "swim",
+    "school-days-off"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 102,
+   "t": "Club J: Fall Break",
+   "cat": "clubj",
+   "type": "Program",
+   "aud": [
+    "kids"
+   ],
+   "ages": "Grades K–6",
+   "dates": "Oct 8 – Oct 9",
+   "days": "2 registration options",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f6ed7e6f40e383f10f_Club%20J%20-%20School%20Days%20Off.png",
+   "desc": "While school is out, Club J is in. Join us for games, crafts, swimming, sports, and more — a full day of fun and friendship in a safe, welcoming environment. For students in grades K–6.",
+   "reg": null,
+   "sessions": [
+    {
+     "label": "Thursday",
+     "sub": "Thursday, Oct 8",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13625",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-08"
+     }
+    },
+    {
+     "label": "Friday",
+     "sub": "Friday, Oct 9",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13626",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-09"
+     }
+    },
+    {
+     "label": "Club J: Fall Break (Friday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13626",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-09"
+     }
+    },
+    {
+     "label": "Club J: Fall Break (Thursday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13625",
+     "sch": {
+      "k": "once",
+      "s": "2026-10-08"
+     }
+    }
+   ],
+   "sub": [
+    "swim",
+    "school-days-off"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 103,
+   "t": "Club J: School Days Off",
+   "cat": "clubj",
+   "type": "Program",
+   "aud": [
+    "kids"
+   ],
+   "ages": "Grades K–6",
+   "dates": "Nov 2 – Nov 3",
+   "days": "2 registration options",
+   "img": "/assets/winter/club-j-school-days-out.jpg",
+   "desc": "While school is out, Club J is in. Join us for games, crafts, swimming, sports, and more — a full day of fun and friendship in a safe, welcoming environment. For students in grades K–6.",
+   "reg": null,
+   "sessions": [
+    {
+     "label": "Monday",
+     "sub": "Monday, Nov 2",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13628",
+     "sch": {
+      "k": "once",
+      "s": "2026-11-02"
+     }
+    },
+    {
+     "label": "Tuesday",
+     "sub": "Tuesday, Nov 3",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13629",
+     "sch": {
+      "k": "once",
+      "s": "2026-11-03"
+     }
+    },
+    {
+     "label": "Club J: School Day Off (Monday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13628",
+     "sch": {
+      "k": "once",
+      "s": "2026-11-02"
+     }
+    },
+    {
+     "label": "Club J: School Day Off (Tuesday)",
+     "sub": null,
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13629",
+     "sch": {
+      "k": "once",
+      "s": "2026-11-03"
+     }
+    }
+   ],
+   "sub": [
+    "swim",
+    "school-days-off"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 104,
+   "t": "Club J: Thanksgiving Breaktacular",
+   "cat": "clubj",
+   "type": "Program",
+   "aud": [
+    "kids"
+   ],
+   "ages": "Grades K–6",
+   "dates": "Nov 23 – Nov 25",
+   "days": "9:00 AM to 4:00 PM · sign up for one, two, or all three days",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f6ed7e6f40e383f10f_Club%20J%20-%20School%20Days%20Off.png",
+   "desc": "No school? No problem! Three days of play, creating, swimming, and fun. Each morning campers pick a specialty track (Sports, Tennis, Gymnastics, Creative Arts, or Creative Arts Cooking); afternoons bring everyone together for lunch, swimming, games, and crafts. Before and after care available for an additional cost; no after care Wednesday.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003666",
+   "sessions": [
+    {
+     "label": "Monday",
+     "sub": "Monday, Nov 23",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003666",
+     "sch": {
+      "k": "once",
+      "s": "2026-11-23"
+     }
+    },
+    {
+     "label": "Tuesday",
+     "sub": "Tuesday, Nov 24",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003666",
+     "sch": {
+      "k": "once",
+      "s": "2026-11-24"
+     }
+    },
+    {
+     "label": "Wednesday",
+     "sub": "Wednesday, Nov 25",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003666",
+     "sch": {
+      "k": "once",
+      "s": "2026-11-25"
+     }
+    }
+   ],
+   "sub": [
+    "swim",
+    "school-days-off"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 90,
+   "t": "ARC Lifeguarding Instructor Trainer Recertification",
+   "cat": "emerg",
+   "type": "Program",
+   "aud": [
+    "teens",
+    "adults"
+   ],
+   "ages": "Certified instructors",
+   "dates": "August 24, 2026",
+   "days": "Single-day course",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f7fa93091cee871288_Emergency%20Training%20-%20ARC%20Lifeguarding%20Instructor%20Trainer%20Recertification.png",
+   "desc": "Renew your American Red Cross Lifeguarding Instructor or Instructor Trainer certification through this required recertification course. Participants refresh in-water skills, review current policies and procedures, and stay prepared to train the next generation of lifeguards.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002372",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-08-24"
+    }
+   ],
+   "sub": [
+    "lifeguarding"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 93,
+   "t": "Theme Day: Hats Off to Mah Jongg!",
+   "cat": "mahj",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "18+",
+   "dates": "September 15, 2026",
+   "days": "1:00 – 4:00 PM",
+   "img": "/assets/winter/j-mahj-social-league-competitive-league-and-theme-nights.jpg",
+   "desc": "A daytime Theme Day in the J Mahj Room, open to members and non-members.",
+   "reg": "https://jmahj.eventive.org/schedule/6a3d8c09c73697676bfc281c",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-15"
+    }
+   ],
+   "sub": [
+    "mahj"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 94,
+   "t": "Theme Day: Let’s Play a Latte Mahj!",
+   "cat": "mahj",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "18+",
+   "dates": "October 1, 2026",
+   "days": "9:30 AM – 12:30 PM",
+   "img": "/assets/winter/j-mahj-social-league-competitive-league-and-theme-nights.jpg",
+   "desc": "A daytime Theme Day in the J Mahj Room, open to members and non-members.",
+   "reg": "https://jmahj.eventive.org/schedule/6a3d8594b4b010207203660b",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-01"
+    }
+   ],
+   "sub": [
+    "mahj"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 33,
+   "t": "High Five Sports at the J Monday Preschool Basketball",
+   "cat": "sport-y",
+   "type": "Program",
+   "aud": [
+    "ec"
+   ],
+   "ages": "Ages 3–5",
+   "dates": "August 31 – October 19",
+   "days": "Mondays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fc5e9b524f222af296_Youth%20Sports%20%26%20Rec%20-%20High%20Five%20Preschool%20Basketball.png",
+   "desc": "High Five Sports Preschool Basketball introduces young athletes to the game in a fun, encouraging environment. Through age-appropriate games and drills, players develop dribbling, passing, shooting, balance, coordination, teamwork, and confidence.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/13612",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-08-31",
+     "e": "2026-10-19",
+     "d": [
+      1
+     ]
+    }
+   ],
+   "sub": [
+    "basketball"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 34,
+   "t": "High Five Sports at the J Tuesday Preschool T-Ball",
+   "cat": "sport-y",
+   "type": "Program",
+   "aud": [
+    "ec"
+   ],
+   "ages": "Ages 3–5",
+   "dates": "September 1 – October 20",
+   "days": "Tuesdays",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dac49842a64933e887d_Youth%20Sports%20%26%20Rec%20-%20High%20Five%20Preschool%20T-Ball.png",
+   "desc": "High Five Sports Preschool T-Ball introduces young athletes to baseball through fun, movement-based activities. Players develop throwing, catching, hitting, running, and hand-eye coordination while learning teamwork, sportsmanship, and basic game skills.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/13621",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2026-09-01",
+     "e": "2026-10-20",
+     "d": [
+      2
+     ]
+    }
+   ],
+   "sub": [
+    "t-ball"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 108,
+   "t": "Soulful Spirited Sukkot Stretch",
+   "cat": "fitness",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "Adults",
+   "dates": "Sunday, September 27",
+   "days": "10:30 AM",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a901a609832154e658a66e4_custom_thumbnail_big.png",
+   "desc": "Find your center and celebrate Sukkot through movement, mindfulness, and connection. Led by Renee and Marketa, this special yoga experience blends meaningful movement with fall vibes and the spirit of gratitude and community.",
+   "reg": "https://www.jccdallas.org/myjapp",
+   "regLabel": "Register on MY J APP",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-27"
+    }
+   ],
+   "sub": [
+    "yoga"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 112,
+   "t": "October Member Appreciation Month",
+   "cat": "member",
+   "type": "Event",
+   "aud": [
+    "family"
+   ],
+   "ages": "J members",
+   "dates": "All of October",
+   "days": "Surprises and perks throughout the month",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a901bc47f6dd44aa468effd_custom_thumbnail_big-5.png",
+   "desc": "This month is all about YOU. We’re celebrating the incredible members who make The J such a special place to connect, move, grow, and belong. Enjoy special surprises, perks, activities, and more throughout the month — just a little extra love to say thank you for being part of our J community.",
+   "reg": null,
+   "noBtn": true,
+   "sch": [
+    {
+     "k": "span",
+     "s": "2026-10-01",
+     "e": "2026-10-31"
+    }
+   ],
+   "sub": [],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 119,
+   "t": "For the Love of a Woman",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "September 8, 2026",
+   "days": "",
+   "desc": "The Story: When a mysterious letter arrives after her mother's death, Esther journeys from America to Israel to uncover a hidden family secret. As past and present intertwine, she discovers a powerful story of love, identity, and choices that echo across generations.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a5510060ba05e1a9d407461_custom_thumbnail_big.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a1df9a94a818d8edaabadf6",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-08"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 120,
+   "t": "Ethan Bloom",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "September 9, 2026",
+   "days": "",
+   "desc": "The Story: As his Bar Mitzvah approaches, thirteen-year-old Ethan Bloom finds himself questioning faith, identity, and where he truly belongs. Filled with humor and heart, this coming-of-age story follows one boy's unexpected spiritual journey toward self-discovery.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a5510d6a2aa02c401383f25_custom_thumbnail_big.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a1f07f50a54dded7ed3861a",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-09"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 121,
+   "t": "Once Upon My Mother",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "September 14, 2026",
+   "days": "",
+   "desc": "The Story: When her son is born with a club foot, Esther refuses to accept the limitations others place before him. Spanning decades, this inspiring true story celebrates a mother's unwavering determination, resilience, and the extraordinary power of unconditional love.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a55156eb96b59313fa96cba_custom_thumbnail_big.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a1f09da3e4f3cf37985fdb0",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-14"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 122,
+   "t": "Dust Bowls and Jewish Souls: Another Side of Woody Guthrie",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "September 16, 2026",
+   "days": "",
+   "desc": "The Story: Discover the little-known Jewish influence behind legendary songwriter Woody Guthrie. Through music, history, and personal relationships, this documentary reveals how New York's vibrant Jewish community shaped the life, legacy, and songs of an American icon.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a55118d9b63b7cf53ee1598_custom_thumbnail_big.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a1f0868a5433774ead9ccb0",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-16"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 123,
+   "t": "The Soundman",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "September 22, 2026",
+   "days": "",
+   "desc": "The Story: Brussels, 1940. As war looms across Europe, a young actress and a gifted radio sound engineer meet inside Belgium's famed broadcasting house. Bound by storytelling and music, their romance unfolds against the growing uncertainty of a changing world.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a5511bcc2d7a399c36df42b_custom_thumbnail_big-1.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a1f08a483bafd6487173858",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-22"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 124,
+   "t": "The Floaters",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "September 23, 2026",
+   "days": "",
+   "desc": "The Story: A struggling musician returns to her childhood Jewish summer camp to mentor a quirky group of misfit campers. As the camp faces closure, unexpected friendships, laughter, and teamwork inspire everyone to rediscover the true meaning of community. ‍",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a5511f49d6cfb27f73c7281_custom_thumbnail_big-2.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a3d953775df250b8b0d2e12",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-09-23"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 125,
+   "t": "The Road Between Us: The Ultimate Rescue",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 6, 2026",
+   "days": "",
+   "desc": "The Story: Retired Israeli General Noam Tibon races into danger to rescue his family during the October 7, 2023 terrorist attacks in Israel. This gripping documentary chronicles courage, sacrifice, and the extraordinary determination to protect loved ones.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a551303c6196f24b346756d_custom_thumbnail_big.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a1f08fd2cd26642601cafb9",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-06"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 126,
+   "t": "The Pianist's Choice",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 12, 2026",
+   "days": "",
+   "desc": "The Story: As World War II begins, celebrated pianist François Touraine faces an impossible decision. To save the woman he loves—a Jewish music teacher—he must perform in Germany, confronting impossible choices where love, survival, and morality collide.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a551356424f112d5b6b86d9_custom_thumbnail_big-1.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a26eaaee004069fe31c9b7d",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-12"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 127,
+   "t": "My One and Only",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 19, 2026",
+   "days": "",
+   "desc": "The Story: After the birth of her first child, a newly religious woman becomes convinced her husband is no longer the man she married. This compelling mystery explores love, faith, identity, and the quiet transformations that test every relationship. ‍",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a55138b9b63b7cf53ef36ce_custom_thumbnail_big.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a3d957988cd18442ae6202d",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-19"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 128,
+   "t": "The Ice Cream Man",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 5, 2026",
+   "days": "",
+   "desc": "The Ice Cream Man The Story: Based on an incredible true story, beloved ice cream shop owner Ernst Cahn's courage sparks one of history's largest anti-Nazi protests. This powerful film honors resilience, sacrifice, and the extraordinary impact one person can have against injustice.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a57ab0ccad83b4e59e910a2_custom_thumbnail_big.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a21f3c4e30afbc17d6e843a",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-05"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 129,
+   "t": "Kinder Doll: A Kindertransport Story",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 5, 2026",
+   "days": "",
+   "desc": "‍ Kinder Doll: A Kindertransport Story The Story: Inspired by the Kindertransport rescue mission, this touching story follows two children fleeing Nazi-occupied Europe with only a treasured teddy bear and doll. Their emotional journey captures hope, courage, and the strength to begin again.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a57ab551eb3ef343ea4c819_custom_thumbnail_big-1.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a21f3c4e30afbc17d6e843a",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-05"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 133,
+   "t": "The Love We Found",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "November 2, 2026",
+   "days": "",
+   "desc": "Nearly a decade after losing the love of her life, Lucy discovers a hidden clue that leads her to Rome in search of answers about the past. This emotional novel explores grief, family, second chances, and the enduring power of love to shape the future.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a68af6f57487e472c96d0c6_Nov%202.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a2b063f8e17fa5fa888324a",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-02"
+    }
+   ],
+   "sub": [],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 134,
+   "t": "A Hollywood Ending",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "November 16, 2026",
+   "days": "",
+   "desc": "Award-winning NBA journalist Yaron Weitzman takes readers behind the scenes of the Los Angeles Lakers and LeBron James era through more than 250 exclusive interviews. This compelling book explores championships, power, leadership, and the business of basketball's most iconic franchise.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a68afa2a8a9fddb8cdad40e_Nov%2016.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a2b07b2f2052bc9a9327518",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-16"
+    }
+   ],
+   "sub": [
+    "basketball"
+   ],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 135,
+   "t": "A Year of Jewish Joy",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "November 18, 2026",
+   "days": "",
+   "desc": "Blending timeless Jewish traditions with modern entertaining, A Year of Jewish Joy features more than 75 recipes, creative table settings, and meaningful holiday inspiration. Rebekah Lowin shares practical ideas that help transform Shabbat and every Jewish celebration into memorable gatherings filled with warmth, beauty, and connection. ‍",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a68afabaf053fbe0115f2c8_Nov%2018.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a21fa67eb1966e7eccd459d",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-18"
+    }
+   ],
+   "sub": [],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 143,
+   "t": "The Chief: The Story of the Boston Celtics' Most Enigmatic Icon",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 15, 2026",
+   "days": "",
+   "desc": "NBA Hall of Famer Robert \"The Chief\" Parish reflects on his remarkable journey from rural Louisiana to four NBA championships and a record-setting 21 seasons in professional basketball. In conversation with longtime Dallas Mavericks broadcaster Chuck Cooperstein , who has covered the NBA for more than three decades and is one of basketball's most respected play-by-play voices. The evening will be introduced by legendary broadcaster Brad Sham .",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a68af5541e651354f5456fc_Oct%2015.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a554e43f94a10f6e948cc91",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-15"
+    }
+   ],
+   "sub": [
+    "basketball"
+   ],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688b03fd63bff8dbfd6b52_custom_thumbnail_big.png"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 145,
+   "t": "Beyond the Pink: Navigating Life, Health and Breast Cancer",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 25, 2026",
+   "days": "",
+   "desc": "Written by leading medical oncologist Dr. Eleonora Teplinsky, Beyond the Pink combines expert medical guidance with compassionate support for every stage of the breast cancer journey. In conversation with Kim Holden , a somatic intimacy coach and 21-year breast cancer survivor who helps women reclaim confidence, healing, and connection after life's most difficult chapters.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a68af621ea7d8febb68ad90_Oct%2025.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a554f40c41796b84ad8a163",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-25"
+    }
+   ],
+   "sub": [],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688ee7a7d7cab922c33d64_custom_thumbnail_big.png"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 146,
+   "t": "Hold on to Your Music, A Mother's Legacy",
+   "cat": "film",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "October 5, 2026",
+   "days": "",
+   "desc": "‍ Hold on to Your Music, A Mother's Legacy ‍ The Story: Three generations of Jewish women confront the lasting impact of the Holocaust through music, memory, and family. Spanning Vienna, London, and Los Angeles, this moving story explores healing, resilience, and the enduring power of legacy.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a7e019ca6a84fef7a4ba966_Hold%20On%20to%20Music.png",
+   "reg": "https://30thfilmfestival.eventive.org/schedule/6a21f3c4e30afbc17d6e843a",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-10-05"
+    }
+   ],
+   "sub": [
+    "film"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 147,
+   "t": "A Time to Gather: How Ritual Created the World—and How It Can Save Us",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "November 5, 2026",
+   "days": "",
+   "desc": "In A Time to Gather , bestselling author Bruce Feiler explores the resurgence of rituals that are helping people reconnect in an increasingly fragmented world. Drawing on stories from six continents and more than 100 ritual designers, he reveals how meaningful gatherings can strengthen relationships, celebrate life's milestones, and foster a deeper sense of belonging.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a68af79c853697cbfe29a17_Nov%205.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a554b2f12d4540340e9d004",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-05"
+    }
+   ],
+   "sub": [
+    "visual-arts",
+    "bookfest"
+   ],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 148,
+   "t": "Israel on Trial: Examining the History, the Evidence, and the Law",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "November 10, 2026",
+   "days": "",
+   "desc": "In this New York Times bestselling book, Judge Roy K. Altman examines today’s most debated claims surrounding Israel through history, international law, and evidence. Blending legal analysis with historical context, he challenges readers to separate facts from rhetoric in today’s complex conversations. Join Judge Roy Altman in conversation with Joel Schwitzer for a timely and thought-provoking discussion that brings these critical issues to life.",
+   "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a68af82183011d336e6e5b6_Nov%2010.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a21c662fabe348a90e9293b",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-10"
+    }
+   ],
+   "sub": [],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg",
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688f0fa2f23aee95f3f9ba_custom_thumbnail_big-3.png",
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688f0f2ce03aadd7daca2e_custom_thumbnail_big-2.png",
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688f0f00efa2a0f3f1111b_custom_thumbnail_big-1.png"
+   ],
+   "archivedOn": "2026-12-01"
+  },
+  {
+   "id": 149,
+   "t": "Millennial Menopause",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "November 11, 2026",
+   "days": "",
+   "desc": "With humor, honesty, and expert insight, Millennial Menopause offers a fresh guide to hormonal changes, mental health, careers, relationships, and self-advocacy. It empowers millennial women to navigate menopause with confidence, clarity, and community. Join author Lauren Tetenbaum in conversation with Tara Ohayon for an open, engaging discussion about navigating this next chapter with knowledge and confidence.",
+   "img": "/assets/bookfest/millennial-menopause.png",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a2b0704b4779a70eea0e23f",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-11-11"
+    }
+   ],
+   "sub": [
+    "bookfest"
+   ],
+   "sponsors": [
+    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg"
+   ],
+   "archivedOn": "2026-12-01"
+  }
+ ],
+ "sessions": [
+  {
+   "programId": 179,
+   "program": "Gymnastics Open Gym",
+   "archivedOn": "2026-12-01",
+   "session": {
+    "label": "Nov 29: Toddlers & Preschoolers",
+    "sub": "1:30–2:30 PM",
+    "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?instanceCode=INST-014418",
+    "sch": {
+     "k": "once",
+     "s": "2026-11-29"
+    }
+   }
+  },
+  {
+   "programId": 179,
+   "program": "Gymnastics Open Gym",
+   "archivedOn": "2026-12-01",
+   "session": {
+    "label": "Nov 29: Elementary & Middle School",
+    "sub": "2:45–4:15 PM",
+    "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?instanceCode=INST-014420",
+    "sch": {
+     "k": "once",
+     "s": "2026-11-29"
+    }
+   }
+  }
+ ]
+}
