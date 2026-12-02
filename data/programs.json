@@ -3044,7 +3044,7 @@
    "days": "6–9 PM",
    "img": "/assets/winter/j-mahj-theme-nights.jpg",
    "desc": "Shake off winter! Every flower hand called or completed wins a prize. Theme Nights in the J Mahj Room, open to members and non-members.",
-   "reg": "https://www.jccdallas.org/j-mahj/theme-nights",
+   "reg": "",
    "sch": [
     {
      "k": "once",
@@ -3054,7 +3054,8 @@
    "sub": [
     "mahj"
    ],
-   "tags": []
+   "tags": [],
+   "btn": "Registration Coming Soon"
   },
   {
    "id": 198,
@@ -3069,7 +3070,7 @@
    "days": "6–9 PM",
    "img": "/assets/winter/j-mahj-theme-nights.jpg",
    "desc": "The new card is here! Embrace the hope, the confusion, and the beautiful chaos together. Theme Nights in the J Mahj Room, open to members and non-members.",
-   "reg": "https://www.jccdallas.org/j-mahj/theme-nights",
+   "reg": "",
    "sch": [
     {
      "k": "once",
@@ -3079,7 +3080,8 @@
    "sub": [
     "mahj"
    ],
-   "tags": []
+   "tags": [],
+   "btn": "Registration Coming Soon"
   },
   {
    "id": 199,
@@ -3094,7 +3096,7 @@
    "days": "6–9 PM",
    "img": "/assets/winter/j-mahj-theme-nights.jpg",
    "desc": "Where flower hands bloom into prizes. Good luck, good tiles, and a suspicious amount of joker energy. Theme Nights in the J Mahj Room, open to members and non-members.",
-   "reg": "https://www.jccdallas.org/j-mahj/theme-nights",
+   "reg": "",
    "sch": [
     {
      "k": "once",
@@ -3104,7 +3106,8 @@
    "sub": [
     "mahj"
    ],
-   "tags": []
+   "tags": [],
+   "btn": "Registration Coming Soon"
   },
   {
    "id": 62,
@@ -5442,7 +5445,7 @@
    "ages": "Adults",
    "dates": "February 18, 2027",
    "days": "",
-   "img": "",
+   "img": "/assets/bookfest/scott-bennett.jpg",
    "desc": "Every heartbeat is a reminder to count every day. What if you didn't have to nearly lose your life to finally start living it? In April 2023, Scott Bennett woke up in a hospital bed and heard five words that changed everything: \"You have a new heart.\" Join us for an engaging and meaningful conversation about My New Heart Says with author Scott Bennett; Rabbi Michael Kushnick, Senior Rabbi of Congregation Anshai Torah; and Dr. Justin Grodin, M.D., M.P.H., Medical Director of the Internal Medicine Clinical Trials Unit and Associate Professor.",
    "reg": "https://2627bookfest.eventive.org/schedule/6af64aea83d611f182a69645",
    "sch": [
@@ -5467,7 +5470,7 @@
    "ages": "Adults",
    "dates": "April 5, 2027",
    "days": "",
-   "img": "",
+   "img": "/assets/bookfest/stephen-fishbach.jpg",
    "desc": "Known for his sharp strategic mind, quick wit, and memorable run on Survivor, Stephen Fishbach is coming to Dallas. Stephen will share behind-the-scenes stories, insider Survivor insights, and his perspective on the strategy, psychology, and unforgettable moments that make the game so fascinating. We'll also dive into his novel, Escape!",
    "reg": "https://2627bookfest.eventive.org/schedule/6af67e6c39d79aacce8a7a6b",
    "sch": [
@@ -5492,7 +5495,7 @@
    "ages": "Adults",
    "dates": "June 1, 2027",
    "days": "",
-   "img": "",
+   "img": "/assets/bookfest/talia-solomon.jpg",
    "desc": "Peak Later is Talia Solomon's personal memoir, chronicling her \"bizarre, bully-filled childhood\" and how those experiences, which she once wished away, became some of her greatest advantages.",
    "reg": "https://2627bookfest.eventive.org/schedule/6b05b6a4610c5781ba37bbd0",
    "sch": [

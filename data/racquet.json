@@ -246,9 +246,9 @@
  },
  "communityPlay": {
   "title": "Community Play Pickleball",
-  "season": "Fall 2026",
-  "start": "2026-09-08",
-  "end": "2026-12-31",
+  "season": "Winter 2026–27",
+  "start": "2026-12-01",
+  "end": "2027-02-11",
   "ages": "Ages 18+",
   "price": "Included with membership · $10 for non-members · advance registration required",
   "desc": "During designated Community Play times, pickleball courts are set up and available for players to come out, mix in, and play with others.",
@@ -258,12 +258,12 @@
    {
     "day": 2,
     "time": "4:00 to 6:45 PM",
-    "where": "Donsky Gym (indoor)"
+    "where": "Tennis Court 7 (outdoor)"
    },
    {
     "day": 4,
     "time": "4:00 to 6:45 PM",
-    "where": "Donsky Gym (indoor)"
+    "where": "Tennis Court 7 (outdoor)"
    },
    {
     "day": 5,
@@ -274,11 +274,6 @@
     "day": 6,
     "time": "2:00 to 6:00 PM",
     "where": "Donsky Gym (indoor)"
-   },
-   {
-    "day": 0,
-    "time": "8:00 to 11:00 AM",
-    "where": "Zahler Funk Tennis Facility (outdoor)"
    }
   ],
   "sessionLinks": {}
@@ -295,18 +290,6 @@
    "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f44c1b00465f41a3f2_Adult%20Racquet%20Sports%20-%20Fall%20Pickleball%20Social.png",
    "link": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Racquet%20Sports&cat2=Pickleball%20Misc",
    "cta": "Register"
-  },
-  {
-   "id": "thursday-night-socials",
-   "sport": "Pickleball",
-   "title": "Thursday Night Pickleball Socials",
-   "recurring": "Select Thursdays",
-   "time": "Evenings",
-   "where": "Zahler Funk Tennis Facility",
-   "desc": "Our Thursday night pickleball socials bring the community together for a fun evening of pickleball, rotating formats, and a little friendly competition. Themes and formats change throughout the year.",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f44c1b00465f41a3f2_Adult%20Racquet%20Sports%20-%20Fall%20Pickleball%20Social.png",
-   "link": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Racquet%20Sports&cat2=Pickleball%20Misc",
-   "cta": "View Upcoming Events"
   },
   {
    "id": "tcd-kickoff-clinic-2026",
@@ -331,18 +314,6 @@
    "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f4f31942aee0948c7a_Adult%20Racquet%20Sports%20-%20Fall%20Sunday%20Morning%20Tennis%20Mixer.png",
    "link": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?cat1=Racquet%20Sports",
    "cta": "Register"
-  },
-  {
-   "id": "neon-nights-j-after-dark",
-   "sport": "Pickleball",
-   "title": "Neon Nights Pickleball at J After Dark",
-   "recurring": "J After Dark",
-   "time": "",
-   "where": "Aaron Family JCC",
-   "desc": "Glow-in-the-dark pickleball as part of J After Dark. Details and tickets on The J After Dark schedule.",
-   "img": "/assets/racquet-sports/event-j-after-dark.jpg",
-   "link": "https://jafterdark27.eventive.org/schedule/6ad9301c362b6f2ba5c91f5f",
-   "cta": "Details & Tickets"
   }
  ],
  "pros": [
