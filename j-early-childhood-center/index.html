@@ -827,7 +827,7 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
   function fail(m){err.textContent=m;err.hidden=false;btn.disabled=false;btn.textContent=baseLabel;}
   f.addEventListener('submit',function(e){
     e.preventDefault();err.hidden=true;
-    var d={fullName:f.fullName.value.trim(),phone:f.phone.value.trim(),email:f.email.value.trim(),numberOfChildren:Number(f.numberOfChildren.value),childrenAges:f.childrenAges.value.trim(),sessionId:sel.value};
+    var d={fullName:f.fullName.value.trim(),phone:f.phone.value.trim(),email:f.email.value.trim(),numberOfChildren:Number(f.numberOfChildren.value),childrenAges:f.childrenAges.value.trim(),sessionId:sel.value,source:'jccdallas.org'};
     if(!d.sessionId)return fail('Please choose an info session or morning visit.');
     if(d.fullName.length<2||d.phone.length<7||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email))return fail('Please check the form and try again.');
     btn.disabled=true;btn.textContent='Reserving…';
