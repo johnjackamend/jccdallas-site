@@ -2543,35 +2543,6 @@
    "ord": 9
   },
   {
-   "id": 45,
-   "t": "Jews in the Neighborhood: Tracing Dallas' Jewish Roots",
-   "cat": "learning",
-   "type": "Program",
-   "aud": [
-    "adults"
-   ],
-   "ages": "Adult",
-   "dates": "November 4, 11, 18 & December 2",
-   "days": "Wednesdays",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13f7e1b74334e319adb6_Jewish%20Learning%20-%20Jews%20in%20the%20Neighborhood_%20Tracing%20Dallas%E2%80%99%20Jewish%20Roots.png",
-   "desc": "Discover the story of Jewish Dallas through four engaging sessions exploring the people, neighborhoods, and institutions that shaped the city's Jewish community. Concluding with a guided Deep Ellum tour, this course brings local history to life through stories, photographs, and historic landmarks.",
-   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13616",
-   "sch": [
-    {
-     "k": "dates",
-     "list": [
-      "2026-11-04",
-      "2026-11-11",
-      "2026-11-18",
-      "2026-12-02"
-     ]
-    }
-   ],
-   "sub": [
-    "jewish-learning"
-   ]
-  },
-  {
    "id": 180,
    "t": "Beyond the Bagel: A Deep Dish Into Jewish Food Culture",
    "cat": "learning",
@@ -5207,36 +5178,6 @@
     "winter"
    ],
    "noBtn": true
-  },
-  {
-   "id": 137,
-   "t": "The Art of Jewish Joy",
-   "cat": "bookfest",
-   "type": "Event",
-   "aud": [
-    "adults"
-   ],
-   "ages": "Adults",
-   "dates": "December 2, 2026",
-   "days": "",
-   "desc": "Celebrate Jewish holidays through more than 50 creative projects designed for families, classrooms, and communities of all ages. Filled with colorful crafts, thoughtful reflections, and inspiring activities, this book transforms Jewish traditions into meaningful hands-on experiences throughout the year.",
-   "img": "/assets/bookfest/amanda-kingloff.jpg",
-   "reg": "https://2627bookfest.eventive.org/schedule/6a2b08e18814a4d75b6d5645",
-   "src": "cms",
-   "sch": [
-    {
-     "k": "once",
-     "s": "2026-12-02"
-    }
-   ],
-   "sub": [],
-   "sponsors": [
-    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a688e8329c234ae0da53b49_JBC_logo_black.jpg",
-    "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6a6a3cc03b1d01ae34774c4f_custom_thumbnail_big.png"
-   ],
-   "tags": [
-    "winter"
-   ]
   },
   {
    "id": 138,
