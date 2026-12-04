@@ -3446,7 +3446,7 @@
    "ages": "Ages 8+",
    "dates": "Thursdays, January 28 – April 15 (no class March 18)",
    "days": "4:30–5:30 PM · $345 M / $435 NM, includes $50 supply fee",
-   "img": "/assets/winter/youth-arts-and-culture-visual-arts.jpg",
+   "img": "/assets/winter/youth-arts-and-culture-visual-arts-older.jpg",
    "desc": "Expand your artistic skills through painting, drawing, textiles, and mixed media. Students strengthen creativity, problem-solving, and technical abilities while bringing their unique ideas to life in a welcoming studio setting.",
    "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002907",
    "sch": [
@@ -3504,7 +3504,7 @@
    "ages": "All abilities",
    "dates": "Thursdays, January 28 – March 4",
    "days": "4:45–6:00 PM · Volunteer opportunity",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7f35c887b05c0466fcc209_Youth%20Arts%20%26%20Culture%20-%20Art%20with%20Heart%20-%20Energy%20Buddies.png",
+   "img": "/assets/winter/youth-arts-and-culture-art-with-heart-energy-buddies.jpg",
    "desc": "Celebrate creativity, friendship, and inclusion through an inspiring theater experience. Performers and volunteer Energy Buddies work together to sing, dance, act, and create a memorable showcase for family and friends.",
    "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002778",
    "sch": [
@@ -3641,6 +3641,147 @@
       ]
      },
      "img": "/assets/winter/youth-arts-and-culture-kitchen-explorers.jpg"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "t": "Dance with Ms. Suzi: Creative Movement for 2-Year-Olds",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "ec"
+   ],
+   "ages": "Preschool 2s",
+   "dates": "January 12 – May 13, 2027",
+   "days": "Four class options, see below",
+   "img": "/assets/winter/youth-arts-and-culture-dance-with-suzi.jpg",
+   "desc": "The creative movement in spring will evolve into a more structured dance class. Boys and girls will learn the basic skills of hip-hop, tap, ballet, and tumbling. Classes will end in May with a fun end-of-year performance in Zale Auditorium, a relaxed performance the whole family can enjoy! The class fee includes classes, costumes, accessories, and awards. Instructor: Suzi McCarthy.",
+   "reg": "",
+   "sub": [
+    "jpas-jr"
+   ],
+   "tags": [
+    "winter"
+   ],
+   "calHide": true,
+   "sessions": [
+    {
+     "label": "Tuesdays 1:00–1:45 PM",
+     "sub": "Jan 12 – May 11 · Room 5 · No class Mar 16 · $390",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003732",
+     "sch": {
+      "k": "weekly",
+      "s": "2027-01-12",
+      "e": "2027-05-11",
+      "d": [
+       2
+      ]
+     }
+    },
+    {
+     "label": "Tuesdays 3:30–4:15 PM",
+     "sub": "Jan 12 – May 11 · Room 3 · No class Mar 16 · $390",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003732",
+     "sch": {
+      "k": "weekly",
+      "s": "2027-01-12",
+      "e": "2027-05-11",
+      "d": [
+       2
+      ]
+     }
+    },
+    {
+     "label": "Wednesdays 3:30–4:15 PM",
+     "sub": "Jan 13 – May 12 · Room 4 · No class Mar 17, Apr 21, Apr 28 · $345",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003733",
+     "sch": {
+      "k": "weekly",
+      "s": "2027-01-13",
+      "e": "2027-05-12",
+      "d": [
+       3
+      ]
+     }
+    },
+    {
+     "label": "Thursdays 3:30–4:15 PM",
+     "sub": "Jan 14 – May 13 · Room 6 · No class Mar 18, Apr 22, Apr 29 · $345",
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003733",
+     "sch": {
+      "k": "weekly",
+      "s": "2027-01-14",
+      "e": "2027-05-13",
+      "d": [
+       4
+      ]
+     }
+    }
+   ],
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2027-01-12",
+     "e": "2027-05-11",
+     "d": [
+      2
+     ]
+    },
+    {
+     "k": "weekly",
+     "s": "2027-01-12",
+     "e": "2027-05-11",
+     "d": [
+      2
+     ]
+    },
+    {
+     "k": "weekly",
+     "s": "2027-01-13",
+     "e": "2027-05-12",
+     "d": [
+      3
+     ]
+    },
+    {
+     "k": "weekly",
+     "s": "2027-01-14",
+     "e": "2027-05-13",
+     "d": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "t": "Dance with Ms. Skylar: Ballet/Tap Combo for K–1st Grade",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "kids"
+   ],
+   "ages": "Kindergarten – 1st grade",
+   "dates": "Mondays, January 11 – May 3, 2027 (no class Mar 15, Mar 29, Apr 12)",
+   "days": "4:30–5:15 PM · $225 M / $275 NM",
+   "img": "/assets/winter/youth-arts-and-culture-dance-with-skylar.jpg",
+   "desc": "Join Ms. Skylar for twirling twirls, leaping leaps, and tappy taps! Your dancer will learn ballet technique and tap terminology, and develop a lifelong love for dance while building confidence, gross motor skills, courage, and bravery. At the end of the session the children perform two fun routines in Zale Auditorium, a relaxed performance the whole family can enjoy! The class fee includes dance classes, costumes, accessories, and awards. Instructor: Skylar Duvall.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003646",
+   "sub": [
+    "jpas-jr"
+   ],
+   "tags": [
+    "winter"
+   ],
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2027-01-11",
+     "e": "2027-05-03",
+     "d": [
+      1
+     ]
     }
    ]
   },
@@ -4004,7 +4145,7 @@
    "ages": "All abilities",
    "dates": "Thursdays, January 28 – March 4",
    "days": "4:45–6:00 PM · Showcase March 4 · $190 M / $225 NM",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7f35c899d12fab8ab5597b_Youth%20Arts%20%26%20Culture%20-%20Art%20with%20Heart%20Inclusion%20Theater%20for%20Special%20Needs.png",
+   "img": "/assets/winter/youth-arts-and-culture-art-with-heart-inclusion-theater.jpg",
    "desc": "Celebrate creativity, confidence, and connection through an inclusive theater experience designed for youth with diverse needs. Through singing, dancing, and acting, participants build friendships, express themselves, and create theater magic together, culminating in a special showcase for family and friends.",
    "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002903",
    "sch": [
