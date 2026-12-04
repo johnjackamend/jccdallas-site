@@ -3407,7 +3407,7 @@
   },
   {
    "id": 65,
-   "t": "Visual Arts (Ages 4+)",
+   "t": "JVAS Art Class on Wednesdays (Ages 4+)",
    "cat": "arts-y",
    "type": "Program",
    "aud": [
@@ -3436,7 +3436,7 @@
   },
   {
    "id": 67,
-   "t": "Visual Arts (Ages 8+)",
+   "t": "JVAS Art Class on Thursdays (Ages 8+)",
    "cat": "arts-y",
    "type": "Program",
    "aud": [
@@ -3493,7 +3493,7 @@
   },
   {
    "id": 71,
-   "t": "JPAS Art with Heart: Energy Buddies",
+   "t": "Art with Heart: Energy Buddies Volunteers (Ages 8+)",
    "cat": "arts-y",
    "type": "Program",
    "aud": [
@@ -3520,6 +3520,9 @@
    "sub": [
     "dance",
     "theater"
+   ],
+   "tags": [
+    "winter"
    ]
   },
   {
@@ -3563,7 +3566,7 @@
    ],
    "ages": "Kids and teens",
    "dates": "January 26 – March 24, 2027",
-   "days": "Five classes, see options",
+   "days": "Three classes, see options",
    "img": "/assets/winter/youth-arts-and-culture-jpas-winter-spring-classes.jpg",
    "desc": "Find your spotlight! This winter and spring, young artists can sing and dance in Broadway Revue, think on their feet in Improv Acting & Theater, create in Art with Heart and Visual Art, and cook up something delicious in Kitchen Explorers. There's a stage, a canvas, and a kitchen waiting for every kid.",
    "reg": "",
@@ -3590,22 +3593,6 @@
      "e": "2027-03-24",
      "d": [
       3
-     ]
-    },
-    {
-     "k": "weekly",
-     "s": "2027-01-28",
-     "e": "2027-03-04",
-     "d": [
-      4
-     ]
-    },
-    {
-     "k": "weekly",
-     "s": "2027-01-28",
-     "e": "2027-03-04",
-     "d": [
-      4
      ]
     }
    ],
@@ -3651,32 +3638,6 @@
       "e": "2027-03-24",
       "d": [
        3
-      ]
-     }
-    },
-    {
-     "label": "Art with Heart: Inclusive Theater (Ages 8+)",
-     "sub": "Thursdays 4:45–6:00 PM · Jan 28 – Mar 4 · Dance Studio · $190 M / $225 NM · Showcase Mar 4",
-     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002903",
-     "sch": {
-      "k": "weekly",
-      "s": "2027-01-28",
-      "e": "2027-03-04",
-      "d": [
-       4
-      ]
-     }
-    },
-    {
-     "label": "Art with Heart: Energy Buddies Volunteers (Ages 8+)",
-     "sub": "Thursdays 4:45–6:00 PM · Jan 28 – Mar 4 · Dance Studio · Volunteer opportunity",
-     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002778",
-     "sch": {
-      "k": "weekly",
-      "s": "2027-01-28",
-      "e": "2027-03-04",
-      "d": [
-       4
       ]
      }
     }
@@ -4031,7 +3992,7 @@
   },
   {
    "id": 92,
-   "t": "JPAS Art with Heart: Inclusion Theater for Special Needs",
+   "t": "Art with Heart: Inclusive Theater (Ages 8+)",
    "cat": "arts-y",
    "type": "Program",
    "aud": [
@@ -4057,6 +4018,9 @@
    ],
    "sub": [
     "theater"
+   ],
+   "tags": [
+    "winter"
    ]
   },
   {
