@@ -3722,19 +3722,31 @@
     "kids"
    ],
    "ages": "Grades K–6",
-   "dates": "December 21 – 31",
+   "dates": "December 21 – 24 | December 28 – 31 | January 4 – 5",
    "days": "9:00 AM–4:00 PM",
    "img": "/assets/winter/club-j-breaktacular.jpg",
    "desc": "School's out, the fun's in! Winter Breaktacular lets kids in grades K–6 pick their own adventure each morning (Sports, Creative Arts, Gymnastics, and more), then come together in the afternoon for lunch, swimming, games, and crafts. Sign up for one day or the whole break! Before and after care available for an additional cost. No after care December 24 or December 31.",
    "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//?programCode=PROG-003358",
    "sch": [
     {
-     "k": "span",
-     "s": "2026-12-21",
-     "e": "2026-12-31"
+     "k": "dates",
+     "list": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-04",
+      "2027-01-05"
+     ]
     }
    ],
-   "sub": [],
+   "sub": [
+    "school-days-off"
+   ],
    "tags": [
     "winter"
    ]
@@ -3786,7 +3798,9 @@
      "e": "2027-03-19"
     }
    ],
-   "sub": [],
+   "sub": [
+    "school-days-off"
+   ],
    "tags": [
     "winter"
    ],
