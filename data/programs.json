@@ -253,6 +253,44 @@
    }
   },
   {
+   "id": 243,
+   "t": "Disney's Aladdin JR.",
+   "cat": "social",
+   "type": "Event",
+   "aud": [
+    "families",
+    "kids",
+    "teens",
+    "adults"
+   ],
+   "ages": "All ages",
+   "dates": "April 1, 4, 15 & 18, 2027",
+   "days": "Zale Auditorium · Tickets on sale February 1",
+   "img": "/assets/winter/big-energy-aladdin.jpg",
+   "desc": "JPAS takes the stage with Disney's Aladdin JR., a whole new world of music, magic, and young talent. Four performances in April; tickets go on sale February 1.",
+   "reg": "",
+   "btn": "Tickets on Sale February 1",
+   "link2": {
+    "label": "About the Show",
+    "href": "/arts/aladdin"
+   },
+   "sch": [
+    {
+     "k": "dates",
+     "list": [
+      "2027-04-01",
+      "2027-04-04",
+      "2027-04-15",
+      "2027-04-18"
+     ]
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ]
+  },
+  {
    "id": 186,
    "t": "Purim Adult Event",
    "cat": "holiday",
@@ -3524,8 +3562,8 @@
     "teens"
    ],
    "ages": "Kids and teens",
-   "dates": "January 26 – April 15, 2027",
-   "days": "Seven classes, see options",
+   "dates": "January 26 – March 24, 2027",
+   "days": "Five classes, see options",
    "img": "/assets/winter/youth-arts-and-culture-jpas-winter-spring-classes.jpg",
    "desc": "Find your spotlight! This winter and spring, young artists can sing and dance in Broadway Revue, think on their feet in Improv Acting & Theater, create in Art with Heart and Visual Art, and cook up something delicious in Kitchen Explorers. There's a stage, a canvas, and a kitchen waiting for every kid.",
    "reg": "",
@@ -3566,22 +3604,6 @@
      "k": "weekly",
      "s": "2027-01-28",
      "e": "2027-03-04",
-     "d": [
-      4
-     ]
-    },
-    {
-     "k": "weekly",
-     "s": "2027-01-27",
-     "e": "2027-04-14",
-     "d": [
-      3
-     ]
-    },
-    {
-     "k": "weekly",
-     "s": "2027-01-28",
-     "e": "2027-04-15",
      "d": [
       4
      ]
@@ -3657,7 +3679,48 @@
        4
       ]
      }
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "t": "JVAS Winter/Spring Classes",
+   "cat": "arts-y",
+   "type": "Program",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Ages 4+",
+   "dates": "January 27 – April 15, 2027",
+   "days": "Two classes, see options",
+   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7f35c8086d23b6ae89e7dd_Youth%20Arts%20%26%20Culture%20-%20Visual%20Arts%204%2B.png",
+   "desc": "Find your spotlight! This winter and spring, young artists can sing and dance in Broadway Revue, think on their feet in Improv Acting & Theater, create in Art with Heart and Visual Art, and cook up something delicious in Kitchen Explorers. There's a stage, a canvas, and a kitchen waiting for every kid.",
+   "reg": "",
+   "sch": [
+    {
+     "k": "weekly",
+     "s": "2027-01-27",
+     "e": "2027-04-14",
+     "d": [
+      3
+     ]
     },
+    {
+     "k": "weekly",
+     "s": "2027-01-28",
+     "e": "2027-04-15",
+     "d": [
+      4
+     ]
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ],
+   "calHide": true,
+   "sessions": [
     {
      "label": "JVAS Art Class on Wednesdays (Ages 4+)",
      "sub": "Wednesdays 4:30–5:30 PM · Jan 27 – Apr 14, no class Mar 17 · Senior Art Room · $345 M / $438 NM",
