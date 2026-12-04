@@ -2948,7 +2948,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "theme"
    ],
    "tags": []
   },
@@ -2973,7 +2973,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "theme"
    ],
    "tags": []
   },
@@ -2998,7 +2998,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "theme"
    ],
    "tags": []
   },
@@ -3023,7 +3023,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "theme"
    ],
    "tags": [],
    "btn": "Registration Coming Soon"
@@ -3049,7 +3049,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "theme"
    ],
    "tags": [],
    "btn": "Registration Coming Soon"
@@ -3075,7 +3075,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "theme"
    ],
    "tags": [],
    "btn": "Registration Coming Soon"
@@ -3134,7 +3134,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "lessons"
    ],
    "tags": [
     "winter"
@@ -3193,7 +3193,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "play"
    ],
    "tags": [
     "winter"
@@ -3229,7 +3229,9 @@
      "s": "2027-02-02"
     }
    ],
-   "sub": [],
+   "sub": [
+    "play"
+   ],
    "tags": [
     "winter"
    ],
@@ -3264,7 +3266,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "umbrella"
    ],
    "sessions": [
     {
@@ -4002,7 +4004,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "theme"
    ],
    "tags": []
   },
@@ -5780,7 +5782,7 @@
   },
   {
    "id": 152,
-   "t": "J Dallas Competitive Mahj League: Winter Session",
+   "t": "J Dallas Competitive Mahj League",
    "cat": "mahj",
    "type": "Program",
    "aud": [
@@ -5807,14 +5809,14 @@
     }
    ],
    "sub": [
-    "mahj"
+    "leagues"
    ],
    "tags": [
     "winter"
    ],
    "sessions": [
     {
-     "label": "Mondays: Winter Session 1",
+     "label": "Mondays, Session 1 (Dec 7 – Jan 18)",
      "sub": "Dec 7, 14, 21, 28, Jan 4, 11 · Championship Jan 18",
      "reg": "https://jmahj.eventive.org/schedule/6acd4a22e3401dd2836d2bd9",
      "sch": {
@@ -5831,7 +5833,7 @@
      }
     },
     {
-     "label": "Mondays: Winter Session 2",
+     "label": "Mondays, Session 2",
      "reg": "https://jmahj.eventive.org/schedule/6b00a8d779d9e679af526ee2",
      "sch": {
       "k": "dates",
@@ -5858,7 +5860,7 @@
   },
   {
    "id": 196,
-   "t": "J Dallas Social League: Thursday Afternoons",
+   "t": "J Dallas Social League",
    "cat": "mahj",
    "type": "Program",
    "aud": [
@@ -5889,14 +5891,16 @@
      ]
     }
    ],
-   "sub": [],
+   "sub": [
+    "leagues"
+   ],
    "tags": [
     "winter"
    ],
    "loc": "J Mahj Room",
    "sessions": [
     {
-     "label": "Session 1: February 4 – March 18",
+     "label": "Thursday Afternoons, Feb 4 – Mar 18",
      "sub": "Feb 4, 11, 18 · Mar 4, 11, 18",
      "reg": "https://jmahj.eventive.org/schedule/6b00b11c65d70746941e463c",
      "sch": {
@@ -5912,7 +5916,7 @@
      }
     },
     {
-     "label": "Session 2: April 1 – May 20",
+     "label": "Thursday Afternoons, Apr 1 – May 20",
      "sub": "Apr 1, 8, 15 · May 6, 13, 20",
      "reg": "https://jmahj.eventive.org/schedule/6b00b17bd363c3cf40ca3d99",
      "sch": {
@@ -6064,7 +6068,7 @@
     }
    ],
    "sub": [
-    "mahj"
+    "popin"
    ],
    "tags": [
     "winter"

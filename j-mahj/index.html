@@ -766,15 +766,40 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
 </div>
 <section class="sec" id="areas">
   <div class="wrap">
-<div class="sec-head"><div><h2>Ways to Play</h2></div></div><div class="areas"><a class="area" href="/j-mahj/play"><div class="pic"><img src="https://jdallas-assets.netlify.app/300-x-200-1.png" alt="" loading="lazy"></div><div class="in"><h3>Scheduled Play</h3><p>Reserve a table for three hours. Morning, afternoon, or evening by request. Standing games welcome.</p><span class="go">Reserve a table</span></div></a><a class="area" href="/j-mahj/theme-nights"><div class="pic"><img src="https://jdallas-assets.netlify.app/300-x-200-2.png" alt="" loading="lazy"></div><div class="in"><h3>Theme Nights</h3><p>6 to 9 pm, $36, themes vary, snacks and bubbles included.</p><span class="go">Upcoming themes</span></div></a><a class="area" href="/j-mahj/lessons"><div class="pic"><img src="https://jdallas-assets.netlify.app/Screenshot-2026-03-02-at-11.42.57-AM.png" alt="" loading="lazy"></div><div class="in"><h3>Lessons</h3><p>Beginner series: four sessions, ten hours, you are playing. Plus supervised play.</p><span class="go">Learn to play</span></div></a><a class="area" href="/j-mahj/pop-in"><div class="pic"><img src="https://jdallas-assets.netlify.app/JMahj-web-image.png" alt="" loading="lazy"></div><div class="in"><h3>POP-in Mahj</h3><p>No group? No problem! Scheduled play with skill-level matching. Come solo or bring your crew.</p><span class="go">Just POP in</span></div></a><a class="area" href="/j-mahj/leagues"><div class="pic"><img src="https://jdallas-assets.netlify.app/25.png" alt="" loading="lazy"></div><div class="in"><h3>League Play</h3><p>The J Dallas Mahj League for players ready for the next level.</p><span class="go">Join the league</span></div></a><a class="area" href="/j-mahj/nights"><div class="pic"></div><div class="in"><h3>Mahj Nights</h3><p>Tuesdays and Wednesdays.</p><span class="go">Reserve</span></div></a><a class="area" href="/j-mahj/private-parties"><div class="pic"></div><div class="in"><h3>Private Parties</h3><p>Packages from $525, up to 16 players, in the Mahj Room.</p><span class="go">Book a party</span></div></a></div>
+<div class="sec-head"><div><h2>Ways to Play</h2></div></div><div class="areas"><a class="area" href="#play"><div class="pic"><img src="https://jdallas-assets.netlify.app/300-x-200-1.png" alt="" loading="lazy"></div><div class="in"><h3>Scheduled Play</h3><p>Reserve a table for three hours. Morning, afternoon, or evening by request. Standing games welcome.</p><span class="go">Reserve a table</span></div></a><a class="area" href="#theme"><div class="pic"><img src="https://jdallas-assets.netlify.app/300-x-200-2.png" alt="" loading="lazy"></div><div class="in"><h3>Theme Nights</h3><p>6 to 9 pm, $36, themes vary, snacks and bubbles included.</p><span class="go">Upcoming themes</span></div></a><a class="area" href="#lessons"><div class="pic"><img src="https://jdallas-assets.netlify.app/Screenshot-2026-03-02-at-11.42.57-AM.png" alt="" loading="lazy"></div><div class="in"><h3>Lessons</h3><p>Beginner series: four sessions, ten hours, you are playing. Plus supervised play.</p><span class="go">Learn to play</span></div></a><a class="area" href="#popin"><div class="pic"><img src="https://jdallas-assets.netlify.app/JMahj-web-image.png" alt="" loading="lazy"></div><div class="in"><h3>POP-in Mahj</h3><p>No group? No problem! Scheduled play with skill-level matching. Come solo or bring your crew.</p><span class="go">Just POP in</span></div></a><a class="area" href="#leagues"><div class="pic"><img src="https://jdallas-assets.netlify.app/25.png" alt="" loading="lazy"></div><div class="in"><h3>League Play</h3><p>The J Dallas Mahj League for players ready for the next level.</p><span class="go">Join the league</span></div></a><a class="area" href="/j-mahj/nights"><div class="pic"></div><div class="in"><h3>Mahj Nights</h3><p>Tuesdays and Wednesdays.</p><span class="go">Reserve</span></div></a><a class="area" href="/j-mahj/private-parties"><div class="pic"></div><div class="in"><h3>Private Parties</h3><p>Packages from $525, up to 16 players, in the Mahj Room.</p><span class="go">Book a party</span></div></a></div>
   </div>
 </section>
-<section class="sec soft" id="happening">
+<section class="sec soft" id="play">
   <div class="wrap">
-<div class="sec-head"><div><h2>On the Mahj Calendar</h2></div><a class="btn ghost" href="/events?cat=mahj">All Mahj Events</a></div><div data-programs="cat:mahj" data-limit="6" data-more="/events?cat=mahj" data-empty="Scheduled play runs daily; theme nights and lessons post monthly."></div>
+    <div class="sec-head"><div><h2>Scheduled Play</h2><p class="lede" style="margin-top:10px">Reserve a table for three hours of play, or join a supervised refresher. Snacks included.</p></div><a class="btn ghost" href="/j-mahj/play">Scheduled Play details</a></div>
+    <div data-programs="cat:mahj;sub:play" data-explode data-limit="0" data-empty="Nothing scheduled here right now. Check back soon or email Karli."></div>
   </div>
 </section>
-<section class="sec" id="room">
+<section class="sec" id="popin">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>POP-in Mahj</h2><p class="lede" style="margin-top:10px">No group? No problem. Come solo or with friends and we will seat you with players at your level. Pick a date below.</p></div><a class="btn ghost" href="/j-mahj/pop-in">About POP-in</a></div>
+    <div data-programs="cat:mahj;sub:popin" data-explode data-limit="0" data-empty="Nothing scheduled here right now. Check back soon or email Karli."></div>
+  </div>
+</section>
+<section class="sec soft" id="lessons">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Lessons</h2><p class="lede" style="margin-top:10px">Beginner series that get you playing in ten hours, plus strategy sessions for experienced players.</p></div><a class="btn ghost" href="/j-mahj/lessons">Lesson details</a></div>
+    <div data-programs="cat:mahj;sub:lessons" data-explode data-limit="0" data-empty="Nothing scheduled here right now. Check back soon or email Karli."></div>
+  </div>
+</section>
+<section class="sec" id="theme">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Theme Nights</h2><p class="lede" style="margin-top:10px">Bubbles, bites, and a twist on the game. Every theme night this season, listed individually.</p></div><a class="btn ghost" href="/j-mahj/theme-nights">About Theme Nights</a></div>
+    <div data-programs="cat:mahj;sub:theme" data-explode data-limit="0" data-empty="Nothing scheduled here right now. Check back soon or email Karli."></div>
+  </div>
+</section>
+<section class="sec soft" id="leagues">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>League Play</h2><p class="lede" style="margin-top:10px">Competitive and social leagues. Each session registers separately.</p></div><a class="btn ghost" href="/j-mahj/leagues">League details</a></div>
+    <div data-programs="cat:mahj;sub:leagues" data-explode data-limit="0" data-empty="Nothing scheduled here right now. Check back soon or email Karli."></div>
+  </div>
+</section>
+<section class="sec soft" id="room">
   <div class="wrap">
 <div class="split"><div><div class="prose"><h2 style="margin-bottom:18px">About the Room</h2><p>Four automatic Mah Jongg tables from Bespoke Mahjong shuffle and stack for you, so you play more games in less time. The tables and tiles are as beautiful as they are functional, in a room that matches. Drinks and snacks are included in scheduled play. If you really love Mah Jongg, this is a must.</p></div></div><div><div class="aside"><h4>Contacts</h4><div class="person"><span class="av" aria-hidden="true">KM</span><div><b>Karli Mizrahi</b>Scheduled Play, Theme Nights &amp; Private Parties<br><a href="mailto:jmahj@jccdallas.org">jmahj@jccdallas.org</a> · <a href="tel:2142397172">(214) 239-7172</a></div></div></div></div></div>
   </div>
