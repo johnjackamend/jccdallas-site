@@ -2033,6 +2033,63 @@
     "winter"
    ],
    "archivedOn": "2026-12-03"
+  },
+  {
+   "id": 231,
+   "t": "GECC Community-Wide Mitzvah Project",
+   "cat": "holiday",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "family",
+    "adults"
+   ],
+   "ages": "Everyone",
+   "dates": "Now through December 4",
+   "days": "Shop the Amazon Wish List",
+   "img": "/assets/holidays/mitzvah-project.jpg",
+   "desc": "Small gifts. Big smiles. GECC is spreading joy to children and families at Children's Health! Help us make a difference by purchasing an item from our Amazon Wish List. Every gift brings a little extra comfort, happiness, and love.",
+   "reg": "https://www.amazon.com/hz/wishlist/ls/GDCVCPUV7VC4?ref_=wl_share",
+   "sch": [
+    {
+     "k": "span",
+     "s": "2026-11-19",
+     "e": "2026-12-04"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "holidays2026"
+   ],
+   "btn": "Shop the Wish List",
+   "archivedOn": "2026-12-05"
+  },
+  {
+   "id": 138,
+   "t": "Puzzled",
+   "cat": "bookfest",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "Adults",
+   "dates": "December 4, 2026",
+   "days": "",
+   "desc": "How many ways can a family celebrate the Jewish year? Puzzled takes children on a seek-and-find tour of 10 beloved holidays with colorful illustrations, engaging stories, and more than 1,000 hidden objects to spot. Fun facts, interactive puzzles, and \"Spot the Difference\" challenges make it an entertaining way for families to learn, celebrate, and explore Jewish traditions together.",
+   "img": "/assets/bookfest/jake-marin-wertheim.jpg",
+   "reg": "https://2627bookfest.eventive.org/schedule/6a2b0a1334534b8c002957dc",
+   "src": "cms",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-04"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ],
+   "archivedOn": "2026-12-05"
   }
  ],
  "sessions": [
