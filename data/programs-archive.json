@@ -2090,6 +2090,65 @@
     "winter"
    ],
    "archivedOn": "2026-12-05"
+  },
+  {
+   "id": 191,
+   "t": "Dance Awareness Celebration",
+   "cat": "fitness",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors",
+    "teens"
+   ],
+   "ages": "All levels",
+   "dates": "Sunday, December 6, 2026",
+   "days": "1:00–4:00 PM · Free, register in the My J app",
+   "img": "/assets/winter/fitness-dance-awareness-celebration.jpg",
+   "desc": "Awareness never misses a beat! Our second annual Dance Awareness Celebration is an afternoon of music, movement, and joy for every level, led by our incredible dance fitness instructors. Feel the beat, find your rhythm, and bring your smile!",
+   "reg": "",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-06"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ],
+   "loc": "Group Fitness Studio",
+   "btn": "Register in My J App",
+   "archivedOn": "2026-12-07"
+  },
+  {
+   "id": 89,
+   "t": "American Red Cross Babysitter's Training",
+   "cat": "emerg",
+   "type": "Program",
+   "aud": [
+    "kids",
+    "teens"
+   ],
+   "ages": "Ages 11–16",
+   "dates": "December 1 – February 28, multiple sessions",
+   "days": "Single-day course",
+   "img": "/assets/winter/emergency-training-babysitter-training.jpg",
+   "desc": "Babysitter training for teens ready to take on the job with confidence, taught right here at The J by American Red Cross instructors.",
+   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-003160",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-06"
+    }
+   ],
+   "sub": [
+    "babysitting"
+   ],
+   "tags": [
+    "winter"
+   ],
+   "archivedOn": "2026-12-07"
   }
  ],
  "sessions": [
