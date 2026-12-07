@@ -220,11 +220,11 @@
   }
 
   /* one card per session (for pages that list every date individually) */
-  function explode(list) {
+  function explode(list, only) {
     var out = [];
     list.forEach(function (p) {
       var ss = (p.sessions || []).filter(function (s) { return s.reg || s.info; });
-      if (ss.length < 2) { out.push(p); return; }
+      if (ss.length < 2 || (only && only.length && only.indexOf(String(p.id)) < 0)) { out.push(p); return; }
       ss.forEach(function (s, i) {
         var q = {}; for (var k in p) q[k] = p[k];
         q.id = p.id + '.' + (i + 1); q.t = p.t + ': ' + s.label; q.dates = s.sub || s.label;
@@ -240,7 +240,7 @@
   function mount(el, D) {
     var f = parse(el.getAttribute('data-programs'));
     var list = D.P.filter(function (p) { return matches(p, f, D); });
-    if (el.hasAttribute('data-explode')) list = explode(list);
+    if (el.hasAttribute('data-explode')) { var exIds = (el.getAttribute('data-explode') || '').split(',').filter(Boolean); list = explode(list, exIds); }
     if (el.getAttribute('data-view') !== 'calendar') list = list.filter(function (p) { return !isPast(p); }).sort(sortByNext);
     var counter = el.getAttribute('data-count'); if (counter) { var c = document.querySelector(counter); if (c) c.textContent = list.length; }
     var clone = el.cloneNode(false); el.parentNode.replaceChild(clone, el); el = clone; // drop old listeners

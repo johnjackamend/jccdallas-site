@@ -5559,8 +5559,7 @@
    ],
    "sub": [
     "gymnastics"
-   ],
-   "ord": -5
+   ]
   },
   {
    "id": 177,
@@ -5572,7 +5571,7 @@
    ],
    "ages": "Kids",
    "dates": "January 11 – May 6, 2027",
-   "days": "Registration opens December 7",
+   "days": "Registration open",
    "img": "/assets/winter/youth-gymnastics-winter-spring-gymnastics.jpg",
    "desc": "Flip, tumble, and soar into the new year! Our gymnastics classes build strength, flexibility, and confidence through fundamentals and progressive skills, in a fun, encouraging gym where every gymnast can shine and make friends.",
    "reg": "",
@@ -5589,39 +5588,45 @@
    ],
    "loc": "Gymnastics Gym",
    "calHide": true,
-   "btn": "Registration Opens Soon",
    "sessions": [
     {
      "label": "Parent & Tot Gymnastics",
      "sub": "Sun 9:00–9:30 AM, 9:30–10:00 AM (Jan 17–May 2)",
-     "info": true
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//?programCode=PROG-002912",
+     "img": "https://cdn.prod.website-files.com/66561dfded179b71b63b9cb4/6932e9c530954305e599b874_692062884e64344187538ad8_Screenshot%25202025-11-21%2520at%25201.59.16%25E2%2580%25AFPM.png"
     },
     {
      "label": "Preschool Gymnastics",
      "sub": "Sun 10:15–11:00 AM, 11:15 AM–12:00 PM, 12:15–1:00 PM (Jan 17–May 2) · Mon 3:45–4:30 PM (Jan 11–May 3) · Tue 4:15–5:00 PM (Jan 12–May 4) · Wed 3:45–4:30 PM (Jan 13–May 5) · Thu 3:15–4:00 PM (Jan 14–May 6)",
-     "info": true
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//?programCode=PROG-002900",
+     "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dac0203bacfc4d55092_Gymnastics-Preschool.png"
     },
     {
-     "label": "Ages 5–6",
+     "label": "Gymnastics Ages 5–6",
      "sub": "Sun 11:15 AM–12:15 PM, 12:30–1:30 PM, 1:45–2:45 PM (Jan 17–May 2) · Mon 4:45–5:45 PM (Jan 11–May 3) · Tue 4:15–5:15 PM (Jan 12–May 4) · Wed 4:15–5:15 PM (Jan 13–May 5) · Thu 4:15–5:15 PM (Jan 14–May 6)",
-     "info": true
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//?programCode=PROG-002914",
+     "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dacd557662d0b887110_Youth%20Gymnastics%20-%20Ages%205%E2%80%936.png"
     },
     {
-     "label": "Ages 7–9",
+     "label": "Gymnastics Ages 7–9",
      "sub": "Sun 11:15 AM–12:15 PM, 12:30–1:30 PM, 1:45–2:45 PM (Jan 17–May 2) · Mon 3:45–4:45 PM, 4:45–5:45 PM, 5:45–6:45 PM (Jan 11–May 3) · Tue 4:15–5:15 PM (Jan 12–May 4) · Wed 4:15–5:15 PM (Jan 13–May 5) · Thu 4:15–5:15 PM, 5:30–6:30 PM (Jan 14–May 6)",
-     "info": true
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//?programCode=PROG-002915",
+     "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847daca30ff42998c51555_Youth%20Gymnastics%20-%20Ages%207%E2%80%939.png"
     },
     {
-     "label": "Ages 10+",
+     "label": "Gymnastics Ages 10+",
      "sub": "Tue 5:30–6:30 PM (Jan 12–May 4)",
-     "info": true
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//?programCode=PROG-002916",
+     "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dab7311ee75663a838f_Youth%20Gymnastics%20-%2010%2B.png"
     },
     {
      "label": "Boys Gymnastics",
      "sub": "Sun 3:00–4:00 PM (Jan 17–May 2) · Wed 5:30–6:30 PM (Jan 13–May 5)",
-     "info": true
+     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//?programCode=PROG-002996",
+     "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a847dacbb03f6522f4eb1cd_Youth%20Gymnastics%20-%20Boys%20Gymnastics.png"
     }
-   ]
+   ],
+   "ord": -5
   },
   {
    "id": 150,
