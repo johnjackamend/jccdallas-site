@@ -771,6 +771,24 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
 .ac-gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}
 .ac-gallery img{flex:0 0 min(78vw,520px);aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-card);scroll-snap-align:start}
 .ac-contact{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+/* Donor recognition */
+.acd-intro{max-width:720px;margin:14px auto 0}
+.acd-tools{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin:26px 0 18px}
+.acd-search input{width:min(360px,100%);padding:12px 16px;border:1px solid var(--line);border-radius:999px;font:inherit;font-size:16px;background:#fff}
+.acd-search input:focus{outline:2px solid #400186;outline-offset:1px}
+.acd-count{margin:0;color:#555;font-size:14px}
+.acd-tier{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);margin-bottom:12px;overflow:hidden}
+.acd-tier summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:18px 22px;font-weight:800;font-size:20px;color:#400186}
+.acd-tier summary::-webkit-details-marker{display:none}
+.acd-tier summary::after{content:"";margin-left:auto;width:10px;height:10px;border-right:2px solid #400186;border-bottom:2px solid #400186;transform:rotate(45deg);transition:transform .2s}
+.acd-tier[open] summary::after{transform:rotate(-135deg)}
+.acd-n{font-size:13px;font-weight:700;background:#f3eefb;color:#400186;border-radius:999px;padding:3px 10px}
+.acd-list{list-style:none;margin:0;padding:4px 22px 22px;columns:3;column-gap:28px}
+.acd-list li{break-inside:avoid;padding:6px 0;border-bottom:1px solid #eee;font-size:16px}
+.acd-list li small{display:block;color:#666;font-size:13px}
+.acd-empty{text-align:center;color:#555}
+@media(max-width:900px){.acd-list{columns:2}}
+@media(max-width:560px){.acd-list{columns:1}.acd-tier summary{font-size:17px;padding:16px}}
 .ac-contact .card{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:22px}
 .ac-contact b{display:block;font-size:18px}.ac-contact small{display:block;color:var(--ink-mute);margin-bottom:8px}
 .ac-check ul{margin:10px 0 0;padding-left:20px}
@@ -898,7 +916,17 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
     <div class="ac-gallery" style="margin-top:34px" aria-label="Life at The J"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6abbec488cb71924a825b74c_Alice.png" alt="" loading="lazy"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6abbec488c5d92d2398f746d_Mens-Basketball.png" alt="" loading="lazy"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6abbec481ad4e7f974ae1b15_J-Mahj.png" alt="" loading="lazy"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6abbec48192df1cbe0d8b95a_Gymnastics.png" alt="" loading="lazy"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6abbec488aa0432162dc9247_Pickleball.png" alt="" loading="lazy"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6abbec48957878278ce3581f_Bubbly-Sundays.png" alt="" loading="lazy"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6abbec48c512f84ba5725f96_Splash-Family.png" alt="" loading="lazy"></div>
   </div>
 </section>
-<section class="sec soft" id="contact">
+<section class="sec soft" id="donors">
+  <div class="wrap">
+    <div style="text-align:center">
+      <h2>Thank You to Our Donors</h2>
+      <p class="lede acd-intro">We are grateful to the generous donors whose gifts to the 2026 Annual Campaign keep The J strong for everyone. For questions or corrections, email <a href="mailto:Development@jccdallas.org">Development@jccdallas.org</a>.</p>
+    </div>
+    <div id="acDonors" data-sheet="https://docs.google.com/spreadsheets/d/e/2PACX-1vSuvURTLNg1MXk8HGSkvqEZ_ZoQLJGdaB1CdF-wUyy-7gCYVx4w49AXsuU3bFYT4LkhAip4Jo8wxj_x/pub?gid=1077868426&amp;single=true&amp;output=csv" data-fallback="/data/donors-2026.csv" data-open="2"><p class="acd-empty">Loading donor list…</p></div>
+  </div>
+</section>
+<script src="/js/donors.js" defer></script>
+<section class="sec" id="contact">
   <div class="wrap">
     <h2 style="margin-bottom:22px">Contact Us</h2>
     <div class="ac-contact">
