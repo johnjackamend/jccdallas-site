@@ -3319,35 +3319,6 @@
    ]
   },
   {
-   "id": 64,
-   "t": "Improv/Acting & Theater Games (K–2)",
-   "cat": "arts-y",
-   "type": "Program",
-   "aud": [
-    "ec",
-    "kids"
-   ],
-   "ages": "Grades K–2",
-   "dates": "September 14 – December 7",
-   "days": "Mondays",
-   "img": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6a7b13fa479a70f08ad754f7_Youth%20Arts%20%26%20Culture%20-%20Improv_Acting%20%26%20Theater%20Games%20(2).png",
-   "desc": "Young performers discover the joy of theater through imaginative games, improvisation, and creative play. Children build confidence, communication, and social skills while exploring storytelling in a fun, encouraging environment.",
-   "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//13690",
-   "sch": [
-    {
-     "k": "weekly",
-     "s": "2026-09-14",
-     "e": "2026-12-07",
-     "d": [
-      1
-     ]
-    }
-   ],
-   "sub": [
-    "theater"
-   ]
-  },
-  {
    "id": 65,
    "t": "JVAS Art Class on Wednesdays (Ages 4+)",
    "cat": "arts-y",
@@ -5737,24 +5708,6 @@
    "desc": "Child-led, open-gym-style playtimes designed for neurodivergent children. Parents or caregivers stay with their child as they explore the gym at their own pace. $20 members, $25 non-members.",
    "reg": "https://www.jccdallas.org/youth-sports/sensory-sessions",
    "sessions": [
-    {
-     "label": "Monday, December 7 · 10:00–11:30 AM",
-     "sub": "Ages 3 to 7",
-     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?instanceCode=INST-014313",
-     "sch": {
-      "k": "once",
-      "s": "2026-12-07"
-     }
-    },
-    {
-     "label": "Monday, December 7 · 1:00–2:30 PM",
-     "sub": "Ages 8 to 13",
-     "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?instanceCode=INST-014314",
-     "sch": {
-      "k": "once",
-      "s": "2026-12-07"
-     }
-    },
     {
      "label": "Sunday, December 27 · 10:00–11:30 AM",
      "sub": "Ages 3 to 7",
