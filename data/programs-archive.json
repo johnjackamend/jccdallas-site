@@ -2179,6 +2179,36 @@
     "theater"
    ],
    "archivedOn": "2026-12-08"
+  },
+  {
+   "id": 232,
+   "t": "Hanukkiah Lighting & Superhero Tzedakah Night",
+   "cat": "holiday",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "family",
+    "adults",
+    "seniors"
+   ],
+   "ages": "All ages",
+   "dates": "Tuesday, December 8, 2026",
+   "days": "5:00 PM",
+   "img": "/assets/holidays/hanukkiah.jpg",
+   "desc": "Celebrate Hanukkah with a community Hanukkiah lighting, latkes, and sufganiyot! Dress as your favorite superhero, bring your coins, and support a cause you care about for Superhero Tzedakah Night. In partnership with Chabad of Dallas and Tiferet Israel Congregation.",
+   "reg": "https://2025hanukkah.eventive.org/schedule/6aba8ffc31a7fb293bb504ce",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-08"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "holidays2026"
+   ],
+   "btn": "Sign Up Now",
+   "archivedOn": "2026-12-09"
   }
  ],
  "sessions": [
@@ -2248,6 +2278,24 @@
     "sch": {
      "k": "once",
      "s": "2026-12-07"
+    }
+   }
+  },
+  {
+   "programId": 99,
+   "program": "Fall Gymnastics: Ages 7–9",
+   "archivedOn": "2026-12-09",
+   "session": {
+    "label": "Mondays · 5:45 PM – 6:45 PM",
+    "sub": "Aug 24 – Dec 8",
+    "reg": "https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/13131",
+    "sch": {
+     "k": "weekly",
+     "s": "2026-08-24",
+     "e": "2026-12-08",
+     "d": [
+      1
+     ]
     }
    }
   }
