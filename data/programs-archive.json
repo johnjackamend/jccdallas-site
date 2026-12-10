@@ -2209,6 +2209,58 @@
    ],
    "btn": "Sign Up Now",
    "archivedOn": "2026-12-09"
+  },
+  {
+   "id": 59,
+   "t": "Theme Night: Mahj-ukkah!",
+   "cat": "mahj",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "18+",
+   "dates": "December 9, 2026",
+   "days": "6–9 PM",
+   "img": "/assets/winter/j-mahj-theme-nights.jpg",
+   "desc": "Theme Nights in the J Mahj Room, open to members and non-members.",
+   "reg": "https://jmahj.eventive.org/schedule/6a3d8e31677fe5a54f11151d",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-09"
+    }
+   ],
+   "sub": [
+    "theme"
+   ],
+   "tags": [],
+   "archivedOn": "2026-12-10"
+  },
+  {
+   "id": 155,
+   "t": "Jewish Music: Forgotten and Rediscovered",
+   "cat": "learning",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "Adults",
+   "dates": "Wednesday, December 9, 2026",
+   "days": "12:30–1:30 PM",
+   "img": "/assets/winter/jewish-learning-jewish-music.jpg",
+   "desc": "Music lost, and music found. Experience a stirring 30-minute piano concert of works rooted in Jewish tradition, then discover the remarkable story of 20th-century Jewish music: its brilliant flourishing, its devastating losses, and its long-awaited revival.",
+   "reg": "https://jewishmusic.eventive.org/schedule/6a861f73872fa6594fa49c1e",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-09"
+    }
+   ],
+   "tags": [
+    "winter"
+   ],
+   "archivedOn": "2026-12-10"
   }
  ],
  "sessions": [
@@ -2296,6 +2348,20 @@
      "d": [
       1
      ]
+    }
+   }
+  },
+  {
+   "programId": 234,
+   "program": "J Mahj Theme Nights",
+   "archivedOn": "2026-12-10",
+   "session": {
+    "label": "Mahj-ukkah! (December 9, 2026)",
+    "sub": "6–9 PM",
+    "reg": "https://jmahj.eventive.org/schedule/6a3d8e31677fe5a54f11151d",
+    "sch": {
+     "k": "once",
+     "s": "2026-12-09"
     }
    }
   }
