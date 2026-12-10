@@ -4,3 +4,10 @@
 
 /data/staff-portal.enc.json
   Cache-Control: no-store
+
+# Client preview pages (unlinked until approved)
+/arts/creative-arts/*
+  X-Robots-Tag: noindex, nofollow
+
+/arts/aladdin-preview/*
+  X-Robots-Tag: noindex, nofollow

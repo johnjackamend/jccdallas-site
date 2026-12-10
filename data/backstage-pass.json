@@ -1,0 +1,132 @@
+{
+  "_how": "Backstage Pass content for /arts/aladdin. Each week: add ONE object to the top of `updates` and drop photos in /assets/aladdin/backstage/week-N/. `always` cards and `keyDates` only change when a link or date changes. Remove \"sample\": true entries before launch.",
+  "show": "Disney's Aladdin JR.",
+  "shareUrl": "https://www.jccdallas.org/arts/aladdin#backstage",
+  "keyDates": [
+    {"date": "2027-01-04", "label": "Cast and Sibling Requests Due", "detail": "Email Alise by end of day"},
+    {"date": "2027-01-07", "label": "Audition Workshop", "detail": "4:30 to 7:30 pm"},
+    {"date": "2027-01-10", "label": "Auditions, Ages 7 to 10", "detail": "1:00 to 5:30 pm, Group Fitness Studio"},
+    {"date": "2027-01-17", "label": "Auditions, Ages 11 to 18", "detail": "1:00 to 5:30 pm, Group Fitness Studio"},
+    {"date": "2027-01-24", "label": "First Rehearsal and Parent Meeting", "detail": "Actors 1:30 pm, Zale Auditorium. Parents 4:45 pm, Fruhman A"},
+    {"date": "2027-01-31", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-02-01", "label": "Tickets on Sale", "detail": "Box office opens for all performances"},
+    {"date": "2027-02-07", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-02-14", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-02-21", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-02-28", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-03-07", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-03-14", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-03-21", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-03-28", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-03-29", "label": "Tech Week Begins", "cast": "Magic Carpet Cast", "detail": "March 29, 30, and 31, 4:30 to 8:30 pm. Mandatory"},
+    {"date": "2027-04-01", "label": "Opening Night", "cast": "Magic Carpet Cast", "detail": "7:00 pm"},
+    {"date": "2027-04-04", "label": "Performances", "cast": "Magic Carpet Cast", "detail": "2:00 and 6:00 pm"},
+    {"date": "2027-04-11", "label": "Rehearsal", "detail": "1:30 to 5:30 pm"},
+    {"date": "2027-04-12", "label": "Tech Week Begins", "cast": "Arabian Nights Cast", "detail": "April 12, 13, and 14, 4:30 to 8:30 pm. Mandatory"},
+    {"date": "2027-04-15", "label": "Opening Night", "cast": "Arabian Nights Cast", "detail": "7:00 pm"},
+    {"date": "2027-04-18", "label": "Performances", "cast": "Arabian Nights Cast", "detail": "2:00 and 6:00 pm"}
+  ],
+  "always": [
+    {
+      "id": "tickets",
+      "icon": "ticket",
+      "title": "Tickets",
+      "body": "Tickets go on sale February 1 for all performances: April 1, 4, 15, and 18 in Zale Auditorium.",
+      "links": []
+    },
+    {
+      "id": "bring",
+      "icon": "check",
+      "title": "Every Rehearsal",
+      "list": [
+        "Script, pencil, and highlighter",
+        "Water bottle and a healthy snack (vending machines are off-limits)",
+        "Comfortable clothes for dancing, with sneakers or dance shoes",
+        "Sundays, 1:30 to 5:30 pm. Pick up at 5:30 pm"
+      ]
+    },
+    {
+      "id": "library",
+      "icon": "music",
+      "title": "Resource Library",
+      "body": "Every music track, plus the songs and choreography videos from each rehearsal. Play them in the car and at home.",
+      "links": [{"label": "Open Aladdin JR. Tracks", "href": "https://drive.google.com/drive/folders/1cp1dhSzMwP06XZMeCADU-5VEil9XCs4b"}]
+    },
+    {
+      "id": "social",
+      "icon": "heart",
+      "title": "Follow and Tag Us",
+      "body": "Post about your actor and tag JPAS.",
+      "links": [
+        {"label": "Facebook", "href": "https://www.facebook.com/JPerformingArtsSpace"},
+        {"label": "Instagram", "href": "https://www.instagram.com/jpasdallas/"},
+        {"label": "YouTube", "href": "https://www.youtube.com/playlist?list=PL9sNHry1QF9"}
+      ]
+    },
+    {
+      "id": "absent",
+      "icon": "mail",
+      "title": "Absences and Questions",
+      "body": "Actors are expected at every rehearsal. For a last-minute emergency, email Alise Robinson.",
+      "links": [{"label": "arobinson@jccdallas.org", "href": "mailto:arobinson@jccdallas.org"}]
+    },
+    {
+      "id": "camps",
+      "icon": "sun",
+      "title": "JPAS Summer Camps",
+      "body": "StarQuest and more performing arts camps at J Camps.",
+      "links": [{"label": "Explore Camps", "href": "https://www.jdallascamps.org"}]
+    }
+  ],
+  "updates": [
+    {
+      "id": "week-1",
+      "sample": true,
+      "week": "Week 1",
+      "date": "2027-01-24",
+      "title": "Let the Magic Begin!",
+      "theme": "Theme of the Week: Find Your Magic",
+      "note": [
+        "Dear Parents,",
+        "What a first day! Both casts met in Zale Auditorium, opened with a JPAS mindful moment, and set an intention for the season before the cast lists were revealed.",
+        "Thank you to everyone who joined the parent meeting. This page is now your one stop for everything Aladdin JR., updated after every Sunday rehearsal."
+      ],
+      "casts": [
+        {"name": "Magic Carpet Cast", "items": ["Read-through of Act One", "Learned the opening of \"Arabian Nights\"", "First choreography session for \"One Jump Ahead\""]},
+        {"name": "Arabian Nights Cast", "items": ["Read-through of Act One", "Vocal parts for \"Arabian Nights\"", "Character worksheets handed out in rehearsal folders"]}
+      ],
+      "videos": [{"youtube": "Gqk4FlmTi4o", "title": "Sample Video: Rehearsal Sneak Peek"}],
+      "photos": [
+        {"src": "/assets/aladdin/collage.jpg", "alt": "JPAS performers on stage"},
+        {"src": "https://jdallas-assets.netlify.app/prod.jpg", "alt": "JPAS production"},
+        {"src": "https://jdallas-assets.netlify.app/ting.png", "alt": "JPAS class"},
+        {"src": "https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/673f72d90254fefaba6bca9c_prod.jpg", "alt": "JPAS cast"}
+      ],
+      "practice": [
+        {"label": "\"Arabian Nights\" Vocal Track", "href": "https://drive.google.com/drive/folders/1cp1dhSzMwP06XZMeCADU-5VEil9XCs4b"},
+        {"label": "\"One Jump Ahead\" Choreography Video", "href": "https://drive.google.com/drive/folders/1cp1dhSzMwP06XZMeCADU-5VEil9XCs4b"}
+      ],
+      "reminders": [
+        "Character worksheets are due next Sunday",
+        "Costume measurement corrections go to Alise by Friday",
+        "Next rehearsal: Sunday, January 31, 1:30 to 5:30 pm"
+      ]
+    },
+    {
+      "id": "welcome",
+      "week": "Welcome",
+      "title": "Welcome to the JPAS Family",
+      "note": [
+        "Dear Parents,",
+        "We are excited your actor is registered for our big Spring musical production of Disney's Aladdin JR.",
+        "For those who are new to the J Performing Arts Space program, I welcome you to the family. As the founding director of this program, I can promise an amazing journey. Our stellar production team of DFW artistic professionals can't wait to begin working with our young actors.",
+        "Each week your actor will be working hard, learning new creative and life skills, making new friends, and building self-confidence. This creative journey we are about to embark on together is incredibly rewarding. We can't wait to see our actors' talents blossom and it all to come to life.",
+        "Let the magic of theater begin! Break legs!"
+      ],
+      "reminders": [
+        "Read the Road Map below so you know what to expect at auditions, casting, and rehearsals",
+        "Cast and sibling requests are due to Alise by Monday, January 4"
+      ]
+    }
+  ]
+}
