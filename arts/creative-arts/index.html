@@ -46,16 +46,18 @@
 .ca-out .go::after{content:"\2192";font-size:16px}
 .ca-out .go b{background:rgba(255,255,255,.22);border-radius:var(--r-pill);padding:4px 10px;font-size:12px;letter-spacing:.04em}
 .ca-out.o-amber .go b{background:rgba(107,67,0,.12)}
-.ca-feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#fff;border-radius:var(--r-card);overflow:hidden;box-shadow:var(--shadow-card)}
-.ca-feat .pic{min-height:300px;background:var(--purple-dark)}
-.ca-feat .pic img{width:100%;height:100%;object-fit:cover;display:block}
-.ca-feat .in{padding:clamp(24px,3.4vw,44px)}
-.ca-feat p{color:var(--ink-soft);font-size:17px;line-height:1.6;margin-top:12px;max-width:52ch}
-.ca-facts{margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.ca-feat{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);background:#fff;border-radius:var(--r-card);overflow:hidden;box-shadow:var(--shadow-card)}
+.ca-feat .pic{background:#5a17b8;display:flex;align-items:center;justify-content:center}
+.ca-feat .pic img{width:100%;height:100%;max-height:250px;object-fit:contain;display:block}
+.ca-feat .in{padding:clamp(20px,2.4vw,30px) clamp(22px,2.8vw,36px)}
+.ca-feat h2{font-size:clamp(26px,2.6vw,32px)}
+.ca-feat .ca-eyebrow{margin-bottom:6px}
+.ca-feat p{color:var(--ink-soft);font-size:16px;line-height:1.5;margin-top:8px}
+.ca-facts{margin:16px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 20px}
 .ca-facts div{border-top:1px solid var(--line);padding-top:10px}
 .ca-facts dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-mute)}
-.ca-facts dd{margin:2px 0 0;font-weight:700;font-size:15.5px}
-.ca-feat .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ca-facts dd{margin:2px 0 0;font-weight:700;font-size:14.5px;line-height:1.35}
+.ca-feat .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
 .ca-filters{display:grid;gap:16px;background:var(--paper-soft);border:1px solid var(--line);border-radius:var(--r-card);padding:20px 22px}
 .ca-filters fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:center;min-width:0}
 .ca-filters legend{float:left;width:120px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);padding:0}
@@ -86,8 +88,8 @@
 .ca-values h3{font-size:17px;margin-bottom:6px}
 .ca-values p{font-size:14.5px;color:var(--ink-soft);line-height:1.55}
 @media (max-width:1100px){.ca-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:900px){.ca-outlets,.ca-grid{grid-template-columns:1fr 1fr}.ca-feat{grid-template-columns:1fr}.ca-feat .pic{min-height:0;aspect-ratio:16/9}.ca-filters fieldset{grid-template-columns:1fr}.ca-filters legend{float:none;width:auto;margin-bottom:8px}}
-@media (max-width:560px){.ca-outlets,.ca-grid,.ca-values,.ca-facts{grid-template-columns:1fr}.ca-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.ca-chips button{flex:none}}
+@media (max-width:900px){.ca-outlets,.ca-grid{grid-template-columns:1fr 1fr}.ca-feat{grid-template-columns:1fr}.ca-feat .pic img{max-height:200px}.ca-facts{grid-template-columns:1fr 1fr}.ca-filters fieldset{grid-template-columns:1fr}.ca-filters legend{float:none;width:auto;margin-bottom:8px}}
+@media (max-width:560px){.ca-outlets,.ca-grid,.ca-values{grid-template-columns:1fr}.ca-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.ca-chips button{flex:none}}
 </style>
 </head>
 <body class="dept dept-arts">
@@ -846,7 +848,7 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
 <section class="sec soft" id="featured">
   <div class="wrap">
     <div class="ca-feat">
-      <div class="pic"><img src="/assets/aladdin/hero.jpg" alt="JPAS performers on stage" loading="lazy"></div>
+      <div class="pic"><img src="/assets/aladdin/aladdin-jr-logo.png" alt="Disney's Aladdin JR." loading="lazy"></div>
       <div class="in">
         <span class="ca-eyebrow">Featured Production</span>
         <h2>Disney's Aladdin JR.</h2>
