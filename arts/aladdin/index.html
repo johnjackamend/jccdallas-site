@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Disney's Aladdin JR. | Aaron Family JCC of Dallas</title>
-<meta name="description" content="JPAS presents Disney's Aladdin JR., spring 2027: registration open now, auditions January 10 and 17, audition workshop, rehearsal schedule, resource library, and a message from our directors.">
+<meta name="description" content="JPAS presents Disney's Aladdin JR., spring 2027: registration open now, Backstage Pass weekly updates for cast families, the audition and rehearsal Road Map, and a message from our directors.">
 <link rel="canonical" href="https://www.jccdallas.org/arts/aladdin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aaron Family JCC of Dallas">
 <meta property="og:title" content="Disney's Aladdin JR. | Aaron Family JCC of Dallas">
-<meta property="og:description" content="JPAS presents Disney's Aladdin JR., spring 2027: registration open now, auditions January 10 and 17, audition workshop, rehearsal schedule, resource library, and a message from our directors.">
+<meta property="og:description" content="JPAS presents Disney's Aladdin JR., spring 2027: registration open now, Backstage Pass weekly updates for cast families, the audition and rehearsal Road Map, and a message from our directors.">
 <meta property="og:image" content="https://www.jccdallas.org/assets/aladdin/hero.jpg">
 <meta property="og:url" content="https://www.jccdallas.org/arts/aladdin">
 <meta name="twitter:card" content="summary_large_image">
@@ -73,6 +73,130 @@
 .credits img{width:160px;height:auto;flex:none;border-radius:12px}
 .credits p{font-size:13px;color:var(--ink-mute);line-height:1.6}
 @media (max-width:860px){.cast,.dirs,.team{grid-template-columns:1fr}.letter{grid-template-columns:1fr}.letter .photo{display:flex;gap:16px;align-items:center}.letter .photo img{width:96px}.dir{grid-template-columns:1fr}.dir img{width:160px}.credits{flex-direction:column;align-items:flex-start}}
+/* Backstage Pass */
+.bp{background:linear-gradient(180deg,var(--purple-wash),#fff 420px)}
+.bp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.bp-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
+.bp-eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px var(--pink-tint)}
+.bp-head .lede{max-width:62ch;margin-top:10px}
+.bp-next{background:var(--purple);color:#fff;border-radius:var(--r-card);padding:20px 24px;display:flex;gap:24px;align-items:center;margin-bottom:24px}
+.bp-next h3{color:#fff;font-size:15px;letter-spacing:.08em;text-transform:uppercase;flex:none}
+.bp-next ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;flex:1}
+.bp-next li{display:flex;gap:12px;align-items:center;min-width:0}
+.bp-next .d{flex:none;width:52px;height:56px;border-radius:12px;background:#fff;color:var(--purple);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1.1}
+.bp-next .d b{font:600 22px/1 var(--display)}
+.bp-next .t{min-width:0}
+.bp-next .t b{display:block;font-size:15px;line-height:1.3}
+.bp-next .t small{display:block;font-size:12.5px;color:rgba(255,255,255,.8);line-height:1.4;margin-top:2px}
+.bp-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.bp-update{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
+.bp-update.latest{box-shadow:var(--shadow-card);border-color:transparent}
+.bp-update.latest header{padding:26px 28px 20px;border-bottom:1px solid var(--line-soft);background:linear-gradient(120deg,var(--pink-tint),var(--purple-tint))}
+.bp-latest-tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
+.bp-uhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.bp-wk{background:var(--purple);color:#fff;font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:var(--r-pill)}
+.bp-sample{background:var(--amber-tint);color:var(--amber-text);border:1px solid var(--amber-line);font-weight:700;font-size:12px;padding:5px 10px;border-radius:var(--r-pill)}
+.bp-ttl{font:600 26px/1.2 var(--display);color:var(--ink);flex-basis:100%}
+details.bp-update .bp-ttl{font-size:18px;flex-basis:auto}
+.bp-date{font-size:14px;color:var(--ink-mute);font-weight:600}
+.bp-theme{margin-top:10px;font-weight:700;color:var(--purple)}
+.bp-body{padding:24px 28px 28px}
+.bp-body h4{font:600 18px/1.3 var(--display);margin:28px 0 12px}
+.bp-body>h4:first-child{margin-top:0}
+.bp-note p{color:var(--ink-soft);font-size:16.5px;line-height:1.7}
+.bp-note p+p{margin-top:12px}
+.bp-sign{display:flex;gap:12px;align-items:center;margin-top:18px!important;font-size:15px!important;line-height:1.4!important}
+.bp-sign .av{width:44px;height:44px;border-radius:50%;background:var(--purple-tint);color:var(--purple);display:grid;place-items:center;font:700 15px var(--display);flex:none}
+.bp-casts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bp-cast{background:var(--paper-soft);border-radius:var(--r-soft);padding:18px 20px;border-top:4px solid var(--pink)}
+.bp-cast+.bp-cast{border-top-color:var(--purple)}
+.bp-cast h5{font:700 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+.bp-cast ul{margin:0;padding-left:18px;color:var(--ink-soft);font-size:15px;line-height:1.6}
+.bp-video{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:var(--r-soft);overflow:hidden;cursor:pointer;background:var(--purple-dark);margin-bottom:10px}
+.bp-video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.bp-video .pl{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.bp-video .pl svg{width:26px;height:26px;margin-left:4px}
+.bp-video .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(180deg,transparent,rgba(43,1,94,.85));color:#fff;font:700 14px var(--body);text-align:left}
+.bp-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.bp-photos button{border:0;padding:0;border-radius:var(--r-soft);overflow:hidden;cursor:zoom-in;aspect-ratio:1/1;background:var(--purple-tint)}
+.bp-photos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s var(--ease)}
+.bp-photos button:hover img{transform:scale(1.05)}
+.bp-rem{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.bp-rem li{display:flex;gap:10px;align-items:flex-start;background:var(--amber-tint);border-radius:var(--r-soft);padding:12px 14px;font-size:15px;color:var(--amber-text);font-weight:600;line-height:1.45}
+.bp-rem svg{width:18px;height:18px;flex:none;margin-top:2px}
+.bp-earlier{font:600 20px var(--display);margin:32px 0 12px}
+details.bp-update+details.bp-update{margin-top:10px}
+details.bp-update summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+details.bp-update summary::-webkit-details-marker{display:none}
+details.bp-update summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--purple);border-bottom:2px solid var(--purple);transform:rotate(45deg);transition:transform .2s;flex:none;margin-top:-4px}
+details.bp-update[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+details.bp-update[open] summary{border-bottom:1px solid var(--line-soft)}
+.bp-side{position:sticky;top:calc(var(--nav-h) + var(--util-h) + 84px);display:grid;gap:12px}
+.bp-side>h3{font:700 12.5px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute)}
+.bp-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:18px 20px}
+.bp-card h4{display:flex;align-items:center;gap:10px;font:600 16.5px var(--display);margin-bottom:8px}
+.bp-card .ic{width:32px;height:32px;border-radius:10px;background:var(--purple-tint);color:var(--purple);display:grid;place-items:center;flex:none}
+.bp-card .ic svg{width:17px;height:17px}
+.bp-card p,.bp-card ul{color:var(--ink-soft);font-size:14px;line-height:1.55}
+.bp-card ul{margin:0;padding-left:18px}
+.bp-card li+li{margin-top:4px}
+.bp-card .lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.bp-card .lk a{text-decoration:none;color:var(--purple);font-weight:700;font-size:13.5px;border:1.5px solid var(--line);border-radius:var(--r-pill);padding:8px 14px}
+.bp-card .lk a:hover{border-color:var(--purple);background:var(--purple-tint)}
+#bp-tickets{background:var(--purple);border-color:var(--purple)}
+#bp-tickets h4,#bp-tickets p{color:#fff}
+#bp-tickets .ic{background:rgba(255,255,255,.16);color:#fff}
+#bp-tickets .lk a{background:#fff;border-color:#fff}
+.jd-dialog.bp-lb{max-width:min(980px,calc(100% - 24px));background:#000}
+.jd-dialog.bp-lb .in{padding:0}
+.bp-frame{aspect-ratio:16/9}
+.bp-frame iframe{width:100%;height:100%;border:0;display:block}
+.bp-big{display:block;width:100%;max-height:82vh;object-fit:contain;background:#000}
+.bp-nav{display:flex;justify-content:center;align-items:center;gap:18px;padding:10px;color:#fff;font-size:14px;font-weight:600}
+.bp-nav button{width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:0;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+@media (max-width:980px){.bp-grid{grid-template-columns:minmax(0,1fr)}.bp-side{position:static;grid-template-columns:1fr 1fr}.bp-side>h3{grid-column:1/-1}.bp-next{flex-direction:column;align-items:flex-start;gap:14px}.bp-next ol{width:100%}}
+@media (max-width:640px){.bp-next ol,.bp-casts,.bp-side{grid-template-columns:1fr}.bp-photos{grid-template-columns:1fr 1fr}.bp-body{padding:20px 18px 22px}.bp-update.latest header{padding:20px 18px 16px}.bp-ttl{font-size:22px}details.bp-update summary{padding:16px 18px}}
+
+/* Road Map */
+.rm-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.rm{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;counter-reset:rm}
+.rm::before{content:"";position:absolute;left:27px;top:28px;bottom:28px;border-left:3px dashed var(--line)}
+.rm-stop{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r-card);margin-left:74px;counter-increment:rm;scroll-margin-top:170px}
+.rm-stop::before{content:counter(rm);position:absolute;left:-74px;top:14px;width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid var(--line);color:var(--ink-mute);display:grid;place-items:center;font:600 22px var(--display);transition:all .2s}
+.rm-stop[open]::before{background:var(--pink);border-color:var(--pink);color:#fff;box-shadow:0 0 0 6px var(--pink-tint)}
+.rm-stop.is-done::before{content:"\2713";background:var(--purple-tint);border-color:var(--purple-tint);color:var(--purple)}
+.rm-stop summary{list-style:none;cursor:pointer;padding:20px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center}
+.rm-stop summary::-webkit-details-marker{display:none}
+.rm-stop summary::after{content:"";grid-column:2;grid-row:1/span 2;width:11px;height:11px;border-right:2.5px solid var(--purple);border-bottom:2.5px solid var(--purple);transform:rotate(45deg);transition:transform .2s;margin-top:-6px}
+.rm-stop[open] summary::after{transform:rotate(-135deg);margin-top:6px}
+.rm-when{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pink)}
+.rm-stop summary h3{font-size:22px;grid-column:1}
+.rm-stop summary p{grid-column:1;color:var(--ink-mute);font-size:14.5px;line-height:1.5}
+.rm-stop[open] summary{border-bottom:1px solid var(--line-soft)}
+.rm-body{padding:24px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+.rm-body.one{grid-template-columns:1fr}
+.rm-body h4{font:600 17px var(--display);margin:22px 0 10px}
+.rm-body h4:first-child{margin-top:0}
+.rm-body p{color:var(--ink-soft);font-size:15.5px;line-height:1.65}
+.rm-body p+p{margin-top:10px}
+.rm-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rm-list li{position:relative;padding-left:30px;color:var(--ink-soft);font-size:15.5px;line-height:1.55}
+.rm-list li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--purple-tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23400186' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
+.rm-list strong{color:var(--ink)}
+ol.rm-steps{margin:0;padding:0;list-style:none;counter-reset:st;display:grid;gap:10px}
+ol.rm-steps li{counter-increment:st;position:relative;padding-left:38px;color:var(--ink-soft);font-size:15.5px;line-height:1.55}
+ol.rm-steps li::before{content:counter(st);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--purple);color:#fff;font:700 13px/26px var(--body);text-align:center}
+.rm-must{background:var(--amber-tint);border:1px solid var(--amber-line);border-radius:var(--r-soft);padding:16px 18px;color:var(--amber-text);font-size:15px;line-height:1.55}
+.rm-must b{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.rm-must+.rm-must{margin-top:12px}
+.rm-quote{font:600 22px/1.3 var(--display);color:var(--purple);padding:18px 22px;border-left:5px solid var(--pink);background:var(--purple-wash);border-radius:0 var(--r-soft) var(--r-soft) 0}
+.rm-when-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rm-body .aside{padding:20px}
+.rm-body .aside+.aside{margin-top:12px}
+.rm-body .aside p{font-size:14.5px}
+.rm-body .related a{font-size:13.5px;padding:9px 14px}
+.rm-body .cast{margin-top:0}
+@media (max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.rm-body,.rm-body.one{grid-template-columns:minmax(0,1fr)}.rm::before{left:17px}.rm-stop{margin-left:48px}.rm-stop::before{left:-48px;width:36px;height:36px;font-size:16px;top:20px}.rm-when-grid{grid-template-columns:1fr}.rm-stop summary{padding:16px 18px}.rm-body{padding:18px}.rm-stop summary h3{font-size:19px}}
 </style>
 </head>
 <body class="dept sub arts production">
@@ -813,8 +937,21 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
   <div class="wrap"><div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12l-8 8-9-9V4h7l10 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><div><b>Tickets on sale February 1</b><span>Box office opens for all four performances</span></div></div><div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M15 4.5a3.5 3.5 0 0 1 0 7M17 13.5a6.5 6.5 0 0 1 4.5 6.5"/></svg><div><b>Ages 7 to 18</b><span>Two casts: Magic Carpet and Arabian Nights</span></div></div><div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><b>Auditions January 10 and 17</b><span>Rehearsals Sundays from January 24</span></div></div><div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Performances April 1, 4, 15, and 18</b><span>On stage at The J</span></div></div></div>
 </div>
 <nav class="subnav" aria-label="On this page">
-  <div class="wrap"><a href="#auditions">Auditions</a><a href="#workshop">Workshop</a><a href="#rehearsals">Rehearsals</a><a href="#resources">Resources</a><a href="#roadmap">Roadmap</a><a href="#parents">Parent Meeting</a><a href="#directors">Directors</a><span class="reg"><a class="btn pink" href="https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002883">Join Waitlist</a></span></div>
+  <div class="wrap"><a href="#backstage">Backstage Pass</a><a href="#roadmap">Road Map</a><a href="#auditions">Auditions</a><a href="#rehearsals">Rehearsals</a><a href="#performances">Performances</a><a href="#directors">Directors</a><span class="reg"><a class="btn pink" href="https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002883">Join Waitlist</a></span></div>
 </nav>
+<section class="sec bp" id="backstage">
+  <div class="wrap">
+    <div class="bp-head">
+      <div><span class="bp-eyebrow">Parents and Actors Hub</span><h2>Backstage Pass</h2><p class="lede">Everything cast families need in one place: this week's rehearsal update, photos and video, practice tracks, and the details that never change.</p></div>
+      <button type="button" class="btn ghost sm" id="bpShare">Copy Link to Share</button>
+    </div>
+    <div class="bp-next" id="bpNext" hidden></div>
+    <div class="bp-grid">
+      <div class="bp-main" id="bpMain"><div class="pempty">Loading the latest update.</div></div>
+      <aside class="bp-side" id="bpSide" aria-label="Always here"></aside>
+    </div>
+  </div>
+</section>
 <section class="sec" id="register">
   <div class="wrap">
 <a class="promo" href="https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002883"><img src="/assets/aladdin/banner-waitlist.jpg" alt="Disney's Aladdin JR. Now waitlisting to join the fun! We are sold out but still taking young actors for potential openings. Click to register."></a>
@@ -825,56 +962,146 @@ sizeSpacer(); onScroll(); setTimeout(sizeSpacer,600);
 <div><div class="aside"><h4>Note from Alise Robinson</h4><p style="font-size:14.5px;color:var(--ink-soft)">Director and Producer, JPAS and Specialty Programs, on what makes a JPAS season special.</p><a class="btn" href="#directors">Message from the Director</a></div></div></div>
   </div>
 </section>
-<section class="sec soft" id="saying">
+<section class="sec" id="saying" style="padding-top:0">
   <div class="wrap">
 <div class="split"><div><div class="prose"><h2 style="margin-bottom:18px">What People Are Saying</h2><p><em>"JPAS is something special and is really one-of-a-kind! They create this immersive experience for every child that participates, and every child knows their role is really important. From meditation to all the team building, they really do a phenomenal job in making everyone feel included and valued. This is why we come back year after year."</em></p><p><strong>Brandy Treadway</strong>, JPAS parent</p><p><a class="btn sm" href="https://www.youtube.com/watch?v=Gqk4FlmTi4o">Testimonial Video</a></p></div></div>
 <div><img src="/assets/aladdin/collage.jpg" alt="JPAS performers on stage" style="width:100%;border-radius:var(--r-card);display:block" loading="lazy"></div></div>
   </div>
 </section>
-<section class="sec" id="auditions">
+<section class="sec soft" id="roadmap">
   <div class="wrap">
-<div class="promo"><img src="/assets/aladdin/banner-auditions.jpg" alt="Auditions" loading="lazy"></div>
-<div class="sec-head"><div><h2>Auditions</h2><p class="lede">Our audition process takes place in a supportive and interactive environment!</p></div></div>
-<div class="pgrid two"><div class="slot"><h3>Ages 7 to 10</h3><div class="big">Sunday, January 10</div><p>1:00 to 5:30 pm<br>Location: Group Fitness Studio</p></div><div class="slot"><h3>Ages 11 to 18</h3><div class="big">Sunday, January 17</div><p>1:00 to 5:30 pm<br>Location: Group Fitness Studio</p></div></div>
-<div class="split" style="margin-top:40px"><div><div class="prose"><h3 style="margin-bottom:14px">What to Bring</h3><div class="pt"><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><p>All actors must completely fill out the audition form and bring <strong>three copies</strong> to auditions.</p></div><div class="pt"><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><p>Actors also need to bring <strong>three headshots</strong> (they do not need to be professional quality) and have them paper clipped to each audition form.</p></div><div class="pt"><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span><p>All actors must bring <strong>one copy</strong> of their measurement sheet, completely filled out, to auditions.</p></div></div></div>
-<div><div class="aside"><h4>Audition forms</h4><div class="related"><a href="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ad8bffb291f7a0d8577dc89_jpas-audition-form.pdf">Audition Form (PDF)</a><a href="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ae11332050166a01e1aa0be_6ad8c00f5126f548912d52f1_Spring%20Production%202027%20Measurement%20Sheet%20(2).pdf">Measurement Sheet (PDF)</a></div></div></div></div>
-<div class="split" style="margin-top:40px"><div><div class="prose"><h3 style="margin-bottom:14px">Audition Preparation</h3><p>Actors must be prepared to sing the following song at auditions: <strong>"Prince Ali"</strong> from track 23 (measures 28 to 60, track timing 0:39 to 1:20). Sheet music and cut-down audition tracks can be found here.</p><p><em>Song choice does not indicate what role you will be in.</em></p></div></div>
-<div><div class="aside"><h4>Audition materials</h4><div class="related"><a href="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ae0bf1174c206716268dd78_Prince%20Ali%20Audition%20Cut%203.pdf">View Sheet Music</a><a href="https://drive.google.com/file/d/1EvVoIIp_PS7-dejEVXihRB9cMEQyq8qp/view?usp=sharing">Sing-Along Track (MP3)</a><a href="https://drive.google.com/file/d/1Jd067dP9j0AvzKxhT3FwNOYDvcqMkITs/view?usp=sharing">Performance Track (MP3)</a></div></div></div></div>
+    <div class="rm-head">
+      <div><h2>The Road Map</h2><p class="lede">Your guide to casting, auditions, and rehearsals, from the first workshop to closing night. Our process is nurturing, supportive, and interactive.</p></div>
+      <button type="button" class="btn ghost sm" id="rmAll" aria-pressed="false">Expand All</button>
+    </div>
+    <div class="rm">
+
+      <details class="rm-stop" id="workshop" data-until="2027-01-07">
+        <summary><span class="rm-when">Thursday, January 7</span><h3>Audition Workshop</h3><p>An optional one-day workshop to walk into auditions with confidence.</p></summary>
+        <div class="rm-body">
+          <div>
+            <p>If you are planning to audition for JPAS' spring production, get a leg up and sign up for this one-day workshop! Discuss the backstory and overarching themes of Aladdin JR. and learn this year's audition song. Learn how to work with an accompanist, master how to tell a story through song, sharpen your vocal and audition techniques, and work with our show's choreographer to learn the audition sequence.</p>
+            <p>This is also a wonderful opportunity to meet or reacquaint yourself with, and spend quality time with, your future cast members.</p>
+          </div>
+          <div><div class="aside"><h4>Workshop Details</h4><div class="price-wrap"><table class="price"><tbody><tr><td>Ages</td><td>7 to 18</td></tr><tr><td>When</td><td>Thursday, January 7</td></tr><tr><td>Time</td><td>4:30 to 7:30 pm</td></tr><tr><td>Price</td><td>$125 Member<br>$156 Non-member</td></tr></tbody></table></div><a class="btn" href="https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//14329">Register</a></div></div>
+        </div>
+      </details>
+
+      <details class="rm-stop" id="prepare" data-until="2027-01-09">
+        <summary><span class="rm-when">Before Audition Day</span><h3>Get Ready to Audition</h3><p>Forms, headshots, the audition song, and cast requests due Monday, January 4.</p></summary>
+        <div class="rm-body">
+          <div>
+            <h4>What to Bring</h4>
+            <ul class="rm-list">
+              <li><strong>Three copies of the audition form,</strong> completely filled out, with a headshot clipped to each copy. Headshots do not need to be professional quality.</li>
+              <li><strong>One copy of the measurement sheet,</strong> completely filled out.</li>
+              <li><strong>Any special talents</strong> beyond singing, dancing, and acting: playing an instrument, tumbling, juggling, and more. Actors can bring their "tools" if they want.</li>
+              <li><strong>Comfortable clothing for dancing,</strong> with sneakers or dance shoes.</li>
+            </ul>
+            <h4>The Audition Song</h4>
+            <p>Actors must be prepared to sing <strong>"Prince Ali"</strong> from track 23 (measures 28 to 60, track timing 0:39 to 1:20). Song choice does not indicate what role you will be in.</p>
+            <h4>Cast Requests</h4>
+            <div class="rm-must"><b>Due Monday, January 4</b>If an actor has an unavoidable scheduling conflict requiring a specific cast, email <a href="mailto:arobinson@jccdallas.org">arobinson@jccdallas.org</a> before the audition. In the subject line, write the actor's full name and the requested cast name, for example "Alise Robinson, Magic Carpet Cast." Boldly indicate the cast at the top of each audition form. Actors cannot request to be cast with friends.</div>
+            <div class="rm-must"><b>Siblings: Due Monday, January 4</b>If your actor has a sibling auditioning and you want them in the same cast, email <a href="mailto:arobinson@jccdallas.org?subject=Same%20Cast%20Request">arobinson@jccdallas.org</a> with the subject line "Same Cast Request" and the names in the body of the email. Boldly indicate the request and sibling names at the top of each audition form.</div>
+          </div>
+          <div>
+            <div class="aside"><h4>Audition Forms</h4><div class="related"><a href="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ad8bffb291f7a0d8577dc89_jpas-audition-form.pdf">Audition Form (PDF)</a><a href="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ae11332050166a01e1aa0be_6ad8c00f5126f548912d52f1_Spring%20Production%202027%20Measurement%20Sheet%20(2).pdf">Measurement Sheet (PDF)</a></div></div>
+            <div class="aside"><h4>Audition Materials</h4><div class="related"><a href="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ae0bf1174c206716268dd78_Prince%20Ali%20Audition%20Cut%203.pdf">Sheet Music (PDF)</a><a href="https://drive.google.com/file/d/1EvVoIIp_PS7-dejEVXihRB9cMEQyq8qp/view?usp=sharing">Sing-Along Track (MP3)</a><a href="https://drive.google.com/file/d/1Jd067dP9j0AvzKxhT3FwNOYDvcqMkITs/view?usp=sharing">Performance Track (MP3)</a></div></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="rm-stop" id="auditions" data-until="2027-01-17">
+        <summary><span class="rm-when">Sundays, January 10 and 17</span><h3>Audition Day</h3><p>1:00 to 5:30 pm in the Group Fitness Studio. Here is exactly what to expect.</p></summary>
+        <div class="rm-body">
+          <div>
+            <h4>What to Expect</h4>
+            <ol class="rm-steps">
+              <li>Actors sign in and are greeted with a warm smile.</li>
+              <li>A group meditation clears minds and unifies the group with positive energy.</li>
+              <li>A vocal warm-up and theater game gets out the wiggles and helps actors begin to bond.</li>
+              <li>Actors split into two groups. One group learns a dance and performs it; the other reviews the audition song and performs it individually.</li>
+              <li>The groups switch.</li>
+              <li>Actors have an opportunity to show their special talent, time permitting.</li>
+              <li>At the director's discretion, actors do some scene work from the script. Reading material is provided.</li>
+            </ol>
+            <h4>Good to Know</h4>
+            <ul class="rm-list">
+              <li>Arrive promptly at the call time and stay the entire duration until excused by the producer.</li>
+              <li>Send water and a sandwich or snack with your actor.</li>
+              <li>Parents do not stay, but may wait in the lobby or return for pick up at 5:30 pm.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="rm-when-grid" style="grid-template-columns:1fr"><div class="slot"><h3>Ages 7 to 10</h3><div class="big">Sunday, January 10</div><p>1:00 to 5:30 pm<br>Group Fitness Studio</p></div><div class="slot"><h3>Ages 11 to 18</h3><div class="big">Sunday, January 17</div><p>1:00 to 5:30 pm<br>Group Fitness Studio</p></div></div>
+            <div class="rm-must" style="margin-top:12px"><b>Important Cast Requirements</b>Actors must attend all rehearsals. Any unavoidable conflict must be noted in advance on the audition form so we can plan rehearsals and cast accordingly. Tech week rehearsals are mandatory, with no exceptions.</div>
+          </div>
+        </div>
+      </details>
+
+      <details class="rm-stop" id="casting" data-until="2027-01-24">
+        <summary><span class="rm-when">Announced Sunday, January 24</span><h3>Casting</h3><p>Two casts, built for the best chemistry. Every role is important and meaningful.</p></summary>
+        <div class="rm-body">
+          <div>
+            <p class="rm-quote">"Don't Count Your Lines, Make Your Lines Count!"</p>
+            <h4>How We Cast</h4>
+            <ul class="rm-list">
+              <li>We will <strong>not</strong> be casting by age, so your actor will most likely be working with actors of various ages.</li>
+              <li>Our experience shows this approach opens more opportunities to show off actors' talents, and gives our directors broader leeway to devise two casts with the best chemistry to tell the story.</li>
+              <li>Every role is important and meaningful. We encourage you to share this theater fact with your actor before auditions and after casting.</li>
+              <li>Our directors work hard to ensure everyone has their time to shine on stage. Please keep this in mind, especially after casting, and kindly be patient.</li>
+            </ul>
+          </div>
+          <div><div class="aside"><h4>The Big Reveal</h4><p><strong>Sunday, January 24, 1:30 pm</strong><br>Casts and roles are announced on the first day of rehearsal. Please have your actor meet in Zale Auditorium promptly.</p></div></div>
+        </div>
+      </details>
+
+      <details class="rm-stop" id="rehearsals" data-until="2027-03-28">
+        <summary><span class="rm-when">Sundays, January 24 to April 11</span><h3>Rehearsals</h3><p>1:30 to 5:30 pm every Sunday. This is where the magic unfolds, and all cast members are needed.</p></summary>
+        <div class="rm-body">
+          <div>
+            <h4>Expectations</h4>
+            <ul class="rm-list">
+              <li><strong>Actors are expected at all rehearsals.</strong> An absence affects the entire cast, your actor's confidence, and their ability to stay current with what is taught that day. Please email Alise with any last-minute emergencies.</li>
+              <li>Leads will be asked to attend two additional weekly rehearsals. Dates and times to be announced.</li>
+              <li>Bring your <strong>script, a pencil, and a highlighter</strong> to every rehearsal.</li>
+              <li>Wear comfortable clothing for dancing, with sneakers or dance shoes.</li>
+              <li>Bring a water bottle and a healthy snack. Vending machines are off-limits.</li>
+            </ul>
+            <h4 id="resources">Practice Between Rehearsals</h4>
+            <p>Actors are held accountable by their directors to practice between rehearsals. Please encourage your actor to learn all songs, lines, and choreography during the week, and play the rehearsal and performance tracks in the car and at home. Make it a family experience!</p>
+            <div class="related" style="margin-top:14px"><a href="https://drive.google.com/drive/folders/1cp1dhSzMwP06XZMeCADU-5VEil9XCs4b">Resource Library: Aladdin JR. Tracks</a><a href="#backstage">Weekly Updates on Backstage Pass</a></div>
+          </div>
+          <div>
+            <div class="rm-must" id="parents"><b>Mandatory Parent Meeting</b><strong>Sunday, January 24, 4:45 pm,</strong> Fruhman A Room, off the main lobby. One parent or guardian per actor must attend. Official rehearsal pick up is at 5:30 pm, immediately following.</div>
+            <div class="aside" style="margin-top:12px"><h4>Stay Connected</h4><p>New songs, choreography videos, deadlines, and news post to Backstage Pass after every rehearsal.</p><div class="related" style="margin-top:12px"><a href="https://www.facebook.com/JPerformingArtsSpace">Facebook</a><a href="https://www.instagram.com/jpasdallas/">Instagram</a></div></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="rm-stop" id="performances" data-until="2027-04-18">
+        <summary><span class="rm-when">March 29 to April 18</span><h3>Tech Week and Performances</h3><p>Each cast has three mandatory tech rehearsals, then takes the stage.</p></summary>
+        <div class="rm-body one">
+          <div class="cast"><div class="slot"><small>Cast one</small><h3>Magic Carpet Cast</h3><dl><div><dt>Tech rehearsals</dt><dd>March 29, 30, and 31, 4:30 to 8:30 pm</dd></div><div><dt>Performances</dt><dd>Thursday, April 1, 7:00 pm<br>Sunday, April 4, 2:00 and 6:00 pm</dd></div></dl></div><div class="slot"><small>Cast two</small><h3>Arabian Nights Cast</h3><dl><div><dt>Tech rehearsals</dt><dd>April 12, 13, and 14, 4:30 to 8:30 pm</dd></div><div><dt>Performances</dt><dd>Thursday, April 15, 7:00 pm<br>Sunday, April 18, 2:00 and 6:00 pm</dd></div></dl></div></div>
+          <div class="rm-must"><b>Tech Week Is Mandatory</b>All tech rehearsals and performances for your actor's cast are mandatory. Sorry, no exceptions can be made. Tickets go on sale February 1.</div>
+        </div>
+      </details>
+
+    </div>
   </div>
 </section>
-<section class="sec soft" id="workshop">
-  <div class="wrap">
-<div class="promo"><img src="/assets/aladdin/banner-audition-workshop.jpg" alt="Audition Workshop: take a ride towards success in landing your favorite role in our big musical" loading="lazy"></div>
-<div class="split"><div><div class="prose"><h2 style="margin-bottom:18px">Audition Workshop</h2><p>If you are planning to audition for JPAS' spring production, get a leg up and sign up for this one-day workshop! Discuss the backstory and overarching themes of Aladdin JR. and learn this year's audition song. Learn how to work with an accompanist, master how to tell a story through song, sharpen your vocal and audition techniques, and work with our show's choreographer to learn the audition sequence so you can walk into this audition with confidence!</p><p>This is also a wonderful opportunity to meet or reacquaint yourself with, and spend quality time with, your future cast members.</p></div></div>
-<div><div class="aside"><h4>Workshop details</h4><div class="price-wrap"><table class="price"><tbody><tr><td>Ages</td><td>7 to 18</td></tr><tr><td>When</td><td>Thursday, January 7</td></tr><tr><td>Time</td><td>4:30 to 7:30 pm</td></tr><tr><td>Price</td><td>$125 Member<br>$156 Non-member</td></tr><tr><td>Artistic staff</td><td>Aladdin JR. production team</td></tr></tbody></table></div><a class="btn" href="https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list//14329">Register</a></div></div></div>
-  </div>
-</section>
-<section class="sec" id="rehearsals">
-  <div class="wrap">
-<div class="promo"><img src="/assets/aladdin/banner-rehearsals.jpg" alt="Rehearsals: Sundays beginning January 24 to April 11, 1:30 to 5:30 pm at J Dallas" loading="lazy"></div>
-<div class="split"><div><div class="prose"><h2 style="margin-bottom:18px">Rehearsal Schedule</h2><p>Actors are expected to attend all rehearsals, and any "must have" conflicts must be listed on the audition form. Please refer to the casting, audition, and rehearsal roadmap for details.</p><p>Leads will be asked to attend two additional weekly rehearsals. Dates and times to be announced.</p><p><strong>All tech rehearsals and performances for your actor's cast are mandatory.</strong></p></div></div>
-<div><div class="aside"><h4>All cast rehearsals</h4><p style="font-size:14.5px;color:var(--ink-soft)"><strong>Sundays, January 24 to April 11</strong><br>1:30 to 5:30 pm</p><a class="btn" href="/assets/aladdin/aladdin-road-map.pdf">Audition &amp; Rehearsal Roadmap</a></div></div></div>
-<div class="cast"><div class="slot"><small>Cast one</small><h3>Magic Carpet Cast</h3><dl><div><dt>Tech rehearsals</dt><dd>March 29, 30, and 31, 4:30 to 8:30 pm</dd></div><div><dt>Performances</dt><dd>April 1 and 4</dd></div></dl></div><div class="slot"><small>Cast two</small><h3>Arabian Nights Cast</h3><dl><div><dt>Tech rehearsals</dt><dd>April 12, 13, and 14, 4:30 to 8:30 pm</dd></div><div><dt>Performances</dt><dd>April 15 and 18</dd></div></dl></div></div>
-  </div>
-</section>
-<section class="sec soft" id="resources">
-  <div class="wrap">
-<div class="promo"><img src="/assets/aladdin/banner-resource-library.jpg" alt="Resource Library: updated weekly with songs and dance videos from each rehearsal" loading="lazy"></div>
-<div class="split"><div><div class="prose"><h2 style="margin-bottom:18px">Resource Library</h2><p>Please check here each week to share these resources with your actor so they can be ready for the next rehearsal.</p></div></div>
-<div><div class="aside"><h4>Rehearsal resources</h4><div class="related"><a href="https://drive.google.com/drive/folders/1cp1dhSzMwP06XZMeCADU-5VEil9XCs4b">Aladdin JR. Tracks</a></div></div></div></div>
-<div id="roadmap" style="margin-top:48px"><div class="promo"><img src="/assets/aladdin/banner-roadmap.jpg" alt="Roadmap Guide: your go-to document for production, casting, auditions, and rehearsals" loading="lazy"></div>
-<div class="split"><div><div class="prose"><h2 style="margin-bottom:18px">Audition &amp; Rehearsal Roadmap</h2><p>Your go-to document for the production: casting, auditions, and rehearsals.</p></div></div>
-<div><div class="aside"><h4>Roadmap</h4><div class="related"><a href="/assets/aladdin/aladdin-road-map.pdf">View Roadmap (PDF)</a></div></div></div></div></div>
-  </div>
-</section>
-<section class="sec" id="parents">
-  <div class="wrap">
-<div class="promo"><img src="/assets/aladdin/banner-parent-meeting.jpg" alt="Parent Meeting: Sunday, January 24 at 4:45 pm at J Dallas. One parent or guardian per actor must attend." loading="lazy"></div>
-<div class="split"><div><div class="prose"><h2 style="margin-bottom:18px">Parent Meeting</h2><p>Please join me for an important parent meeting on the first day of rehearsals. Our meeting will start promptly at 4:45 pm in the Fruhman A Room. One parent or guardian per actor must attend. Official rehearsal pick up is at 5:30 pm, immediately following.</p></div></div>
-<div><div class="aside"><h4>First day of rehearsals</h4><p style="font-size:14.5px;color:var(--ink-soft)"><strong>Sunday, January 24</strong><br>Parent meeting 4:45 pm, Fruhman A Room<br>Rehearsal pick up 5:30 pm</p></div></div></div>
-  </div>
-</section>
-<section class="sec soft" id="directors">
+<script>
+(function(){
+  var stops=[].slice.call(document.querySelectorAll('.rm-stop')),btn=document.getElementById('rmAll');
+  var t=new Date(),today=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'),cur=null;
+  stops.forEach(function(s){if(s.getAttribute('data-until')<today)s.classList.add('is-done');else if(!cur)cur=s;});
+  if(cur)cur.open=true;
+  function openHash(){var el=location.hash&&document.getElementById(location.hash.slice(1));if(!el)return;var s=el.closest('.rm-stop');if(s){s.open=true;el.scrollIntoView({block:'start'});}}
+  openHash();window.addEventListener('hashchange',openHash);
+  btn.addEventListener('click',function(){var on=btn.getAttribute('aria-pressed')!=='true';stops.forEach(function(s){s.open=on;});btn.setAttribute('aria-pressed',on);btn.textContent=on?'Collapse All':'Expand All';});
+})();
+</script>
+<section class="sec" id="directors">
   <div class="wrap">
 <a class="promo" href="https://jewishcommunitycenterofdallas2.my.site.com/#/app/program/list/DIV-001/?programCode=PROG-002883"><img src="https://cdn.prod.website-files.com/66561dfced179b71b63b9c52/6ad8bf0e3555252290d881a7_Screenshot%202026-10-21%20at%203.32.52%E2%80%AFPM.png" alt="The magic of JPAS: your magic carpet ride to a whole new world of growth and empowerment for ages 7 to 18. Click to register." loading="lazy"></a>
 <div class="sec-head"><div><h2>A Message from Our Directors</h2><p class="lede">The JPAS Difference, from Alise Robinson.</p></div></div>
@@ -1001,6 +1228,7 @@ v.addEventListener('ended',function(){v.controls=false;v.muted=true;v.loop=true;
 </footer>
 
 <script defer src="/js/site.js"></script>
+<script defer src="/js/backstage.js"></script>
 <script defer src="/js/programs.js"></script>
 <script defer src="/js/search.js"></script>
 <script defer src="/js/findband.js"></script>
