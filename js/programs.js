@@ -230,6 +230,7 @@
         q.id = p.id + '.' + (i + 1); q.t = p.t + ': ' + s.label; q.dates = s.sub || s.label;
         q.reg = s.reg || ''; q.sessions = []; q.sch = s.sch ? [s.sch] : p.sch; q.ord = p.ord;
         if (s.img) q.img = s.img;
+        if (s.desc) q.desc = s.desc;
         if (!s.reg) q.btn = p.btn || 'Registration Coming Soon';
         out.push(q);
       });

@@ -3450,7 +3450,8 @@
       "d": [
        2
       ]
-     }
+     },
+     "desc": "Come sing, dance, and even throw in some acting in our spring Broadway Revue! We will highlight some of Broadway's favorite numbers from the hit musical Aladdin JR and take The J stage. Our Broadway Revue will culminate with a showcase for family and friends. We can't wait to make theatre magic with you! Artistic staff: Skylar Duvall and Billy Lawley."
     },
     {
      "label": "Improv, Acting & Theater Games (K–2)",
@@ -3463,7 +3464,8 @@
       "d": [
        3
       ]
-     }
+     },
+     "desc": "Using theater games and improv as our creative play, our actors will learn the art of drama while improving their imagination, creativity, and social skills. Artistic staff: Skylar Duvall."
     },
     {
      "label": "Kitchen Explorers (Ages 8+)",
@@ -3477,7 +3479,8 @@
        3
       ]
      },
-     "img": "/assets/winter/youth-arts-and-culture-kitchen-explorers.jpg"
+     "img": "/assets/winter/youth-arts-and-culture-kitchen-explorers.jpg",
+     "desc": "Eight weeks of chopping, sizzling, baking, and tasting our way through the kitchen! Calling all young chefs ages 8+: grab your apron, sharpen your skills, and get ready for the adventure of a lifetime! Every week brings a brand-new mission: master epic knife tricks, get sizzling with sauté sessions, whip up baking magic, and cook your way through flavors from around the globe. Then it's game on for our ultimate cooking competition, where Kitchen Explorers battle it out to show off everything they've learned! The grand finale? Our junior chefs whip up yummy treats for a celebration with their families. Includes $50 food supply fee, apron and hat, and a binder for recipes. Introductory price!"
     }
    ]
   },
@@ -3635,7 +3638,7 @@
    "dates": "January 27 – April 15, 2027",
    "days": "Two classes, see options",
    "img": "/assets/winter/youth-arts-and-culture-visual-arts.jpg",
-   "desc": "Find your spotlight! This winter and spring, young artists can sing and dance in Broadway Revue, think on their feet in Improv Acting & Theater, create in Art with Heart and Visual Art, and cook up something delicious in Kitchen Explorers. There's a stage, a canvas, and a kitchen waiting for every kid.",
+   "desc": "This innovative art program offers students the opportunity to respond to their own ideas and interests through artmaking. Working at their own pace, students learn problem solving, independent thinking, cooperative learning, and persistence through creative discovery. We will be exploring several art mediums such as acrylics, watercolor, textiles and wax, pastels, and charcoal. Artistic staff: Zahida Ahmed. If your artist is unable to attend the date and age listed, email arobinson@jccdallas.org to discuss other options.",
    "reg": "",
    "sch": [
     {
@@ -3672,7 +3675,8 @@
       "d": [
        3
       ]
-     }
+     },
+     "desc": "This innovative art program offers students the opportunity to respond to their own ideas and interests through artmaking. Working at their own pace, students learn problem solving, independent thinking, cooperative learning, and persistence through creative discovery. We will be exploring several art mediums such as acrylics, watercolor, textiles and wax, pastels, and charcoal. Artistic staff: Zahida Ahmed. If your artist is unable to attend the date and age listed, email arobinson@jccdallas.org to discuss other options."
     },
     {
      "label": "JVAS Art Class on Thursdays (Ages 8+)",
@@ -3685,7 +3689,8 @@
       "d": [
        4
       ]
-     }
+     },
+     "desc": "This innovative art program offers students the opportunity to respond to their own ideas and interests through artmaking. Working at their own pace, students learn problem solving, independent thinking, cooperative learning, and persistence through creative discovery. We will be exploring several art mediums such as acrylics, watercolor, textiles and wax, pastels, and charcoal. Artistic staff: Zahida Ahmed. If your artist is unable to attend the date and age listed, email arobinson@jccdallas.org to discuss other options."
     }
    ]
   },
