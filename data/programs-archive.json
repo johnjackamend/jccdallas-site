@@ -2261,6 +2261,97 @@
     "winter"
    ],
    "archivedOn": "2026-12-10"
+  },
+  {
+   "id": 222,
+   "t": "Holiday Market at The J",
+   "cat": "social",
+   "type": "Event",
+   "aud": [
+    "kids",
+    "teens",
+    "adults",
+    "seniors"
+   ],
+   "ages": "All ages",
+   "dates": "Thursday, December 10, 2026",
+   "days": "2:30–9:30 PM · Free, no registration required",
+   "img": "/assets/winter/big-energy-holiday-market.jpg",
+   "desc": "Shop Local. Find Something Special! Get into the holiday spirit and shop unique gifts, jewelry, accessories, kids' toys, home decor, ceramics, personalized gifts, and more from 15+ local vendors in the J Lobby. Free and open to all ages. Stop by, shop small, and celebrate the season at The J!",
+   "reg": "https://www.jccdallas.org/holiday-market",
+   "loc": "J Lobby",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-10"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "holidays2026"
+   ],
+   "also": [
+    "holiday"
+   ],
+   "btn": "Event Details",
+   "archivedOn": "2026-12-11"
+  },
+  {
+   "id": 161,
+   "t": "Vodkas & Latkes",
+   "cat": "social",
+   "type": "Event",
+   "aud": [
+    "adults"
+   ],
+   "ages": "21+",
+   "dates": "Thursday, December 10, 2026",
+   "days": "7:30–10:30 PM",
+   "img": "/assets/winter/big-energy-vodkas-latkes.jpg",
+   "desc": "Celebrate Hanukkah at the 3rd Annual Vodkas & Latkes: The Ice Lounge! Enjoy festive cocktails, crispy latkes, music, and mingling. Dress in furs, icy blues, and sparkle, and shop the Holiday Market in the lobby. 21+. $36 per person. In partnership with JBorhood and the Jewish Federation of Greater Dallas.",
+   "reg": "https://vodkaslatkes.eventive.org/schedule/6a34667817e74af783c241c7",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-10"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter",
+    "holidays2026"
+   ],
+   "loc": "Zale Auditorium",
+   "archivedOn": "2026-12-11"
+  },
+  {
+   "id": 192,
+   "t": "Candlelight Yoga & Stretch",
+   "cat": "fitness",
+   "type": "Event",
+   "aud": [
+    "adults",
+    "seniors"
+   ],
+   "ages": "Adults",
+   "dates": "Thursday, December 10, 2026",
+   "days": "7:30 PM · Free, register in the My J app",
+   "img": "/assets/winter/fitness-candlelight-yoga-stretch.jpg",
+   "desc": "Unwind in the glow. Celebrate National Stretching Day with an evening of deep breathing, mindful movement, and gentle stretching by candlelight with Renee.",
+   "reg": "",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-10"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ],
+   "loc": "Mind Body Studio",
+   "btn": "Register in My J App",
+   "archivedOn": "2026-12-11"
   }
  ],
  "sessions": [
