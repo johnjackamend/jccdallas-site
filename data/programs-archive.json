@@ -2352,6 +2352,33 @@
    "loc": "Mind Body Studio",
    "btn": "Register in My J App",
    "archivedOn": "2026-12-11"
+  },
+  {
+   "id": 209,
+   "t": "Hanukkah in Pajamikas Light Party",
+   "cat": "gecc",
+   "type": "Event",
+   "aud": [
+    "kids"
+   ],
+   "ages": "GECC families",
+   "dates": "Friday, December 11, 2026",
+   "days": "",
+   "img": "/assets/winter/gecc-hanukkah-in-pajamikas.jpg",
+   "desc": "PJs on, lights up! Gather your family for a joyful Hanukkah celebration filled with music, movement, laughter, and plenty of sparkle. Come ready to shine, celebrate, and share the light!",
+   "reg": "https://gecc.jccdallas.org",
+   "sch": [
+    {
+     "k": "once",
+     "s": "2026-12-11"
+    }
+   ],
+   "sub": [],
+   "tags": [
+    "winter"
+   ],
+   "noBtn": true,
+   "archivedOn": "2026-12-12"
   }
  ],
  "sessions": [
